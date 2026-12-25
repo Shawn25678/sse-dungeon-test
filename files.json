@@ -1,0 +1,586 @@
+{
+"stamp": "02 Jan, 06:35",
+"made": 1798893324,
+"news": [
+"# 02 Jan, 06:35",
+"New monsters from the Clearfell: Rotten Wolf, Vile Imp and Vile Hag, with their moves, effects and sounds from Path of Exile 2.",
+"Vile Hag: Delayed Blast burns a rune under you that explodes. She also revives Vile Imps, so kill her first.",
+"Rotten Wolves appear from floor 1, Vile Imps from floor 2 and Vile Hags from floor 4.",
+"# 02 Jan, 03:01",
+"Leaving a dungeon no longer opens your Ascendancy. You are back at your Inventory.",
+"# 02 Jan, 02:40",
+"Ascendancy: the lines now curve as in Path of Exile 2 and no longer run behind passives they do not belong to.",
+"# 02 Jan, 02:36",
+"Fixed the Ascendancy Passives not being centered in their frame and overlapping its edge.",
+"# 02 Jan, 02:10",
+"Your Ascendancy now lies in the middle of the Passive Tree, as in Path of Exile 2.",
+"Using a Djinn Barya takes you straight there.",
+"Fixed the picture turning blurry after tabbing out of the game.",
+"Fixed the Currency button lying on top of Upgrade in the Inventory.",
+"# Credits",
+"Path of Exile art and music belong to Grinding Gear Games.",
+"Guitar in Draven's remix: METAL-GTX by Unreal Instruments. Drums: MuldjordKit by the DrumGizmo team, CC BY 4.0, mixed for this track."
+],
+"files": {
+"index.html": {
+"sha256": "f679d1452e942900a2529c6ee6f890b72a73c8419e5dfc4dd2732cadf6982bc5",
+"size": 205410
+},
+"ascend-art.js": {
+"sha256": "be9d0eef498ab1c97ba6f3e8fc737143fedcfeba37bfa853eec7b324968170a2",
+"size": 619083
+},
+"ascend-rules.js": {
+"sha256": "f24cc6e0b47cbd8e24333a23575338299395d22d5a47dadfeceb05c67836e0ea",
+"size": 22754
+},
+"ascend.js": {
+"sha256": "171e04099da62325269f511e7829cbf31fdcfa4f5aa3963bbf3f9d6d478282bf",
+"size": 8620
+},
+"asinia-art.js": {
+"sha256": "536da086e975a22d338876f35c63395c8872ffe760e69d24b355fc4c09c06dc6",
+"size": 92101
+},
+"asinia.js": {
+"sha256": "6524b41679d6dfbe8bf55a3e7c749fbc5597abce5136d1a4c5b2be4e81eadc2d",
+"size": 16267
+},
+"bar-art.js": {
+"sha256": "c3d1969616009c3c472bcc4d582c2b2dcaf78e34adaaccdcab3459a97333c860",
+"size": 65624
+},
+"bases-art.js": {
+"sha256": "767422ef3e374d6f985d0e8a299ca953d38f1c2a860cd8099877c7283968db88",
+"size": 3048913
+},
+"bases.js": {
+"sha256": "9a85694183733270b701c7ab0b395043d4a1486eaea279d2c0250403e8ef9ced",
+"size": 40197
+},
+"bells-art.js": {
+"sha256": "c19efe341922abad502622dad7448a7aacc7a2ccaff554e96a59418f3d6436fe",
+"size": 984903
+},
+"blood-art.js": {
+"sha256": "8e50b4863d856e2765934bf010c30a3345c6b60c947d32879e92b81f13a5be41",
+"size": 13392
+},
+"blood-queen.js": {
+"sha256": "730ab68400c882c3c15a036c5f8912f6dabb027df6bfbb393304553bf491f44b",
+"size": 36434
+},
+"blood-tex.js": {
+"sha256": "33df098a03853cbed19ef0578580c39dbf8bc72613acf642d9514af399481973",
+"size": 100703
+},
+"board.js": {
+"sha256": "58f6d99da696805ec657b44446375b289c9fac0832bc9bf3da3b56352abec230",
+"size": 9156
+},
+"candle-fire.js": {
+"sha256": "17c7b409ddfd411f8d13eb4429a6f7ef838a35ae52fed1f5e2ad05a1b9fb65dc",
+"size": 4371
+},
+"cards-things.js": {
+"sha256": "8730f99cc13f1992273b037709a1ebbe1bec5b5347ad6f47e42e85e018841e9d",
+"size": 1132679
+},
+"chars.js": {
+"sha256": "e1081511cef72eb081e46981ff9b353315bb3075e884cf28d1299203a4cb4dac",
+"size": 4308
+},
+"coop.js": {
+"sha256": "0a61155c82a07768fb1a7d0dd0383bb6eccecc5a6305fa535058ad9e5d0df994",
+"size": 11063
+},
+"craft.js": {
+"sha256": "d759261d67b797180d4eca3653d8248fe5f544dae7d6623b60ea2beb6da3615d",
+"size": 4424
+},
+"decks.js": {
+"sha256": "20547a5ce48d66e578f4c51f24e6f2aa48c416e18f50c20139068c663a71de47",
+"size": 210143
+},
+"doubles.js": {
+"sha256": "645f68483a54699a56dffddd11854302114f9a971ff98b36e609a0dd0640dc39",
+"size": 5389
+},
+"draven.js": {
+"sha256": "224af40a3c89f5d6a9aac5c1061e0d9cd0f60b313ae2d26b4e95b0c44e9b6de8",
+"size": 29387
+},
+"effects.js": {
+"sha256": "64e560587b2833085b4839d626d1c32b6bf4d9c95cb3108e533aec9af6fac558",
+"size": 13794
+},
+"engine.js": {
+"sha256": "c4a0190584dae8a3569db7e237b4dde1db13a91c40cd013e314cef51cffcecfe",
+"size": 175538
+},
+"extra-gemsb.js": {
+"sha256": "8760705e1ca87b4aa7809bb6be046dc63dfb02e3b9daeedb7ffbf7308c05167d",
+"size": 350800
+},
+"faces.js": {
+"sha256": "13fca599c9290f7d342c224bd089d36a862bd01a213121decfee8e6f34002b65",
+"size": 238379
+},
+"fight-ui-art.js": {
+"sha256": "866204d2296fa57328116b6af279cb21af3fa7d71d6990041ef26286033a21ec",
+"size": 504975
+},
+"fight-ui.js": {
+"sha256": "3ec22b9a3a8eec6b154460507f3b37c27ea73e961864841b9654d0cf1e82aed5",
+"size": 14886
+},
+"files.js": {
+"sha256": "d556a1c09d13d814c999058f7a200aecbc91171bbbcfeeae59c090b9aff60bac",
+"size": 775
+},
+"fire-body.js": {
+"sha256": "3da35c76c7efea1d4f7c77f38c5f1f98ed0e0811899202b91ccbe8cd8b6d3749",
+"size": 16522
+},
+"fire-films.js": {
+"sha256": "c54847f61ba8b06761209ee322405c0eae8b3a65284afc784555e8205f667510",
+"size": 137583
+},
+"fx-act1.js": {
+"sha256": "0ed21505ba59570be262b77b7a74ef4b2420a6ef660572e56feb84aa1f3eb813",
+"size": 12385
+},
+"fx-arc.js": {
+"sha256": "fa254a20654837699cce7b1458a31f0014c8e134e6f4a5d8d5a421ce605f62ea",
+"size": 1614
+},
+"fx-ascend.js": {
+"sha256": "34f9ef42dffdaf7822d2645c979c9731a8a196ed75d7dfff106e655b7e3f474f",
+"size": 5953
+},
+"fx-bats.js": {
+"sha256": "9d21f4104fd2c4bc8afe882bf9bc8892fe4f499218a6a8a25fea3e7965c80efe",
+"size": 8831
+},
+"fx-bells.js": {
+"sha256": "11b647bdbea9b94e24d5583239e621d8869e9fd5de0146bb71787e37532a29ac",
+"size": 9491
+},
+"fx-blood.js": {
+"sha256": "e4d3b7a6b5813e5211293f390934f106afade8ba0fa05a0e6e8bc31531c9093e",
+"size": 32497
+},
+"fx-cards.js": {
+"sha256": "b1a67850392d838a3492a43f8efd04f90d21c1a417dc6a08080cbfcb2d2c8d5c",
+"size": 20112
+},
+"fx-diviner.js": {
+"sha256": "9e8501f65ed4f2a2e70f1e4a34f625d63b531981ebd60f05a0bb2df2ef73d6d8",
+"size": 28420
+},
+"fx-dravenwall.js": {
+"sha256": "56befcafc21b2539d67dce5d8d1743bd4e3491f647fe408ba94c4bcd9d0af6d2",
+"size": 1790
+},
+"fx-flash.js": {
+"sha256": "ba5290cfd0aa402777351fc8af5dbf7ce62af2223a6e9f94e23845cbea0b0571",
+"size": 3621
+},
+"fx-gamble.js": {
+"sha256": "71e84319021fc132c183b534076050bfd255835d588531c8a350e4f6fa15f97a",
+"size": 15726
+},
+"fx-gems-a.js": {
+"sha256": "dcb3155647b801f1f8d96de96dc65584d457868e5c9d9bf16c56e10bad749126",
+"size": 13970
+},
+"fx-gems-b.js": {
+"sha256": "6e4c4c1f2ec54d9dbcf8a85b346d468e6ca4d1760bc1d5594cd52e2ed8a5bcd6",
+"size": 23798
+},
+"fx-held.js": {
+"sha256": "b048934829a0712fcb6ccb592a90135f1d39e10920be2a37e8e1324c3211d36d",
+"size": 1104
+},
+"fx-heroes.js": {
+"sha256": "c34647c7a2a9f91b4c462c3555aea3eb36e09a3d209ecd5b18734b524ce76cea",
+"size": 28217
+},
+"fx-hunt.js": {
+"sha256": "d3de40badefb0e4f8934b4110f31907db8e3981e6987d622135de10867ddedfc",
+"size": 20298
+},
+"fx-kaom-skin.js": {
+"sha256": "ed282225a10897c3188e61fbfceaffec82d701cdd63e34341b538d81ed2d81f4",
+"size": 208965
+},
+"fx-kaom.js": {
+"sha256": "c622ba2ef137f9389867bd2eb62612b3c18a2eae1fceacac461f587eddca7e0a",
+"size": 21557
+},
+"fx-locusts.js": {
+"sha256": "9efd562d8d897940fcf7fa762b11cb20e3416deef4d5e7f955fed4b2d15c13a6",
+"size": 34028
+},
+"fx-orb.js": {
+"sha256": "e6d9408a50dafa53d96bb56ec8418bc53465d7e356d507ab7cfc8b594d65ab76",
+"size": 2474
+},
+"fx-particles.js": {
+"sha256": "01402d22a096b204964fe8ce142650fe1995d0396d68ad13277a3e8a2fb39989",
+"size": 17133
+},
+"fx-pictures.js": {
+"sha256": "c58ce66980b1658e6bf494975d7241dbcdd9f0dd7aa0a6a2d0caa452e04fa68f",
+"size": 43863
+},
+"fx-plants.js": {
+"sha256": "96d9b02839d59ada005774a3bc02844a4c58d2cc0c9755b4b8be3e2bb7b106c5",
+"size": 5551
+},
+"fx-queen4.js": {
+"sha256": "388109afc60d3c1330161ed6900e821a61d8e14871bbca6c7d13120342756f18",
+"size": 18168
+},
+"fx-sheet.js": {
+"sha256": "fe8c26139b79bf83ae725cc99e84e7207cd2a25886fd727e6443b49ca878d3e4",
+"size": 944774
+},
+"fx-skills.js": {
+"sha256": "ab24bd42f1634543a5b8dd1bb9417abf3a6a0f086c70d79ca255c0a030da10e2",
+"size": 76734
+},
+"fx-stone-art.js": {
+"sha256": "a7f865540d234d4ffd130238b43ecc28067959cf650bd6068b19fdb22bcdb484",
+"size": 521471
+},
+"fx-stone.js": {
+"sha256": "788e4664a0ba1141256f4799fc1e3e783fb64e7e8ee26a58ba5248722283e845",
+"size": 8212
+},
+"fx-sunder.js": {
+"sha256": "436e25ded4fe300cec699cf6040e3a16ed0511cace6e8243f88ea1c8de970d74",
+"size": 6417
+},
+"game.js": {
+"sha256": "63d071acc896a06212e39051f78ec3bf8e3d36cce5202c77e96674d031b7b579",
+"size": 170850
+},
+"gearcalc.js": {
+"sha256": "2d87bcf074bfa9d177c66f3bec44b2f3af547e305bfff6d10bf59aa2baca116f",
+"size": 30918
+},
+"gearmods.js": {
+"sha256": "8f3555e11f5a1eb3a5f9f24b1512cef7e655c9e156437af18b47bbc74d9d60fc",
+"size": 106033
+},
+"hands-look.js": {
+"sha256": "e4e001f16f9c3b666be8731d3d34677204bb304ee3d4addae8360a75c5838cd5",
+"size": 2715
+},
+"held-look.js": {
+"sha256": "efca85a03f61ec9be89ff5fcbd117aa31ffb59beef31568d0a21bd2419e03f1a",
+"size": 21339
+},
+"ignite-pic.js": {
+"sha256": "e1e67081441c03f8923a8a00fe1e99fb847e661e0bb9ee28a4b21629aad4e79c",
+"size": 29596
+},
+"kaom-art.js": {
+"sha256": "4441663fe3bb7f0170a1d3750583836c2ea27006f332ba5e9a10b1c753016979",
+"size": 7081
+},
+"keywords.js": {
+"sha256": "a208396bb9a96451cb871b5da99df04162f25ae087d6eb688e22906c2a0dbb95",
+"size": 5424
+},
+"kings-art.js": {
+"sha256": "8e24077d09c95e35288d911eac5c015c4bb1e38be1c5d88767ef2e83ef03bb2a",
+"size": 419135
+},
+"layout-art.js": {
+"sha256": "d6557ed6ba9f996ae224c1de1d74ce2097e02f7c2533f701fb0593095c799bff",
+"size": 3575042
+},
+"loading.js": {
+"sha256": "1f27320e41e3b9d11d13ad7fa259ffb57cd4837746ceab8b3d7741234e7bb889",
+"size": 876
+},
+"looks-page.js": {
+"sha256": "14a5c5df046308171502135eebf46ff38d513e5011ccf08a1739ad7aa8ef36ec",
+"size": 8650
+},
+"looks-weapons.js": {
+"sha256": "275aade83b9e8f8120b82d501f6eb03f0a0018c2e83a737184a20e33d95815ac",
+"size": 1970
+},
+"looks.js": {
+"sha256": "438c2deda13e85d98a1f96889cf747c1e57a6edf62438da83f9fb328beda69a0",
+"size": 19750
+},
+"mobmods.js": {
+"sha256": "7a52442c47a650b676cc3bb3ea4d8788fa8d26d7434fda59a6c2fe543f6e7b49",
+"size": 8343
+},
+"mobview.js": {
+"sha256": "8c676fe02100045fe3aa23b3671b1d9ec7d733cd9ee44282471982ba84aa119b",
+"size": 26059
+},
+"moves-gambler.js": {
+"sha256": "4f7cec7d243e0cac1e80b2f3d6118ffc446902a3be57e4fc2385d815f41d2c32",
+"size": 375927
+},
+"orbs-art.js": {
+"sha256": "596858ab45b0d342646a96051bf0f1993ae15d932546d9df15434a46580be0d9",
+"size": 84176
+},
+"own-weapons.js": {
+"sha256": "da262f13fd5e05ca0219db5d6099ee9eb678b895192721192e7c432af17a134d",
+"size": 1568
+},
+"party.js": {
+"sha256": "df108c97c1995f0232cbc450ced0590aef094e1b77251fa3da49820315593153",
+"size": 4417
+},
+"passives-art.js": {
+"sha256": "e63db9058903121fd1a5692231180e07386bdf8d94c0b4ee3ec8da6174f3bbdc",
+"size": 1088438
+},
+"passives.js": {
+"sha256": "47b497c4572d4093cef8cef66cec49cfda522f479a1d7f23e64f6bf68bb83aab",
+"size": 109669
+},
+"queen-art.js": {
+"sha256": "c91d813c3aaa39dde1f50f4601d977ae854eb9e2e3fe4c1193e7dd1711372482",
+"size": 66508
+},
+"reach.js": {
+"sha256": "b0a90b3fc1adb86ecebf68792c787345535f6ce6defd1869c87c67f39f1cfef4",
+"size": 25090
+},
+"room-things.js": {
+"sha256": "85cdd43ebbd3e35e2a86f5285579dfd26bdc6228f7618419796d601a5257ad9b",
+"size": 2473606
+},
+"rooms.js": {
+"sha256": "7f4d31e043a1511178fe0d9d572e07a6045461c8b5071f8f641babcd3554468c",
+"size": 4538211
+},
+"rules.js": {
+"sha256": "dd4c22259337bb239e200bd78e0fd215c19e00b1a1d2db599e6f216572188380",
+"size": 89207
+},
+"settings-art.js": {
+"sha256": "af517b2906fb94759f141a2bd5e11ec276c573bdea19bca773c6de8a2b92adb7",
+"size": 247779
+},
+"settings.js": {
+"sha256": "a5c7f97a22178ed87e9ab003d903fcc7b8a5ac9f14b695d83e735b17a3db888c",
+"size": 13123
+},
+"sheet.js": {
+"sha256": "d7e5f44ab85736204f3e177e194d68e2351404be2b1398b839d191bffc5a7ac6",
+"size": 12369
+},
+"skillcard-art.js": {
+"sha256": "fa366bfa0c5bcbec3c01b360daf175bf47dac245c374d129789f76dcedffced2",
+"size": 1821674
+},
+"skillcard.js": {
+"sha256": "d4e0a3a6a6bdb8c679a3b1d94ffa1bf83bf18256e82bd3e4f52b6e6bbc67a523",
+"size": 11806
+},
+"skills-fx-arc.js": {
+"sha256": "bebe7cabf142d2573bd2a34e7e485c53aee2088e1f193fab8495abb1baa6a31e",
+"size": 1288285
+},
+"skills-fx-ascend.js": {
+"sha256": "fa5b6304a84cc0c80a65371de5b9934000839bd91e4f0c9d0d0417375b0ac1b5",
+"size": 9865354
+},
+"skills-fx-bats.js": {
+"sha256": "0a776815555956c5b85fdb495bfcc0b94de2fd4f029081df0dc899f4397e5098",
+"size": 5136934
+},
+"skills-fx-bloodlord.js": {
+"sha256": "d4d90175e6b20514ff604604f68e0fa1d2030c3f6d581aa2493c013ab8b0439b",
+"size": 5691987
+},
+"skills-fx-diviner.js": {
+"sha256": "5109d00861d538d592c730b63781a86959fc42b28be8fe9ad68ebe3fdcdd6e3c",
+"size": 14147751
+},
+"skills-fx-dravenwall.js": {
+"sha256": "318558b3197ad7102c3e3248f72fec3a5ae02f07732a30d7efa79116061e20ff",
+"size": 4918018
+},
+"skills-fx-duelist.js": {
+"sha256": "c06985b4122954fe4d66d2a35c6076dc4058994f158fa67f3d0aa5e13bd05b8f",
+"size": 4501431
+},
+"skills-fx-executioner.js": {
+"sha256": "1235237879ee5391a6e9733d4b6578211b9062f3b1508cd09809ece2c9974ab7",
+"size": 1592472
+},
+"skills-fx-gamble.js": {
+"sha256": "7663c6c644c473f100a11747f36abcc10e928e118c5aecce5f9e5516e9239d73",
+"size": 10933576
+},
+"skills-fx-gemsa.js": {
+"sha256": "fe0fe642dad6f954c86d3d0375d595376f3b251c55792e7e136d1e80b0b8de0d",
+"size": 7219274
+},
+"skills-fx-gemsb.js": {
+"sha256": "0521a95113ee168bfe2e3bb4e548344985cab6dddc196f3ff461a15d09a076c6",
+"size": 2524857
+},
+"skills-fx-hag.js": {
+"sha256": "dcd0dc0da568bb700f529ad0eac8c0ec55fce11218ff7cc7db601168d8d1f61e",
+"size": 1732008
+},
+"skills-fx-heldduality.js": {
+"sha256": "377d5d27e8982c9908610dfe11faea7c3f8b26bae9762a5ecdcd6fc29b207dbd",
+"size": 220353
+},
+"skills-fx-heldice.js": {
+"sha256": "ae4bda37d838e4133c0637c9c623bc002420853c58a59438f3a9d8a935be172f",
+"size": 411048
+},
+"skills-fx-hunt.js": {
+"sha256": "b0eca27f3760d05a76c73d2038468e4878224def2e521b4a3f30fb84b9c96214",
+"size": 1939331
+},
+"skills-fx-illusionist.js": {
+"sha256": "5267dc77d13fa27bc47e562fb68059424f48ed8b3dc46eda787b60c2199b418d",
+"size": 6703543
+},
+"skills-fx-imp.js": {
+"sha256": "9840259292942027ab44086b54652d4f925e4d21446bc2742ccdac37244e72d6",
+"size": 712141
+},
+"skills-fx-infusion.js": {
+"sha256": "0b3421ab4747c019caef7da62196e7caa976d05641e00c434f66bb8f54b1923e",
+"size": 2177974
+},
+"skills-fx-kaom.js": {
+"sha256": "a092160f76dcd6a28b41c17192d3ac5185ffa814d6dda5db98ec308e561b106b",
+"size": 4254491
+},
+"skills-fx-knight.js": {
+"sha256": "6525059b77ce3945ad31babab7992d45dc71a8c4d2068e02c77704c795d3264d",
+"size": 1578199
+},
+"skills-fx-lich.js": {
+"sha256": "de72b7b82daf466fac833c691b6c634d203d158706e895310d97935c46e29f45",
+"size": 1709207
+},
+"skills-fx-miller.js": {
+"sha256": "4b89326925e7166a5e85f096c7d0da98119c2ca5bb9c42951e9a1986abbebb14",
+"size": 8000428
+},
+"skills-fx-plants.js": {
+"sha256": "fe910ed08a38573ede84a83b4249c31988ef192fb364ab979bf93acca8ff7441",
+"size": 4004183
+},
+"skills-fx-player.js": {
+"sha256": "c75217018fd49d6a971c5da5dde357abf077835b9614017782dc766566e96501",
+"size": 50133
+},
+"skills-fx-queen4.js": {
+"sha256": "bf8d979b518c80b3729d20040a0e58de5e878b8716421c83016fcedcd6ebbaf4",
+"size": 7055587
+},
+"skills-fx-quillcrab.js": {
+"sha256": "dcd2e6effd505b239c456d59ec90b6a07651fddd5495f73e9ff30b0564da10b3",
+"size": 2416302
+},
+"skills-fx-slinger.js": {
+"sha256": "3a7d258c24ca51c9cf3afa5592b501d1ee9539184ad275ef7294fb30e0133300",
+"size": 1664360
+},
+"skills-fx-warlord.js": {
+"sha256": "8f7a615169d2dd3a8b2e79b654c46be721ab30eb6b0d5ee7e5c01536250bc665",
+"size": 10461169
+},
+"snap-art.js": {
+"sha256": "d0c247f1216b997c5180619b750a52e4bd8ac1f717a5e2485915ceb96703ef85",
+"size": 20456
+},
+"spirit-art.js": {
+"sha256": "2bbeb9c01acf63da3cb8632b14666c6a034b2c77dd3bef43ebd50e992b29db09",
+"size": 543127
+},
+"spirit-rules.js": {
+"sha256": "d258f82d2bd300931c6c6ecfad9642cf4642364b937d0c85e1137cb86a133343",
+"size": 21580
+},
+"spirit.js": {
+"sha256": "29c0f4de3d9778fbd8dda9ee56cebfd99fb14b38a5fab4f7b5fdbc5ac04180fc",
+"size": 11854
+},
+"stash-art.js": {
+"sha256": "aa3891989c823d4e931acaf62da8f51db21f5538c0b919de45b553d56732373e",
+"size": 169260
+},
+"stone.js": {
+"sha256": "e58c3105fb37f8c3a91228505d71af8625116ddc0f8260540911d9fc60c01ca4",
+"size": 13149023
+},
+"three.js": {
+"sha256": "bea0839fc9087fa8f628a94d0274b640371f5c5f7616f94de2482726ac039580",
+"size": 554231
+},
+"timing.js": {
+"sha256": "778cce4aea18eb48ddef7ebbf3442f286cc04e8316db90d5b0b4110abc9613f0",
+"size": 7117
+},
+"tree-art.js": {
+"sha256": "85a3d8e93d5eff36005eac24caa0e07408adebd4173c6724273a27891b30f8e6",
+"size": 1365160
+},
+"tree.js": {
+"sha256": "c9eab8b39a2c3ee4da77b76738b4afdc07862502cc9760c7cbf58704270e0f26",
+"size": 18181
+},
+"turn-sounds.js": {
+"sha256": "4815eca8687ef70693c982ba1beddf8cd78c7b1a82e9bf1fb61eb6b73c43db4f",
+"size": 15459
+},
+"ui-art.js": {
+"sha256": "20dfae13b2e42eca21cefa93ca512209a7ce9ece6717d0c9b7b3011107a4c024",
+"size": 2082488
+},
+"ui-sounds.js": {
+"sha256": "70f787168877dbce1088f91b375b7b19c3111fd76db0ddf126c7f64c5d6e6b80",
+"size": 1660986
+},
+"ui.js": {
+"sha256": "1cb06985e9c190ada8c3ad062a648d4f15196cb17a4ad6c8adc62f81b57fadd0",
+"size": 36392
+},
+"unique-rules.js": {
+"sha256": "813ab31db4b48d5274281782d9db1d94974ea679cdedcb897ff86eb113ca1c99",
+"size": 23356
+},
+"uniques-art.js": {
+"sha256": "3fba50c4fa6f1e376f11fbbbf18b77a9028a4698fcad3b3694ec1086130c71c6",
+"size": 690126
+},
+"uniques.js": {
+"sha256": "8a34408baf295f9d2405f288094908b35382c0818b78a46aa82890ec9afe1ff3",
+"size": 16090
+},
+"update.js": {
+"sha256": "ec419ee3c09c278f1b347284230d4daf25d0854807e407784054613d8d0b01d3",
+"size": 1163
+},
+"wands-p1.js": {
+"sha256": "71f6baa08b876e7f24cd0d3c77eb5f46e757d35344462fa799874d714466ba09",
+"size": 119682
+},
+"wardrobe.js": {
+"sha256": "6e6ebdf98b15aad6722a1b55c94f501065651b515e57f39e4bbfcd6c7a83b2e8",
+"size": 5724
+}
+}
+}

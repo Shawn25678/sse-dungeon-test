@@ -1,0 +1,5390 @@
+{
+"stamp": "02 Jan, 06:35",
+"made": 1798893324,
+"news": [
+"# 02 Jan, 06:35",
+"New monsters from the Clearfell: Rotten Wolf, Vile Imp and Vile Hag, with their moves, effects and sounds from Path of Exile 2.",
+"Vile Hag: Delayed Blast burns a rune under you that explodes. She also revives Vile Imps, so kill her first.",
+"Rotten Wolves appear from floor 1, Vile Imps from floor 2 and Vile Hags from floor 4.",
+"# 02 Jan, 03:01",
+"Leaving a dungeon no longer opens your Ascendancy. You are back at your Inventory.",
+"# 02 Jan, 02:40",
+"Ascendancy: the lines now curve as in Path of Exile 2 and no longer run behind passives they do not belong to.",
+"# 02 Jan, 02:36",
+"Fixed the Ascendancy Passives not being centered in their frame and overlapping its edge.",
+"# 02 Jan, 02:10",
+"Your Ascendancy now lies in the middle of the Passive Tree, as in Path of Exile 2.",
+"Using a Djinn Barya takes you straight there.",
+"Fixed the picture turning blurry after tabbing out of the game.",
+"Fixed the Currency button lying on top of Upgrade in the Inventory.",
+"# Credits",
+"Path of Exile art and music belong to Grinding Gear Games.",
+"Guitar in Draven's remix: METAL-GTX by Unreal Instruments. Drums: MuldjordKit by the DrumGizmo team, CC BY 4.0, mixed for this track."
+],
+"files": {
+"index.html": {
+"sha256": "f679d1452e942900a2529c6ee6f890b72a73c8419e5dfc4dd2732cadf6982bc5",
+"size": 205410
+},
+"actor-asinia.bin": {
+"sha256": "eaf848f1467fb37f72cf1968353297d89e0248bb0273e3aafb8c4d4844e8501b",
+"size": 6102637
+},
+"actor-banshee.bin": {
+"sha256": "4c98b83d28218021924139a7e6c18a0eec64c2c394f6576e3fce8f060ca33a32",
+"size": 1737995
+},
+"actor-bat.bin": {
+"sha256": "9a74df70e8eb4a0b828cbbc8c15c4677a0e2d8b9a4d2f75547f785fce2280b31",
+"size": 1025733
+},
+"actor-bloodlord.bin": {
+"sha256": "68f95ba95e913ee1d867d5287be4de8855c1930f67ecde0ced26a8da921f06b6",
+"size": 6326301
+},
+"actor-cultist.bin": {
+"sha256": "b884f9f8385e9682be8fc8b35d7a0fed76f914c9be68fb125bc2723505195014",
+"size": 1443663
+},
+"actor-diviner.bin": {
+"sha256": "6a0f15d15b8b706f63115213b4374cfbb2f299ad439e9425e779781a738b349c",
+"size": 7613541
+},
+"actor-draven.bin": {
+"sha256": "ee2280bca913e4fdb2f915349188f908a52b446f568f3f33bf7c71a2cc09211d",
+"size": 7803246
+},
+"actor-drowned.bin": {
+"sha256": "9d9414e7190febf8ac988b795a607311a2c5f61e3ef1182a136b1309c256fd62",
+"size": 2068206
+},
+"actor-duelist.bin": {
+"sha256": "78f4ba048ca8840b78d9132ad263f294f4bd6acb6e99b10e501ae06f9939c4de",
+"size": 9182562
+},
+"actor-executioner.bin": {
+"sha256": "ee6f297484ade178c8b6dc96418efb54914f7653d12efa21a9dc491708f0d6b9",
+"size": 6583075
+},
+"actor-gambler.bin": {
+"sha256": "4a04d1f859f3f17f1e143fcc8309cef3caa7dca1c13e4c90b79edf086e212e91",
+"size": 5738902
+},
+"actor-ghoul.bin": {
+"sha256": "c7e2086e5c4d2dbdf3435cbab53bf00b7634e5da51871ab331ae711fff181c48",
+"size": 1115333
+},
+"actor-hag.bin": {
+"sha256": "85087b6f127965b6b579e3cb4cc8638a260733cd56e78ba40dd3ede4e8455d63",
+"size": 2385331
+},
+"actor-hound.bin": {
+"sha256": "840b196d409bc9ccc3e116fe6c8b2647e61a28adee2ade6ddd467b82c9575f33",
+"size": 1685916
+},
+"actor-illusionist.bin": {
+"sha256": "c91aefd3deb996e623a98f0f42cd696a3cb03c679f982cb3cec36c06b72d99f5",
+"size": 7115971
+},
+"actor-imp.bin": {
+"sha256": "7b05e9f6822acd10136436e52eada2a26d3e83c9db902050bc232c6be9b80d1a",
+"size": 707855
+},
+"actor-knight.bin": {
+"sha256": "74a4048fd2feeef9703dc4f21d29a970cdcb612d9edf1652473aa43d93518c39",
+"size": 2295126
+},
+"actor-lich.bin": {
+"sha256": "f92a9c3bcff041b1373f362cc57b1c77726a499ef3b1bfdcebcbe011b91dc1a0",
+"size": 8706682
+},
+"actor-miller.bin": {
+"sha256": "c9e8b7aa62f8f8040fb46fa8f75ec00d53a2615324312ab9c9f344ddb19a218f",
+"size": 3480721
+},
+"actor-plantpod.bin": {
+"sha256": "e02912975d4e0ef1300d5bfce299b1677c450ba050e7d40a7e76791b708ee338",
+"size": 3792336
+},
+"actor-quillcrab.bin": {
+"sha256": "f60db404aa4f322d91934bdb0ee9bb95aa1d2b3349ae41871a327bd7a0ccf686",
+"size": 547616
+},
+"actor-reaper.bin": {
+"sha256": "161ef83871c443b1a9643b3f3477ba38448ed078642bedcace4f0d6eaef6770d",
+"size": 5681662
+},
+"actor-sevira.bin": {
+"sha256": "7b84468103af7f201f0b01ceb71e768ff5a64c0c347c659c2c705f798948f3eb",
+"size": 5879586
+},
+"actor-sevskull.bin": {
+"sha256": "d809bf945684a3ffdfe3b25622ccf43ae7d59069179cbf50ff36e511fc833877",
+"size": 228773
+},
+"actor-slinger.bin": {
+"sha256": "d76fe09b038ce9d5b8e396c51a13c46c716a6ef69fffb787fc388968012c3cca",
+"size": 960101
+},
+"actor-soul.bin": {
+"sha256": "6601920d2542c13c0c0bff0e36ba700fb48a92a8950fd75c32e2b0e542e60929",
+"size": 1051541
+},
+"actor-stalker.bin": {
+"sha256": "ec3cbcb590510a68f1e65a88140b99a1acbbb203e49f56905b3297d9246a1995",
+"size": 634949
+},
+"actor-tomb.bin": {
+"sha256": "8e0c10728a60d7d2db798edaa008f3c55d38695e41d9181997245109a8e2d802",
+"size": 4494353
+},
+"actor-warbanner.bin": {
+"sha256": "410ba11830fdaa81dbf33d8f286df83236ed6c0943df0206687e646c4cd64c50",
+"size": 1177557
+},
+"actor-warlord.bin": {
+"sha256": "c66d167aaa6d1341abe7530703a8aa416e60f4d3aa9187f8195baa385a1d4494",
+"size": 7623043
+},
+"actor-wolf.bin": {
+"sha256": "8d510e5cf2d2aca61ab01907e92c67c77e0ce177884896f3112d912187ada4bd",
+"size": 2340935
+},
+"actor-wraith.bin": {
+"sha256": "e0f71a4df9f2c6278043618a923ed0a0522e94a039351b7711706219636338a9",
+"size": 1404402
+},
+"armour-bloodlord-bodyint04.bin": {
+"sha256": "fc6887ee19578de9da6e3943b1bad7bb9b26f5480f748a398f1a5cde7fb69fb1",
+"size": 1273124
+},
+"armour-bloodlord-bodyint07.bin": {
+"sha256": "de4b015b876fed3b69c741806fb575f0865504b39d6b2644dbdde7d3fd43213f",
+"size": 1263619
+},
+"armour-bloodlord-bodyint13.bin": {
+"sha256": "54dd6d07b345dd0d6c122d59ee52f3b5603f363250b411663ff4fbc4c0839066",
+"size": 1548392
+},
+"armour-bloodlord-bodyint15.bin": {
+"sha256": "6d233285200b0e4f2c4002b2ebc6962c14dfedbd6757ff6b61a5a0285499563f",
+"size": 1459701
+},
+"armour-bloodlord-bootsint02.bin": {
+"sha256": "921ae2a2e62c00b192fb80be969f78af123b47e4aeaeadb93d57a567fd318e7e",
+"size": 538354
+},
+"armour-bloodlord-bootsint04.bin": {
+"sha256": "9cfa1fdcbfe2f0396caa2e6fa3846436f3899592019b9414c8aba8920ab4ab2f",
+"size": 549840
+},
+"armour-bloodlord-bootsint06.bin": {
+"sha256": "be20686c3f8bbf283897ca1f86467468c3168f5467bf83d3387c4559859a10a2",
+"size": 551580
+},
+"armour-bloodlord-bootsint08.bin": {
+"sha256": "996aef2dcf55bc300bedafc5218d667d5642f5d19a21b72019eff14cee3eb43f",
+"size": 567399
+},
+"armour-bloodlord-glovesint01.bin": {
+"sha256": "96a6a7f85eb1ba1289618faff1b2612ba691ce90f42ed25f0b673cecfcc5c3f9",
+"size": 305291
+},
+"armour-bloodlord-glovesint02.bin": {
+"sha256": "84ad633b7c337a4dfe2c1eddf7490198da3b6f5db7d4c242abe54edaa081b45e",
+"size": 301949
+},
+"armour-bloodlord-glovesint06.bin": {
+"sha256": "6ec9a4dfebb5be8c4d05f8d0cf340f66bbbe5ffba2ff0509f6467f235f51d87b",
+"size": 283416
+},
+"armour-bloodlord-glovesint08.bin": {
+"sha256": "60c8e99fd5d8e813bbd3f0b948e3ed804474f78f8aefcb3151acf7e1ebfc6f04",
+"size": 177026
+},
+"armour-bloodlord-helmetint02.bin": {
+"sha256": "37838bcd0e8a53abca387a77a0cc30b84875f39dc46443e46f1580df05d3d944",
+"size": 167060
+},
+"armour-bloodlord-helmetint07.bin": {
+"sha256": "21e92aa39e25b6bfba4554c09390c3f80db242713b3e87d0c314bcd07b4ad287",
+"size": 34338
+},
+"armour-bloodlord-helmetint11.bin": {
+"sha256": "2ed179914fcba410da692ad83a1c5803150782ed6335344ff7aedcb711fe952e",
+"size": 367599
+},
+"armour-bloodlord-helmetintstr03.bin": {
+"sha256": "ac4fd8f94379dfd0886d40f2d02d66e10b6fd032fe98933d307f90bd071db27d",
+"size": 367166
+},
+"armour-bloodlord.bin": {
+"sha256": "6df7c3f5b521bc46643b7c1f1f71e25d6eb84aa8d7ecf8596de63c17f2e66a2d",
+"size": 81726
+},
+"armour-diviner-bodyint03.bin": {
+"sha256": "35818f3ad4c68d48112348124800e09ed8587a9f851ef6a90a029b179ab72451",
+"size": 1287383
+},
+"armour-diviner-bodyint06.bin": {
+"sha256": "588c42df50853ad61faa17ee9bed3f3653c2a0acf95ffa9f0e76b696b5e2a80e",
+"size": 1494894
+},
+"armour-diviner-bodyint11.bin": {
+"sha256": "5de8a866620b0d9cb7382bc01c8c8e3ade154d66c13f6bcda13403d020287a9f",
+"size": 1584820
+},
+"armour-diviner-bodyint14.bin": {
+"sha256": "0d2d6c3e4cc76a95c00f0caeef76276652065b4a331b3cfc6bf5b2143ff6d608",
+"size": 1434681
+},
+"armour-diviner-bootsint01.bin": {
+"sha256": "e615aef1c18e27237df09786ecb966a3145d957e76813911a29ef9b70e5f9072",
+"size": 574429
+},
+"armour-diviner-bootsint03.bin": {
+"sha256": "7a05ee8e2c838034682b9aed48c658de0a76eaba52a58cecca431008fd9a6b81",
+"size": 582931
+},
+"armour-diviner-bootsint05.bin": {
+"sha256": "3ef8fe409a99a06f8752a0f292cd277389c49c743b2c724e96dc14a699929735",
+"size": 595003
+},
+"armour-diviner-bootsint07.bin": {
+"sha256": "56cd47415834b6c93dfd654576eb869a6a1b2efc2aa351f421dba23f2718f0f0",
+"size": 567308
+},
+"armour-diviner-glovesint03.bin": {
+"sha256": "ceebfabc840364034d4a760527dfad062d25e134b5bde228c41997c6a93df80f",
+"size": 149145
+},
+"armour-diviner-glovesint04.bin": {
+"sha256": "76b095978fc29dbe9076765238f59bedfb6555e1b5395c112af29d7c5c3b9014",
+"size": 158343
+},
+"armour-diviner-glovesint05.bin": {
+"sha256": "3f007ad35ddcd0de586c3a79801ac59b3cf63c9622284e225555af51a59a6d1b",
+"size": 313578
+},
+"armour-diviner-glovesint07.bin": {
+"sha256": "5f0f45562967015e5c11b08acbd4f6cd4e7cf1597fba67f0a323f5f2099de1fe",
+"size": 121842
+},
+"armour-diviner-helmetint01.bin": {
+"sha256": "c85f57a2a80fa5c513be1fdcfb88b64dcdbef95d18aeaf35e5b1824ca91dc26c",
+"size": 38456
+},
+"armour-diviner-helmetint04.bin": {
+"sha256": "72acaec7cac726c8e95b38ac0709fde2680253875015e3b14d49686a6d2f0357",
+"size": 389085
+},
+"armour-diviner-helmetint06.bin": {
+"sha256": "10e7d8e066979fff2b170e42d19fe9494e613b96e5feca12f8c1f823fa45e36d",
+"size": 403004
+},
+"armour-diviner-helmetint10.bin": {
+"sha256": "eece26c3d27be76637cdad8ff7583d2326767a8dbc82432be9765780bf1f3dd0",
+"size": 452842
+},
+"armour-diviner.bin": {
+"sha256": "e033c38139be0deba298ec11283fa49e8d615ca575fca82241003860bebbb3f8",
+"size": 82767
+},
+"armour-duelist-bodystrdex02.bin": {
+"sha256": "4391ee647ff38d8ed48645bb5506d1cdcb072d0f0757190a2721d10bb5ae73cf",
+"size": 1411012
+},
+"armour-duelist-bodystrdex05.bin": {
+"sha256": "ce58bc44a767b6c9273939789cd66c1955a4ca21bfbe8557182aa5449d625ac2",
+"size": 1621451
+},
+"armour-duelist-bodystrdex11.bin": {
+"sha256": "66533b94a98672f01c8903c4f5b1451eec6f9d242b6ab7b62a1b51ba49358fd5",
+"size": 1603453
+},
+"armour-duelist-bodystrdex12c.bin": {
+"sha256": "67f2f2a1be672c5f5e4907e13b5131f71f03025ca3c6eb30f41ff0833cd48da5",
+"size": 1448560
+},
+"armour-duelist-bootsstrdex01.bin": {
+"sha256": "4145fcd039f0e5bbbba5ffb8eb5fb27d869e479174478189721d9753ef3cc7f8",
+"size": 518379
+},
+"armour-duelist-bootsstrdex02.bin": {
+"sha256": "88053032ae6baa5b567ccdb3a04382e5c5a81120cb8de89178487bf7d844b528",
+"size": 572054
+},
+"armour-duelist-bootsstrdex05.bin": {
+"sha256": "153dd894987fc6f336d59e70f2c96eb7b024ccfef84899e96bee08ffad9276cc",
+"size": 490726
+},
+"armour-duelist-bootsstrdex06.bin": {
+"sha256": "518849eec4be52015fe6799eb105af0d618aa4a42168405fb66542059a1cfc82",
+"size": 303323
+},
+"armour-duelist-glovesstrdex01.bin": {
+"sha256": "33f64e0bec62956f348f3114d6d2ea93175bc30712326ea5f27406a01bb6d0b3",
+"size": 315095
+},
+"armour-duelist-glovesstrdex02.bin": {
+"sha256": "a5453b30270987b1b29b0a1e5ea376ad298001659857df0bd3da366e8ea104e0",
+"size": 337708
+},
+"armour-duelist-glovesstrdex05.bin": {
+"sha256": "1c400c2453d5e2e85cc0d8cbfdc0099005449b7ceae78355e91cf5dabe2cfbf4",
+"size": 111454
+},
+"armour-duelist-glovesstrdex06.bin": {
+"sha256": "a2e29b86a55b9c516f8dc42d8dcc8c05a6ef5bae7ac96c9a11077485dfe710ef",
+"size": 112121
+},
+"armour-duelist-helmetstrdex01.bin": {
+"sha256": "c8dabe542370974893907ec921d8913cde07d779e468aa8386c6b34f8ef1ee2f",
+"size": 212496
+},
+"armour-duelist-helmetstrdex05.bin": {
+"sha256": "85cd03b3b1e9fcfeffa53d333441f8b11e0550f369cb83b7affd48c26f9fb605",
+"size": 274502
+},
+"armour-duelist-helmetstrdex07.bin": {
+"sha256": "7ee250fb4f7f2b43fc849b6a1fbcf687122ac78862701afefb74ae6400becb7b",
+"size": 111594
+},
+"armour-duelist-helmetstrdex08.bin": {
+"sha256": "d7f5cc870014f3812b836bd92426c8afe5988e1f6f99ce20905ee33fa33f2b72",
+"size": 224369
+},
+"armour-duelist.bin": {
+"sha256": "179426e27c6f160e38e085a68c81d9d4e0df246535731ef1eda71f88ff323dcf",
+"size": 86698
+},
+"armour-gambler-bodydex02.bin": {
+"sha256": "9a4843fc9d240567b1739d5dea4671cfe4815b05369a0b52656d577d162b7878",
+"size": 1230321
+},
+"armour-gambler-bodydex04.bin": {
+"sha256": "29ae70405247c2f0a425078cb8701d403528268125ce26807061bf26d4002c9a",
+"size": 1064339
+},
+"armour-gambler-bodydex10.bin": {
+"sha256": "a9a4fd5d77bf85c8e8ebc04616f0c33f6daedb3045519ca7020b779333c0f510",
+"size": 1144060
+},
+"armour-gambler-bodystrdex13.bin": {
+"sha256": "a27d974b1cf191a7b05dccd1a58c5804d1af067b4fd2bf3c3a5a4e1adaeb41f6",
+"size": 1510738
+},
+"armour-gambler-bootsdex01.bin": {
+"sha256": "a5f1c8e3504ee9e8ecf0fe803fe998634a95285c66b6ffc4a908b1588ee522cb",
+"size": 429574
+},
+"armour-gambler-bootsdex02.bin": {
+"sha256": "bf763c39990187ea65414a6f266897a0edb7507cd28d327375781052dbb3b0b2",
+"size": 332820
+},
+"armour-gambler-bootsdex06.bin": {
+"sha256": "14e19e00eb1cbe91e2b58cb3b63da48726246872cd1232b8f3b37c3292908d96",
+"size": 440022
+},
+"armour-gambler-bootsdex07.bin": {
+"sha256": "8725b3436b0072e63888cf51aa6081d173d0d2ab51ccaeb35526af8fabcf9209",
+"size": 272200
+},
+"armour-gambler-glovesdex01.bin": {
+"sha256": "5ff0e7cac451eddf917142209a641517cb648a3904ccde70b8a68762250909f8",
+"size": 97000
+},
+"armour-gambler-glovesdex02.bin": {
+"sha256": "8841d4bf04d09e19621f00fe121fb970cba25cbd485797345c3be0e7cb26710e",
+"size": 286995
+},
+"armour-gambler-glovesdex06.bin": {
+"sha256": "69ef32fbe75ebe37b07154ae6801321cf3356a0a59f535b11e3ed634a560e883",
+"size": 121407
+},
+"armour-gambler-glovesdex07.bin": {
+"sha256": "a08094c7955d3fa49ca73113090a125b4494a10e37dad06efd0f870c3bd42ffb",
+"size": 90672
+},
+"armour-gambler-helmetdex02.bin": {
+"sha256": "ef12af65e5c266d973cd9878f308eac41b5955b00811258f4891a3a0861be002",
+"size": 66989
+},
+"armour-gambler-helmetdex07.bin": {
+"sha256": "80e86c4dbc371a1b98305173d0cdae024f8d9d474bfd44207c3e5cb9e6b83e05",
+"size": 283488
+},
+"armour-gambler-helmetdex09.bin": {
+"sha256": "a5483242b6721ca0b2c824153da45b87c15ab2cdc7baca86cb675fb5fb7043f6",
+"size": 143877
+},
+"armour-gambler-helmetdex11.bin": {
+"sha256": "8c50281db3e8f7c8dbfb35f1f1cbea0e72476c486cbbdbe0b9e4adab45d9c0c6",
+"size": 316397
+},
+"armour-gambler.bin": {
+"sha256": "32da722e2ccf197ef326e5f7e1d6f5b06eb42dfecb9da9f9c6cd5f5dd95dc3de",
+"size": 85020
+},
+"armour-illusionist-bodydexint01.bin": {
+"sha256": "bd917056e4c115a25d93da47d8c0c7a0743bd513fb83ae28904ba3c3cb78aaf6",
+"size": 1080618
+},
+"armour-illusionist-bodydexint04.bin": {
+"sha256": "c5b4ffc975258bbc92d63e43c8c6ba31b8a9b9d01ff0e40c7b952e4c1279a4a9",
+"size": 1313218
+},
+"armour-illusionist-bodydexint10.bin": {
+"sha256": "7f97ecb94a8f74b039ec940d4181a6a1cd4b97fa4ef085099362082e25b00cd3",
+"size": 1559541
+},
+"armour-illusionist-bodydexint13.bin": {
+"sha256": "44e002d6e720d102f6e4eaeb2a39ce3f32de915bff1a94b6159655195f376d08",
+"size": 1564003
+},
+"armour-illusionist-bootsdexint01.bin": {
+"sha256": "8a162d8bb1a5745527ed415f5a20f94f0695500f0c52f29add3cbf43d6f9b8f0",
+"size": 542168
+},
+"armour-illusionist-bootsdexint02.bin": {
+"sha256": "d35ca5fa3ba5f79a92bcd187a5866776374e440701b83773350d72489fb9e5d1",
+"size": 572847
+},
+"armour-illusionist-bootsdexint05.bin": {
+"sha256": "c2726891e57958cd895b47f20c015ab6b56f62ce0d8063b814a7ec13e40ecb3b",
+"size": 375437
+},
+"armour-illusionist-bootsdexint06.bin": {
+"sha256": "22b7cae9eead435e0c5fceb2918bd4053dbaac77df0e04f56ce3d25e801ac7e7",
+"size": 582838
+},
+"armour-illusionist-glovesdexint01.bin": {
+"sha256": "9a81fa388309a37f9c5ab2a61448598d2ab08cd945b4a78f9489a23b7dffcb82",
+"size": 307836
+},
+"armour-illusionist-glovesdexint02.bin": {
+"sha256": "44691820bccdddc2b065455d0c6e33eeb4815242a31673a70986a79960bca655",
+"size": 331951
+},
+"armour-illusionist-glovesdexint03.bin": {
+"sha256": "0395e47605f40513bd23b9838757da3997e2ce769d18c9b6a7505d816f19f7c1",
+"size": 147926
+},
+"armour-illusionist-glovesdexint06.bin": {
+"sha256": "49e6fa4e11fb487c4f469d5018d6e916205b27a40e7b3eee950559b3c1aeb7c0",
+"size": 306448
+},
+"armour-illusionist-helmetdexint01.bin": {
+"sha256": "b7149f656d77372e892dd38f7b49b575dd12b4ad667416b9fcc0b3fc0434db7f",
+"size": 52052
+},
+"armour-illusionist-helmetdexint03.bin": {
+"sha256": "d9308321778972b12cf24776efedaea6d98007f2be9fdbd4f7eede3928ef0e78",
+"size": 254863
+},
+"armour-illusionist-helmetdexint07.bin": {
+"sha256": "8c165b569fec81de40f75a64e269da142ade21ba3dcd678d5331b45f97ae005d",
+"size": 234433
+},
+"armour-illusionist-helmetdexint08.bin": {
+"sha256": "532b88bb49690858ce4827b7b552771cb87ef0fbae41f9dc89655595db39e64c",
+"size": 239046
+},
+"armour-illusionist.bin": {
+"sha256": "9592d060b5209b7e16235970ff81744b1516e8680c5d46068d64e0fcbe0f3583",
+"size": 85855
+},
+"armour-warlord-bodystr02.bin": {
+"sha256": "ed1ea0bde2c79857406bf08966d1f0fdd20d35bdb66c39e05254a0a420fc9f05",
+"size": 1475406
+},
+"armour-warlord-bodystr05.bin": {
+"sha256": "4ce922a01459dc3d131abe7fa2029b8f0db269d7eda604134e1569b0810a1e61",
+"size": 1009065
+},
+"armour-warlord-bodystr11.bin": {
+"sha256": "4bcdbb1b142fd54bb25b0962aaea350039cc8d1643b9cba2fa563e7d2ef8661c",
+"size": 989800
+},
+"armour-warlord-bodystr14.bin": {
+"sha256": "3487c4deda1045be9965bf3102ce904a7a34535f312d0b7a3cbea22935fed0e2",
+"size": 1141096
+},
+"armour-warlord-bootsstr01.bin": {
+"sha256": "c96020a89806a5c85580ddf37cf3891f1a269aa039695ded3fe3320b9fcd8da4",
+"size": 583939
+},
+"armour-warlord-bootsstr03.bin": {
+"sha256": "9a3450d4f73810468ae4d3558b3f50ed18186823890d703be9b464ae4dddd420",
+"size": 588074
+},
+"armour-warlord-bootsstr07.bin": {
+"sha256": "70f32c9a2073faf0c00a14f5d34407eb92968245d9ff645840a4351701d01b54",
+"size": 518025
+},
+"armour-warlord-bootsstr08.bin": {
+"sha256": "ee94976d248026492bd005c9f306818c158da19c9241f162d37854de38129505",
+"size": 515518
+},
+"armour-warlord-glovesstr01.bin": {
+"sha256": "182e5c3e562c4486f82711d1ea7d026edc413b2b90bb353c5d7268621b051bbd",
+"size": 294985
+},
+"armour-warlord-glovesstr03.bin": {
+"sha256": "d5c20eb590395ce25cff2ef40bf05a55560d6370cf1b53404d4f662e32bce36b",
+"size": 294526
+},
+"armour-warlord-glovesstr07.bin": {
+"sha256": "effeeb9a6dd57dc243b95855419739a793763fbaef850a49c2f2de2b824f7c1b",
+"size": 283395
+},
+"armour-warlord-glovesstr08.bin": {
+"sha256": "d07a075635efb780caefca9a62c889b003880680fac5423cb1c09ab7092b10c9",
+"size": 303207
+},
+"armour-warlord-helmetstr01.bin": {
+"sha256": "53f6d88665118248840ce1945be9c81ae5b6b4673f2c7c5e87356a941b9d1dd1",
+"size": 297355
+},
+"armour-warlord-helmetstr04.bin": {
+"sha256": "b498f567585e5daa3eef190abce663c5c40f229b9c3cea94380432662e4af0e5",
+"size": 317940
+},
+"armour-warlord-helmetstr10.bin": {
+"sha256": "0509e71bc7cd591675d0b877397a8f83674b7cb972712dbf13aefc246906c7a6",
+"size": 274254
+},
+"armour-warlord-helmetstr11.bin": {
+"sha256": "a0031eda148ac49b82299760bc71a7e34d111e564229c17be69faa4fcec39cdd",
+"size": 327988
+},
+"armour-warlord.bin": {
+"sha256": "0afde4a7b8b44aaef7b525debdf1ce83efc691f13fdaa5daa1a9db326ca7260d",
+"size": 83525
+},
+"ascend-art.js": {
+"sha256": "be9d0eef498ab1c97ba6f3e8fc737143fedcfeba37bfa853eec7b324968170a2",
+"size": 619083
+},
+"ascend-rules.js": {
+"sha256": "f24cc6e0b47cbd8e24333a23575338299395d22d5a47dadfeceb05c67836e0ea",
+"size": 22754
+},
+"ascend.js": {
+"sha256": "171e04099da62325269f511e7829cbf31fdcfa4f5aa3963bbf3f9d6d478282bf",
+"size": 8620
+},
+"asinia-art.js": {
+"sha256": "536da086e975a22d338876f35c63395c8872ffe760e69d24b355fc4c09c06dc6",
+"size": 92101
+},
+"asinia.js": {
+"sha256": "6524b41679d6dfbe8bf55a3e7c749fbc5597abce5136d1a4c5b2be4e81eadc2d",
+"size": 16267
+},
+"bar-art.js": {
+"sha256": "c3d1969616009c3c472bcc4d582c2b2dcaf78e34adaaccdcab3459a97333c860",
+"size": 65624
+},
+"bases-art.js": {
+"sha256": "767422ef3e374d6f985d0e8a299ca953d38f1c2a860cd8099877c7283968db88",
+"size": 3048913
+},
+"bases.js": {
+"sha256": "9a85694183733270b701c7ab0b395043d4a1486eaea279d2c0250403e8ef9ced",
+"size": 40197
+},
+"bells-art.js": {
+"sha256": "c19efe341922abad502622dad7448a7aacc7a2ccaff554e96a59418f3d6436fe",
+"size": 984903
+},
+"blood-art.js": {
+"sha256": "8e50b4863d856e2765934bf010c30a3345c6b60c947d32879e92b81f13a5be41",
+"size": 13392
+},
+"blood-queen.js": {
+"sha256": "730ab68400c882c3c15a036c5f8912f6dabb027df6bfbb393304553bf491f44b",
+"size": 36434
+},
+"blood-tex.js": {
+"sha256": "33df098a03853cbed19ef0578580c39dbf8bc72613acf642d9514af399481973",
+"size": 100703
+},
+"board.js": {
+"sha256": "58f6d99da696805ec657b44446375b289c9fac0832bc9bf3da3b56352abec230",
+"size": 9156
+},
+"candle-fire.js": {
+"sha256": "17c7b409ddfd411f8d13eb4429a6f7ef838a35ae52fed1f5e2ad05a1b9fb65dc",
+"size": 4371
+},
+"cards-things.js": {
+"sha256": "8730f99cc13f1992273b037709a1ebbe1bec5b5347ad6f47e42e85e018841e9d",
+"size": 1132679
+},
+"chars.js": {
+"sha256": "e1081511cef72eb081e46981ff9b353315bb3075e884cf28d1299203a4cb4dac",
+"size": 4308
+},
+"coop.js": {
+"sha256": "0a61155c82a07768fb1a7d0dd0383bb6eccecc5a6305fa535058ad9e5d0df994",
+"size": 11063
+},
+"craft.js": {
+"sha256": "d759261d67b797180d4eca3653d8248fe5f544dae7d6623b60ea2beb6da3615d",
+"size": 4424
+},
+"decks.js": {
+"sha256": "20547a5ce48d66e578f4c51f24e6f2aa48c416e18f50c20139068c663a71de47",
+"size": 210143
+},
+"doubles.js": {
+"sha256": "645f68483a54699a56dffddd11854302114f9a971ff98b36e609a0dd0640dc39",
+"size": 5389
+},
+"draven.js": {
+"sha256": "224af40a3c89f5d6a9aac5c1061e0d9cd0f60b313ae2d26b4e95b0c44e9b6de8",
+"size": 29387
+},
+"effects.js": {
+"sha256": "64e560587b2833085b4839d626d1c32b6bf4d9c95cb3108e533aec9af6fac558",
+"size": 13794
+},
+"engine.js": {
+"sha256": "c4a0190584dae8a3569db7e237b4dde1db13a91c40cd013e314cef51cffcecfe",
+"size": 175538
+},
+"extra-gemsb.js": {
+"sha256": "8760705e1ca87b4aa7809bb6be046dc63dfb02e3b9daeedb7ffbf7308c05167d",
+"size": 350800
+},
+"faces.js": {
+"sha256": "13fca599c9290f7d342c224bd089d36a862bd01a213121decfee8e6f34002b65",
+"size": 238379
+},
+"fight-ui-art.js": {
+"sha256": "866204d2296fa57328116b6af279cb21af3fa7d71d6990041ef26286033a21ec",
+"size": 504975
+},
+"fight-ui.js": {
+"sha256": "3ec22b9a3a8eec6b154460507f3b37c27ea73e961864841b9654d0cf1e82aed5",
+"size": 14886
+},
+"files.js": {
+"sha256": "d556a1c09d13d814c999058f7a200aecbc91171bbbcfeeae59c090b9aff60bac",
+"size": 775
+},
+"fire-body.js": {
+"sha256": "3da35c76c7efea1d4f7c77f38c5f1f98ed0e0811899202b91ccbe8cd8b6d3749",
+"size": 16522
+},
+"fire-films.js": {
+"sha256": "c54847f61ba8b06761209ee322405c0eae8b3a65284afc784555e8205f667510",
+"size": 137583
+},
+"fx-act1.js": {
+"sha256": "0ed21505ba59570be262b77b7a74ef4b2420a6ef660572e56feb84aa1f3eb813",
+"size": 12385
+},
+"fx-arc.js": {
+"sha256": "fa254a20654837699cce7b1458a31f0014c8e134e6f4a5d8d5a421ce605f62ea",
+"size": 1614
+},
+"fx-ascend.js": {
+"sha256": "34f9ef42dffdaf7822d2645c979c9731a8a196ed75d7dfff106e655b7e3f474f",
+"size": 5953
+},
+"fx-bats.js": {
+"sha256": "9d21f4104fd2c4bc8afe882bf9bc8892fe4f499218a6a8a25fea3e7965c80efe",
+"size": 8831
+},
+"fx-bells.js": {
+"sha256": "11b647bdbea9b94e24d5583239e621d8869e9fd5de0146bb71787e37532a29ac",
+"size": 9491
+},
+"fx-blood.js": {
+"sha256": "e4d3b7a6b5813e5211293f390934f106afade8ba0fa05a0e6e8bc31531c9093e",
+"size": 32497
+},
+"fx-cards.js": {
+"sha256": "b1a67850392d838a3492a43f8efd04f90d21c1a417dc6a08080cbfcb2d2c8d5c",
+"size": 20112
+},
+"fx-diviner.js": {
+"sha256": "9e8501f65ed4f2a2e70f1e4a34f625d63b531981ebd60f05a0bb2df2ef73d6d8",
+"size": 28420
+},
+"fx-dravenwall.js": {
+"sha256": "56befcafc21b2539d67dce5d8d1743bd4e3491f647fe408ba94c4bcd9d0af6d2",
+"size": 1790
+},
+"fx-flash.js": {
+"sha256": "ba5290cfd0aa402777351fc8af5dbf7ce62af2223a6e9f94e23845cbea0b0571",
+"size": 3621
+},
+"fx-gamble.js": {
+"sha256": "71e84319021fc132c183b534076050bfd255835d588531c8a350e4f6fa15f97a",
+"size": 15726
+},
+"fx-gems-a.js": {
+"sha256": "dcb3155647b801f1f8d96de96dc65584d457868e5c9d9bf16c56e10bad749126",
+"size": 13970
+},
+"fx-gems-b.js": {
+"sha256": "6e4c4c1f2ec54d9dbcf8a85b346d468e6ca4d1760bc1d5594cd52e2ed8a5bcd6",
+"size": 23798
+},
+"fx-held.js": {
+"sha256": "b048934829a0712fcb6ccb592a90135f1d39e10920be2a37e8e1324c3211d36d",
+"size": 1104
+},
+"fx-heroes.js": {
+"sha256": "c34647c7a2a9f91b4c462c3555aea3eb36e09a3d209ecd5b18734b524ce76cea",
+"size": 28217
+},
+"fx-hunt.js": {
+"sha256": "d3de40badefb0e4f8934b4110f31907db8e3981e6987d622135de10867ddedfc",
+"size": 20298
+},
+"fx-kaom-skin.js": {
+"sha256": "ed282225a10897c3188e61fbfceaffec82d701cdd63e34341b538d81ed2d81f4",
+"size": 208965
+},
+"fx-kaom.js": {
+"sha256": "c622ba2ef137f9389867bd2eb62612b3c18a2eae1fceacac461f587eddca7e0a",
+"size": 21557
+},
+"fx-locusts.js": {
+"sha256": "9efd562d8d897940fcf7fa762b11cb20e3416deef4d5e7f955fed4b2d15c13a6",
+"size": 34028
+},
+"fx-orb.js": {
+"sha256": "e6d9408a50dafa53d96bb56ec8418bc53465d7e356d507ab7cfc8b594d65ab76",
+"size": 2474
+},
+"fx-particles.js": {
+"sha256": "01402d22a096b204964fe8ce142650fe1995d0396d68ad13277a3e8a2fb39989",
+"size": 17133
+},
+"fx-pictures.js": {
+"sha256": "c58ce66980b1658e6bf494975d7241dbcdd9f0dd7aa0a6a2d0caa452e04fa68f",
+"size": 43863
+},
+"fx-plants.js": {
+"sha256": "96d9b02839d59ada005774a3bc02844a4c58d2cc0c9755b4b8be3e2bb7b106c5",
+"size": 5551
+},
+"fx-queen4.js": {
+"sha256": "388109afc60d3c1330161ed6900e821a61d8e14871bbca6c7d13120342756f18",
+"size": 18168
+},
+"fx-sheet.js": {
+"sha256": "fe8c26139b79bf83ae725cc99e84e7207cd2a25886fd727e6443b49ca878d3e4",
+"size": 944774
+},
+"fx-skills.js": {
+"sha256": "ab24bd42f1634543a5b8dd1bb9417abf3a6a0f086c70d79ca255c0a030da10e2",
+"size": 76734
+},
+"fx-stone-art.js": {
+"sha256": "a7f865540d234d4ffd130238b43ecc28067959cf650bd6068b19fdb22bcdb484",
+"size": 521471
+},
+"fx-stone.js": {
+"sha256": "788e4664a0ba1141256f4799fc1e3e783fb64e7e8ee26a58ba5248722283e845",
+"size": 8212
+},
+"fx-sunder.js": {
+"sha256": "436e25ded4fe300cec699cf6040e3a16ed0511cace6e8243f88ea1c8de970d74",
+"size": 6417
+},
+"game.js": {
+"sha256": "63d071acc896a06212e39051f78ec3bf8e3d36cce5202c77e96674d031b7b579",
+"size": 170850
+},
+"gearcalc.js": {
+"sha256": "2d87bcf074bfa9d177c66f3bec44b2f3af547e305bfff6d10bf59aa2baca116f",
+"size": 30918
+},
+"gearmods.js": {
+"sha256": "8f3555e11f5a1eb3a5f9f24b1512cef7e655c9e156437af18b47bbc74d9d60fc",
+"size": 106033
+},
+"hands-look.js": {
+"sha256": "e4e001f16f9c3b666be8731d3d34677204bb304ee3d4addae8360a75c5838cd5",
+"size": 2715
+},
+"held-look.js": {
+"sha256": "efca85a03f61ec9be89ff5fcbd117aa31ffb59beef31568d0a21bd2419e03f1a",
+"size": 21339
+},
+"ignite-pic.js": {
+"sha256": "e1e67081441c03f8923a8a00fe1e99fb847e661e0bb9ee28a4b21629aad4e79c",
+"size": 29596
+},
+"kaom-art.js": {
+"sha256": "4441663fe3bb7f0170a1d3750583836c2ea27006f332ba5e9a10b1c753016979",
+"size": 7081
+},
+"keywords.js": {
+"sha256": "a208396bb9a96451cb871b5da99df04162f25ae087d6eb688e22906c2a0dbb95",
+"size": 5424
+},
+"kings-art.js": {
+"sha256": "8e24077d09c95e35288d911eac5c015c4bb1e38be1c5d88767ef2e83ef03bb2a",
+"size": 419135
+},
+"layout-art.js": {
+"sha256": "d6557ed6ba9f996ae224c1de1d74ce2097e02f7c2533f701fb0593095c799bff",
+"size": 3575042
+},
+"loading.js": {
+"sha256": "1f27320e41e3b9d11d13ad7fa259ffb57cd4837746ceab8b3d7741234e7bb889",
+"size": 876
+},
+"looks-art-back.bin": {
+"sha256": "6f59bb637be69fa37aba20846b8a8dbd28771efa6737329700cafe7f82d70e42",
+"size": 2341605
+},
+"looks-art-body.bin": {
+"sha256": "5c2019b0270206f0c10bff818542c19abfc80f1e5aeb84e49d702751151d3a83",
+"size": 2454470
+},
+"looks-art-boots.bin": {
+"sha256": "577ec1ce68aabdf81934b9e75195b419cd1c5cdeaa35a8075826fee27154173d",
+"size": 2282462
+},
+"looks-art-gloves.bin": {
+"sha256": "df2d23f94f4fb90f5d87669a2a217e633a4074d1c427f9436168ce544a6b6a76",
+"size": 2602639
+},
+"looks-art-helmet.bin": {
+"sha256": "37bbdab03555976584168fc2b388c0de9992eae664bc4a22030b90e6f61e3f04",
+"size": 3367223
+},
+"looks-art-offhand.bin": {
+"sha256": "78b052456332415c55808a381e9181f18cf9890614c48ccfe502a65a52e6cfdd",
+"size": 310328
+},
+"looks-art-weapon.bin": {
+"sha256": "ef745739f7803bc0f28bbc1e6fb4993f47b3ac4ec64de34f3eca572de9000901",
+"size": 673474
+},
+"looks-bodydex04-dexint.bin": {
+"sha256": "0efc09b98e151aebdf29049bd7d57525c201055dacd74659b42a7e66182baf53",
+"size": 78697
+},
+"looks-bodydex04-int.bin": {
+"sha256": "48d0edd21731928930681a20db632151def814f19d0e5691754336b3abd002c6",
+"size": 79404
+},
+"looks-bodydex04-str.bin": {
+"sha256": "55723b89eddd879d3d1e68cbfc3c7cffc1bfef127f05261a8e4eab3e6e0dcac2",
+"size": 78786
+},
+"looks-bodydex04-strdex.bin": {
+"sha256": "df530a3e7c6678aed3189daa94e67071bb50af8f41c70f25ceb6e223b1be10cb",
+"size": 78589
+},
+"looks-bodydex04.bin": {
+"sha256": "9b22103c889be5a420c1a2b918dab77dca5e8cf7a0a69b8915b068c940678fce",
+"size": 922214
+},
+"looks-bodydex06-dexint.bin": {
+"sha256": "b99b7ecc028cc0f8c66587f82852b9c1d6257d03fdf43ed92243341c58409a83",
+"size": 99306
+},
+"looks-bodydex06-int.bin": {
+"sha256": "ad47ccd660081800994627cfa4661112fbc445e4cf4eed0570702375a3b498a6",
+"size": 105050
+},
+"looks-bodydex06-intb.bin": {
+"sha256": "55f938125ef021080adac5bcde96764afb45125a67feaaaca8efc4afbd25397e",
+"size": 177786
+},
+"looks-bodydex06-str.bin": {
+"sha256": "e4f855799c26120d3c6949d7cc077b74de9fa364e951ed06f995bceaa1b7198a",
+"size": 101136
+},
+"looks-bodydex06-strdex.bin": {
+"sha256": "f06754b915e32046d4ab1d516dd7fee1ca25d7da016f62c810d0f8676c2bb4d9",
+"size": 100672
+},
+"looks-bodydex06.bin": {
+"sha256": "8fa3483da2fb52e23b19177d6d10810ac244ecef7214d427d0f5d4fe7cee2e51",
+"size": 680234
+},
+"looks-bodydex08-dexint.bin": {
+"sha256": "e49b9b46a86a4b734a49147485e5e81240ecc48a7223a9306796a8553adab62f",
+"size": 103841
+},
+"looks-bodydex08-int.bin": {
+"sha256": "1fb7acd65fbd357c87311d77b156057694cb657f837032879c22411391c500d7",
+"size": 102556
+},
+"looks-bodydex08-str.bin": {
+"sha256": "dee9c53013caf5bd0a16f35a43dd652786063fa01d5092a3251e72585cf9d217",
+"size": 93994
+},
+"looks-bodydex08-strdex.bin": {
+"sha256": "c97def287d346db4a2401ce4bdeb9e4c14da4b66d222bf81a79205edbc8dde13",
+"size": 101464
+},
+"looks-bodydex08.bin": {
+"sha256": "aa26650fe926393988f9d0aad0693423247fb530626e790c0c7f39434aa145c7",
+"size": 624237
+},
+"looks-bodydex10-dexint.bin": {
+"sha256": "33349db7a2cafae7cbd95255a4c705a101ed5b8366db1db0d459178dc38cf3e7",
+"size": 93179
+},
+"looks-bodydex10-int.bin": {
+"sha256": "eabd74bd9091f41e35bfd9a837b50926229d3d4fbce0de5401ab7c2489869725",
+"size": 124082
+},
+"looks-bodydex10-intb.bin": {
+"sha256": "7d473ab32a7fa6e0da091864e1bebb16f409a4416b4216f88de8994f3b4b8f9d",
+"size": 124083
+},
+"looks-bodydex10-str.bin": {
+"sha256": "de86efd021716b898b002c5b62b8c54fb3fab8394e073439abf782e4dbc10aa9",
+"size": 92717
+},
+"looks-bodydex10-strdex.bin": {
+"sha256": "d0f0713a516ea27c43618248c6528cb858287be1c1a0e2bef4307f199033c651",
+"size": 93494
+},
+"looks-bodydex10.bin": {
+"sha256": "1eb403f04c928e38c4db8e73822577fb5ab92dd49ac5cbdde0f4ec290348d509",
+"size": 800006
+},
+"looks-bodydex12-dexint.bin": {
+"sha256": "28378814f78ee969c5f744281104a11b997ff4c0db3c2bf97ecc43f37eb782f0",
+"size": 115232
+},
+"looks-bodydex12-int.bin": {
+"sha256": "9812e730745bf44480250d42a7807ea75fd395b8b41051c333514ddd41d19ac0",
+"size": 152901
+},
+"looks-bodydex12-str.bin": {
+"sha256": "595ec67d3863bf48b313ab6f499c9c179dfd226639cde42033ad631379d037e3",
+"size": 116776
+},
+"looks-bodydex12-strdex.bin": {
+"sha256": "54c8132b028042360058f7d27c86316c2fd606194fd27d682c8dccf82e6d432b",
+"size": 115463
+},
+"looks-bodydex12.bin": {
+"sha256": "3f3e7b68efb6c0047961f6b9e36214163546d45df55566e2111bea3cca3fcad1",
+"size": 657032
+},
+"looks-bodydexint03-dexint.bin": {
+"sha256": "f856e284428767a26a212b74860dea6fa6707705eca98ee766986fcec89352b3",
+"size": 181672
+},
+"looks-bodydexint03-int.bin": {
+"sha256": "52ea484d8f80687f2e5bd065acacd193db2f8a57b56e6cf1d684ebafd4f14f64",
+"size": 183996
+},
+"looks-bodydexint03-str.bin": {
+"sha256": "532d242c656cff748057de38d2dd517b7707fc942165fe31b07786478afe3863",
+"size": 183730
+},
+"looks-bodydexint03-strdex.bin": {
+"sha256": "1c6706b85f4ee3d4264a9593ae393609aa88b38e51f7408a7c6ba60639add5e2",
+"size": 183467
+},
+"looks-bodydexint03.bin": {
+"sha256": "3c09c8b2475dd4379e28b34e75de29eaa7748951420767435d6d9da7e63fff41",
+"size": 578521
+},
+"looks-bodydexint06-dexint.bin": {
+"sha256": "f236a38c56404c6b790e5d5fff7ea4a6b5489158c758b8fc6d99913c648b47ce",
+"size": 156935
+},
+"looks-bodydexint06-int.bin": {
+"sha256": "13d0b6c5331abbe8c6971dfd71e3f12a86b5ddf41131c907b0786b447f947053",
+"size": 168005
+},
+"looks-bodydexint06-str.bin": {
+"sha256": "539a991dd0db5bf60886867d5d4c8f44accfb8eb450788c4f31ffdba72a6e831",
+"size": 163402
+},
+"looks-bodydexint06-strdex.bin": {
+"sha256": "b74b236fdeab0f51ce6fc3aeb3132b071247870aee6f2a66d49cf5f86de2d2a3",
+"size": 155002
+},
+"looks-bodydexint06.bin": {
+"sha256": "31df504775609c134a608f5808ba34c9bc45ab66312329169a197080e015a1c4",
+"size": 622772
+},
+"looks-bodyint07-dexint.bin": {
+"sha256": "9f8c917f044d006d72424747a2e9aafb771db160aed9ef6a96a00320fc7982fa",
+"size": 157034
+},
+"looks-bodyint07-int.bin": {
+"sha256": "c3e797c1c513d6f23c9f7d765d34428362a3e4e40894a253598c4fd89ca35e70",
+"size": 144669
+},
+"looks-bodyint07-str.bin": {
+"sha256": "f9d2969a4d8d1d3d6e488335106c62537a77506015d2e39702fe6fcea12d0771",
+"size": 157190
+},
+"looks-bodyint07-strdex.bin": {
+"sha256": "2619289ed0e73e7e3f2c0f471e11ada8a00dda2e537701666330c218c59ae9e4",
+"size": 156897
+},
+"looks-bodyint07.bin": {
+"sha256": "49c3212ca0f784c32e189e0f3588271a43e78e3b1f245394d0128744a117585e",
+"size": 856550
+},
+"looks-bodyint08-dexint.bin": {
+"sha256": "09f0109ef168fde76b9d5d9c026e7f59fb013f25effa7d96689ac78886570cb2",
+"size": 147782
+},
+"looks-bodyint08-int.bin": {
+"sha256": "6a0eccb929425580c9108f16a9b7f247a92bb04fe126f3b09250620661f84908",
+"size": 131843
+},
+"looks-bodyint08-str.bin": {
+"sha256": "a1503dc4616adc419f5904d9732fa1df80c98d4a50662679c10d136f03007ade",
+"size": 149261
+},
+"looks-bodyint08-strdex.bin": {
+"sha256": "e53425bb4609f0dac50a6dcd9573e941649f2a709cc4b22696feb6c32c0e8f01",
+"size": 148157
+},
+"looks-bodyint08-strdexb.bin": {
+"sha256": "cc36e25f5614c08a7ae31761dfbff8f3460b653e9f21cf16420eb9bb15af4fc8",
+"size": 148141
+},
+"looks-bodyint08.bin": {
+"sha256": "52e8ec2d0d89b807ff44483fe5374021962d858f962a01c094be935662aef2e5",
+"size": 526216
+},
+"looks-bodyint14-dexint.bin": {
+"sha256": "545ebc0c5372c154abdb1582a7699cf38a3ea1ae8962505b7dc26b371e420a00",
+"size": 285233
+},
+"looks-bodyint14-int.bin": {
+"sha256": "1731ce42e3b265e76338947ca8390033b7413e5d6bf4db3c2121044ca278cbfb",
+"size": 282032
+},
+"looks-bodyint14-str.bin": {
+"sha256": "c5a332513f338ab2b227ea31f062023b11ad3416fa61e0d538e5fd4e278c78b9",
+"size": 286623
+},
+"looks-bodyint14-strdex.bin": {
+"sha256": "dd6b0d7aa0131dcffed3f3b45b1d671310ec2aba50adb4c3fe936797c889defd",
+"size": 286515
+},
+"looks-bodyint14.bin": {
+"sha256": "19bb0d3d06943f4525eebbf36a4a9ccda268a9fb3c91f803f324d5f271fd0505",
+"size": 843978
+},
+"looks-bodyintstr04-dexint.bin": {
+"sha256": "38d5675954f9915276dacd19ba36df19ac7fe5e7bf281478826d75a62f8f2162",
+"size": 168297
+},
+"looks-bodyintstr04-int.bin": {
+"sha256": "99e17d7de0c87c4860e64c1598792cf8dbd6e7740264d92c8d8a500ddaa88819",
+"size": 209476
+},
+"looks-bodyintstr04-str.bin": {
+"sha256": "431cc60cc2c22ec0b182017fad0f16a0e64882932c7b0f3eb55aa1805547bf94",
+"size": 169595
+},
+"looks-bodyintstr04-strdex.bin": {
+"sha256": "42f4ae07d87f905506f34b43b6f8124d3f6cbf7bfd83e4430ba8a71b3593766f",
+"size": 168928
+},
+"looks-bodyintstr04.bin": {
+"sha256": "96c95d777d0ad903ffb5920c286394564bfcff7b95f362e417f8212f0c4f4218",
+"size": 577724
+},
+"looks-bodyintstr08-dexint.bin": {
+"sha256": "a9b513b322dc989186501e093994a3905d60a9549de84eb0c3be1ed2621b52c7",
+"size": 199351
+},
+"looks-bodyintstr08-int.bin": {
+"sha256": "ab4ccccfa387195a8ec23b048ea5f89c91ee51810755ab3333b44d36f50896c9",
+"size": 186938
+},
+"looks-bodyintstr08-intb.bin": {
+"sha256": "30822922e9b15356d67fc64ba087af6560300f675fba9ec0c41e63f611515eec",
+"size": 186939
+},
+"looks-bodyintstr08-str.bin": {
+"sha256": "e1932a56f556592199d30ca775151948a479ee3a5ef44da8345166c8dfe06012",
+"size": 200401
+},
+"looks-bodyintstr08-strdex.bin": {
+"sha256": "12873015219aa532ac0ace4810fbfb6ff44d67843bcbf45283451f5ff9ec91d3",
+"size": 199799
+},
+"looks-bodyintstr08.bin": {
+"sha256": "38c17d3b99354dc1acb3bad227311196c2ac929e3203cec958787aad8bc8e1db",
+"size": 573262
+},
+"looks-bodystr01-dexint.bin": {
+"sha256": "546ed46695d77d450deb498a944b77058e78311100288603dcf5a6750c7d0b78",
+"size": 78124
+},
+"looks-bodystr01-int.bin": {
+"sha256": "1ea19a2d18913b43725287c28f340f2c6e0d43fbc815cdd73d296ee20b218f48",
+"size": 85858
+},
+"looks-bodystr01-str.bin": {
+"sha256": "7c3dd054dd9379ddcc27d57fc4f1eec6f9732d8e2062411a711456eca4f40cfa",
+"size": 79494
+},
+"looks-bodystr01-strdex.bin": {
+"sha256": "0475e034a8ed45b4e214b6d8c06ecb9622698c435e4f3387289cb4ba7014d392",
+"size": 77722
+},
+"looks-bodystr01.bin": {
+"sha256": "f9f11deb21423b022de01fc7370dc5186090866eacea1a614f682c76eab8161c",
+"size": 679016
+},
+"looks-bodystr05-dexint.bin": {
+"sha256": "7ca63ecd5c5d9184e2bc36a680ce96e2ca7469c836b178c36ada6c72b1b7ce73",
+"size": 125059
+},
+"looks-bodystr05-int.bin": {
+"sha256": "d14e0a4ea8148fdc5ef9e986945774797ecf36c8952d3ed703e35d686d393778",
+"size": 130763
+},
+"looks-bodystr05-str.bin": {
+"sha256": "b0239fcf17df215cf29833daea441297bef2f78cba7004cf62e8bff1ccff0c6b",
+"size": 125518
+},
+"looks-bodystr05-strdex.bin": {
+"sha256": "37e08405e29ed743e86c373bbe32d4d985af58fbe9676f16122e0865b1091cd6",
+"size": 124621
+},
+"looks-bodystr05.bin": {
+"sha256": "8f0208b82e2d0026d798049e7866cb779751df647bb6fd5e546fc422b5e2a0f8",
+"size": 848998
+},
+"looks-bodystr06-dexint.bin": {
+"sha256": "d30cd78bc271f8395b3826404519c3991e19a0524c8b40d37db6f679398c0c88",
+"size": 128008
+},
+"looks-bodystr06-int.bin": {
+"sha256": "3d269385d38fe83e45041c82a7038fc51122eb2e8e14881a5e8ad933d2ae88af",
+"size": 133510
+},
+"looks-bodystr06-str.bin": {
+"sha256": "bdaeaa8dfc82e31c04ea32928893c3144691e89097c141fccdd4ec24ae889428",
+"size": 127340
+},
+"looks-bodystr06-strdex.bin": {
+"sha256": "3be5d48c4508d3101b50d928bccc889a6241a543e62b4f5eb12f9c65945c8eb7",
+"size": 127702
+},
+"looks-bodystr06.bin": {
+"sha256": "286e2a326aec24bd0345c0f1921ab66559649269feee47b640110b695d669f94",
+"size": 622321
+},
+"looks-bodystr11-dexint.bin": {
+"sha256": "a288de1d8648e13b7317003a1956c39a926a79ea17ae0cc01264284eee320c88",
+"size": 120506
+},
+"looks-bodystr11-int.bin": {
+"sha256": "57a64c7704cdc544f96ebfe773f9eeecce447a5d4cce8fbebff4bb160f3c6937",
+"size": 117690
+},
+"looks-bodystr11-str.bin": {
+"sha256": "776504fa65c140cca009a36ccd98a62c8c666c4f4f0031f265a5482acbcbe857",
+"size": 126363
+},
+"looks-bodystr11-strdex.bin": {
+"sha256": "5f0e34f8c94529a7e9f4035d7c30a299cf49881924af219d90b2345bef348225",
+"size": 120918
+},
+"looks-bodystr11.bin": {
+"sha256": "f8bb0cf9ed835d6cb112a5f90cb7dee08d16fb0db9765b4964a8e394b3104ff8",
+"size": 950868
+},
+"looks-bodystrdex01-dexint.bin": {
+"sha256": "8e94f3eb792bd7cb31b350110458fec812be70273dc620a08a90cfc43ef87f55",
+"size": 61694
+},
+"looks-bodystrdex01-int.bin": {
+"sha256": "0746238e7344f471cf428c8c8b081149532e415a0283d0106d656e4d4f521284",
+"size": 65353
+},
+"looks-bodystrdex01-str.bin": {
+"sha256": "75a26173d05a388158fbce2abea5e558464cd872be4c896ce80b87236823e8a5",
+"size": 61227
+},
+"looks-bodystrdex01-strdex.bin": {
+"sha256": "a02d8b29afd7503b89dcdf748e81a48c6aed08bd69b29557fb1d5a5533b4c562",
+"size": 69089
+},
+"looks-bodystrdex01.bin": {
+"sha256": "2d3495052565a3fcdf265deecc441224c5735082c3c404712a168d24dbdde8eb",
+"size": 670423
+},
+"looks-bodystrdex04-dexint.bin": {
+"sha256": "4887afb68ad3252f25834763ed6c1fbc742344b4c82ad32734064e6f120d0f61",
+"size": 143347
+},
+"looks-bodystrdex04-int.bin": {
+"sha256": "c757c9d207b40bee1c35f25d6b52fbcbbd71e827b2917c8938faa37cd883ef20",
+"size": 145031
+},
+"looks-bodystrdex04-str.bin": {
+"sha256": "83c8beb0ab7f10d5acc9f11b75560026cc1e6a722a5cbb31266407c6dd85f148",
+"size": 137609
+},
+"looks-bodystrdex04-strdex.bin": {
+"sha256": "4e4f2a6cb3b1c3625c43abeb465810a537049ea92c9f02c2e887571de2caaf76",
+"size": 145331
+},
+"looks-bodystrdex04.bin": {
+"sha256": "8855c416c55612248946e1d0ddff44610176c64ee2852e2c3a5812afaed4f6b7",
+"size": 629399
+},
+"looks-bodystrdex08-dexint.bin": {
+"sha256": "3082c868a2cf8601e6090db9bddf48fb5eddeec65fc64c841fb2e9d88d2fbe06",
+"size": 195036
+},
+"looks-bodystrdex08-int.bin": {
+"sha256": "8dc330fece951e47786d1552d1ee35151ba4248941ceb069cf5669b5f72d84ec",
+"size": 200474
+},
+"looks-bodystrdex08-str.bin": {
+"sha256": "d791182491b5799aa2f49340f9221938d2a9ade3bd3505a2a25ffdf1292f141e",
+"size": 194317
+},
+"looks-bodystrdex08-strdex.bin": {
+"sha256": "79e5b2dacf363b3622806c4f4ef65aa47a491c25b03454a031e1450b8a7cb709",
+"size": 180304
+},
+"looks-bodystrdex08.bin": {
+"sha256": "34cd86a5b7bccdfda025f4fd4a57217b565cab1786ab13e27f393d8477555408",
+"size": 530392
+},
+"looks-bootsdex02-dexint.bin": {
+"sha256": "14456e170c224418e1113f31bd6076337c6ee7e7517ac7d1cf01dc796d991e68",
+"size": 105625
+},
+"looks-bootsdex02-int.bin": {
+"sha256": "7e7bde3453ed1c5ab15bda2046db1a7c4161831e86e8c586b2a38c543da1092b",
+"size": 106811
+},
+"looks-bootsdex02-intb.bin": {
+"sha256": "ba962691cea944b830b8990ace6fa89271e7af2653a001ab05a156b931507c1e",
+"size": 165838
+},
+"looks-bootsdex02-str.bin": {
+"sha256": "a859f06164e438621cc69c4c3ad3f18446bc6119ab101e83cd1dcce180b797b4",
+"size": 102937
+},
+"looks-bootsdex02-strdex.bin": {
+"sha256": "8635b9bf00da6afa73d676272e5dadad1b842f940987960a8ad74b9f05c02b75",
+"size": 106659
+},
+"looks-bootsdex02.bin": {
+"sha256": "54eafb8fbcc2780f69ac43dad52f208fef9ca91fb31452aef1b17976370eab5b",
+"size": 338160
+},
+"looks-bootsdex03-dexint.bin": {
+"sha256": "fcd0fbeece861d41f2ae168ebeed146e0cc4e6d50a457b4701a76fa96172120e",
+"size": 58256
+},
+"looks-bootsdex03-int.bin": {
+"sha256": "d72fa99531a46eef2b02be4305aa007f44ea45a44de490165ff086411d98e60e",
+"size": 58869
+},
+"looks-bootsdex03-intb.bin": {
+"sha256": "0ac7de1d32c96c68aa638d4a6a7bd934b9259fd315f1e7897a13550dcab4d525",
+"size": 119218
+},
+"looks-bootsdex03-str.bin": {
+"sha256": "b5f9fcffd1474909e705758bed27f7865c4bccc5636031fc8ab91cf3be2da270",
+"size": 59045
+},
+"looks-bootsdex03-strdex.bin": {
+"sha256": "62274e6c7f16d99173d09fd331193246df773e76c89c81e99b1496c0841dae07",
+"size": 59469
+},
+"looks-bootsdex03.bin": {
+"sha256": "ffaac79474412062e14fc27dbe2033e5b1c4ebd2176a3fd9ff91a9cf53cf1fa7",
+"size": 278596
+},
+"looks-bootsdex04-dexint.bin": {
+"sha256": "12404d725a8a332cd3ebdbc0dac1ddf4898f2a6252e681677524b18c0485f06a",
+"size": 124740
+},
+"looks-bootsdex04-int.bin": {
+"sha256": "1f54d777432bacd59dba12cef8c2a654c12c4b4cf1c5c947d774661a4d3c408e",
+"size": 127759
+},
+"looks-bootsdex04-intb.bin": {
+"sha256": "1768639f3ede7e6ad22274debf9df9a4c5086ac172f6a71e9b55852277b75d2c",
+"size": 186843
+},
+"looks-bootsdex04-str.bin": {
+"sha256": "6e35bec5cb423f9e01b6b75ee52d1534308ef2612951c795235e98f09df21936",
+"size": 127355
+},
+"looks-bootsdex04-strdex.bin": {
+"sha256": "410ca5f07e7d84d3ff11dc688aaad8dd4e86b53318c228a699a6a3dbea193337",
+"size": 124769
+},
+"looks-bootsdex04.bin": {
+"sha256": "c1275dabedeed7421272626ce277fa432d108107cb884feece768def27335365",
+"size": 292282
+},
+"looks-bootsdex05-dexint.bin": {
+"sha256": "72abd221240ca86b5e86bf7ad4edea4379d5662b3737ee03c5e225868fa5549f",
+"size": 83898
+},
+"looks-bootsdex05-int.bin": {
+"sha256": "c208f6665123a4eab54d5fd18de242da275fd5c7ce67acfa129ea0dad4d26f1a",
+"size": 84079
+},
+"looks-bootsdex05-intb.bin": {
+"sha256": "9e14a030a3c4451358a4447b76721f959fe12d622c53fd9e82558fd9d1e3f74b",
+"size": 144388
+},
+"looks-bootsdex05-str.bin": {
+"sha256": "70ee2229d41d42ac6a4770bd559f88793e8457f249a1f87fe4c3394635c9202f",
+"size": 77985
+},
+"looks-bootsdex05-strdex.bin": {
+"sha256": "ab10202880cef3ba62e9784d280eaadf84e32b6c73c41dc52ac53adfd281ed29",
+"size": 84726
+},
+"looks-bootsdex05.bin": {
+"sha256": "7ade8341b93c5b4a15cee0e5f9e5c10252d2b728f4ca5ca8cbb113eb541de843",
+"size": 263234
+},
+"looks-bootsdex06-dexint.bin": {
+"sha256": "601114804c1e8cda1c46ec35393f372efd1f194c8029610b7233fa3fdb8c93b0",
+"size": 42964
+},
+"looks-bootsdex06-int.bin": {
+"sha256": "0a1fc4664cb37ace9fd6c361a1eaf7cef12e319c1a113624b5355f530520a292",
+"size": 40768
+},
+"looks-bootsdex06-intb.bin": {
+"sha256": "4ebf9bbba2e5a1338d223201ad06729ec4ef88f3852b625f12483efaa31802e8",
+"size": 103421
+},
+"looks-bootsdex06-str.bin": {
+"sha256": "3c2155a8dc2187fb6f894685067daa50abc53afd0e04f513ce537eec6da257f7",
+"size": 43343
+},
+"looks-bootsdex06-strdex.bin": {
+"sha256": "8f74275fe20813a4aa789d2c7b4bf890f315df342e618c9e9e32bb1974f7ee2b",
+"size": 33922
+},
+"looks-bootsdex06.bin": {
+"sha256": "20d305b53d14ba7f7faf5fcb6eea7639e8372a9d4831be0b82f0fd23bee8f98c",
+"size": 354092
+},
+"looks-bootsdexint03-dexint.bin": {
+"sha256": "ea8180250daf49a796163f35e83fc15b953637cd245c5e867d44f0bc48115268",
+"size": 83280
+},
+"looks-bootsdexint03-int.bin": {
+"sha256": "e077f20204e09b19892ccd7a1d5b0c9c54f8d2a8aa5193a344dfa84df5463a96",
+"size": 54718
+},
+"looks-bootsdexint03-str.bin": {
+"sha256": "1ad54f8acae22361b7602b2dea7bc07bfb5ff988ea86d58e4f0bd1150e6f2c4d",
+"size": 58611
+},
+"looks-bootsdexint03-strdex.bin": {
+"sha256": "72362ee06f8b83cbc26f47d095139af5e1d6f1107e061c02daa410996afff8ab",
+"size": 84041
+},
+"looks-bootsdexint03.bin": {
+"sha256": "9877d09684e9b7e26a9f3bf1f820a23f530427de1cb948b4665e0a98fe3de510",
+"size": 264832
+},
+"looks-bootsdexint04-dexint.bin": {
+"sha256": "dbc51fcffc8f55c3b5df9282479d70143aaad4736b1113cd17d59b3dfc1a6d28",
+"size": 135233
+},
+"looks-bootsdexint04-int.bin": {
+"sha256": "5b8bf6c852f4becb78ee7650c94b334fb3b851c100725d3ff14d5530dd7bcf27",
+"size": 136030
+},
+"looks-bootsdexint04-intb.bin": {
+"sha256": "a68a4a2eb77e73ce2ec4ec661a07789d25ebe898aff8d1564a322245c6fdae53",
+"size": 193064
+},
+"looks-bootsdexint04-str.bin": {
+"sha256": "cb6f0a8b01dfc2799431ecce543100667e1b77cd07477ef47c7b08b79105559e",
+"size": 137877
+},
+"looks-bootsdexint04-strdex.bin": {
+"sha256": "443f70ff161ad621429590790f20faab3162b74355875bbb560b8c64a1be3ff4",
+"size": 136417
+},
+"looks-bootsdexint04.bin": {
+"sha256": "ef1ee1c4215a9756f28367ab5a43ab5617020c692b0e786b1b1775d7d3289713",
+"size": 225995
+},
+"looks-bootsint04-dexint.bin": {
+"sha256": "4901fa888d2ca3d6be8961e272b3dd0e58a06bb5092bea354b2657f47a8aaa72",
+"size": 77202
+},
+"looks-bootsint04-int.bin": {
+"sha256": "176f6957dbe3833270493dc052fe2a963d4f62e7d67d014adeb2161bb0e1ae04",
+"size": 71416
+},
+"looks-bootsint04-intb.bin": {
+"sha256": "327af9752ce117c8d0f5443854cd3f11fb05edb11c9ead72e89b71744c143e79",
+"size": 131822
+},
+"looks-bootsint04-str.bin": {
+"sha256": "c482e88aaa68753618d356e72b80ff3660fbf2934933662a3aaa921df5bbd95e",
+"size": 66452
+},
+"looks-bootsint04-strdex.bin": {
+"sha256": "7e57b1868ecd2b7a050ecf9d634a5fa50c75d7c3f455a80b5a97b5c2b76fb640",
+"size": 80358
+},
+"looks-bootsint04-strdexb.bin": {
+"sha256": "fa553cb7ade3b1b4ab43fbea0a63574033bb2fd903589de68f129c340274fe4c",
+"size": 80389
+},
+"looks-bootsint04.bin": {
+"sha256": "09e32a694f4e0ba0b926804ecb95dfeed91ea3d0aeaeb27ba23d6ad3126807dd",
+"size": 363294
+},
+"looks-bootsint07-dexint.bin": {
+"sha256": "85e7df50ee0376810a4b03f8a23b1eefcbf81d973a294bcbac0b19b589f5c402",
+"size": 145053
+},
+"looks-bootsint07-int.bin": {
+"sha256": "4dc1ff0e497381edcfe69c7f31999eaeaede8f59993cf20b33c1916150a9afd4",
+"size": 148396
+},
+"looks-bootsint07-intb.bin": {
+"sha256": "6646033de96ce0a34fc49bbda54937dd0358d3e818341fce1ec585dbeaf4a0f9",
+"size": 207489
+},
+"looks-bootsint07-str.bin": {
+"sha256": "72d3d3664dfd0cca4ee266ae12274f91264b71647e6dd96cfff9af0d0e55fbc0",
+"size": 145058
+},
+"looks-bootsint07-strdex.bin": {
+"sha256": "2c6d310409eaee01d3f02fc6d8afe38076e8b472ca643320953778a24f94623a",
+"size": 145315
+},
+"looks-bootsint07.bin": {
+"sha256": "2a8544928b490bd3456cda4c9b4785de869fc1a62158ed18d84ae571b2d323c0",
+"size": 342704
+},
+"looks-bootsintstr02-dexint.bin": {
+"sha256": "a89f6dd80a43737dfd242875d8286721af43c4315aa8dc0665b418a2d2b70760",
+"size": 164411
+},
+"looks-bootsintstr02-int.bin": {
+"sha256": "439a3663a67b7db6493e09cb607518fc9060b41cbf1ed15ee2a050a7fb63949c",
+"size": 163157
+},
+"looks-bootsintstr02-intb.bin": {
+"sha256": "80fdc6b842d75240980ba6beedd4b3bc8c425400d38ff9e86b7e978b808a0be6",
+"size": 222111
+},
+"looks-bootsintstr02-str.bin": {
+"sha256": "b24b3eb7b6e9a27aaf2b4a13491f35dbc8fb6992e10a96dc25e9e062d6c9fac8",
+"size": 130445
+},
+"looks-bootsintstr02-strdex.bin": {
+"sha256": "cee68de409c93142179922255ca585e6fd884bb9cbc13390b5ab8f5fcfe3d39a",
+"size": 166382
+},
+"looks-bootsintstr02.bin": {
+"sha256": "4dc814852dbf5b780cdd3630931e02798b0c20c67c16b32a27234180d7e1cdff",
+"size": 247781
+},
+"looks-bootsintstr05-dexint.bin": {
+"sha256": "0b4691d853a050bbae4a4df16ff2a2fc036fbd66030a7b8309cf8111c5134da1",
+"size": 89134
+},
+"looks-bootsintstr05-int.bin": {
+"sha256": "235ac54e95dea1cc8b497bbbed88515a1139ec97577bc2742c6138d200169295",
+"size": 86878
+},
+"looks-bootsintstr05-intb.bin": {
+"sha256": "301d9366cda87b70dda57c388edd6e2e68202c453bacf82694820503ddc8deae",
+"size": 147461
+},
+"looks-bootsintstr05-str.bin": {
+"sha256": "9eaf96ee2219c1329ee52b4c00dff63007d4ca678b352c1854f295d19ebb9157",
+"size": 91683
+},
+"looks-bootsintstr05-strdex.bin": {
+"sha256": "46d999b8edebcbcd75fd8306be0f289066b890ec54a02e45336e5f3db21a4643",
+"size": 88408
+},
+"looks-bootsintstr05.bin": {
+"sha256": "24b40880d7700f4a5736eb2c797a96bd9319ddeb65a1699cad3700187c127292",
+"size": 239455
+},
+"looks-bootsstr03-dexint.bin": {
+"sha256": "63e7cea8cc725683df316486586628f34400b5a9007ffe411e33211c0c0ac99e",
+"size": 105208
+},
+"looks-bootsstr03-int.bin": {
+"sha256": "16f049106ce937776d60f6cb8ce249ded6a2747fa777d41a5cb307a9d383b703",
+"size": 105097
+},
+"looks-bootsstr03-intb.bin": {
+"sha256": "255051a702ff56eb7b33c7225a3ef0aeb5b7407424ceee884f210d7516895163",
+"size": 165426
+},
+"looks-bootsstr03-str.bin": {
+"sha256": "0f4fcf85422d3a3c7dbae5c68b436f69f3264105da8894c757e1e9e579952c80",
+"size": 103609
+},
+"looks-bootsstr03-strdex.bin": {
+"sha256": "baf53b5cca09a6ff9d062a16be6a73197836e96434e1cb3d88e059424f177c9e",
+"size": 106678
+},
+"looks-bootsstr03.bin": {
+"sha256": "fb73dfae4e682d5819f2ce4fbcb217f12122f60b852ebeab2cc175cadc8e568a",
+"size": 384270
+},
+"looks-bootsstr04-dexint.bin": {
+"sha256": "4a3e7989adc2f121fd6630fd279cdd6854fb8fda465b352f29e70d8131e18855",
+"size": 60907
+},
+"looks-bootsstr04-int.bin": {
+"sha256": "7b865f6dfc056a6614f3f1e24cce8cc207907a7fd97dfde3979227653c62605f",
+"size": 61659
+},
+"looks-bootsstr04-intb.bin": {
+"sha256": "655fd00629fe668a7060839b2703d0703d1d29cfe4b0588cbfd8b679b5fbca4c",
+"size": 122764
+},
+"looks-bootsstr04-str.bin": {
+"sha256": "0c3cfc782df3057c74a1069dd7c28d62ce345045f84d14b88e2d36516dfa4879",
+"size": 62627
+},
+"looks-bootsstr04-strdex.bin": {
+"sha256": "732204fe82e4d596ee520fc1044e6588ba441d8be2d869cf5d6b02d1b48459c5",
+"size": 63207
+},
+"looks-bootsstr04.bin": {
+"sha256": "1dd259c58d74fd5f171689ea1abd52257c2c63ab96205b4917c89a586f62ff29",
+"size": 291240
+},
+"looks-bootsstr06-dexint.bin": {
+"sha256": "dd0fc190ba1be67eddbc67fa125de08cbd21cfc52e9e2b5d529089c4a2c0f18f",
+"size": 62446
+},
+"looks-bootsstr06-int.bin": {
+"sha256": "6ecf9a2b4613bf5026cb5b8e0922b20cb290ffdce367bf64b839dfd7715675a7",
+"size": 62294
+},
+"looks-bootsstr06-intb.bin": {
+"sha256": "de833890083fbd127c5cd2d2400dffa8bc6fc8a1051ee883e25a97a292a43c14",
+"size": 123101
+},
+"looks-bootsstr06-str.bin": {
+"sha256": "ae6cde96ab8c3ee747003a39466bfebecff6e75af29c893c36d9ca6a64be8331",
+"size": 62259
+},
+"looks-bootsstr06-strdex.bin": {
+"sha256": "d0f1ec3be8f4f079df64260593dd1e35a192cf366c71bc8b39e972760e57673f",
+"size": 62288
+},
+"looks-bootsstr06.bin": {
+"sha256": "eb6a36fd3423d01d6be76196a7123ba3c88d992c124159a8855aaacb75f8b5b1",
+"size": 232300
+},
+"looks-bootsstr07-dexint.bin": {
+"sha256": "73c7c09a654794f0b366fbc760f246c33f71a5e240a892b53ab4526d4fbfdd7b",
+"size": 52932
+},
+"looks-bootsstr07-int.bin": {
+"sha256": "281ab947b91fd492a483d9044f4ede17a02485030670a16e46889625fa0725be",
+"size": 52400
+},
+"looks-bootsstr07-intb.bin": {
+"sha256": "7c7f704e706dd124b6b0b60faee16c22e17d9aa19133e9f6d680e511748452ca",
+"size": 113235
+},
+"looks-bootsstr07-str.bin": {
+"sha256": "d77a083d9654e1d551160d65b4713dc4f83a3be5ba296759b28e34e62131b8dd",
+"size": 54267
+},
+"looks-bootsstr07-strdex.bin": {
+"sha256": "bc763fa83cd082e235f8cda188e9ceaf725a7e15854223d50deb3622221878fe",
+"size": 53530
+},
+"looks-bootsstr07.bin": {
+"sha256": "4bbb52a5393dfd1e1718fc0d329740eecf89b3338eba0d95b27d96369f6a09df",
+"size": 380974
+},
+"looks-bootsstrdex03-dexint.bin": {
+"sha256": "28445ac13ed4f24c5437f8df5a51419af615c047790ca52c9db0eab85a721242",
+"size": 96330
+},
+"looks-bootsstrdex03-int.bin": {
+"sha256": "dcd7cdf3ddcecd0bd3a025ad7a7ba1cf7f33f1285e9c1ad02d6c0871f5efe589",
+"size": 97919
+},
+"looks-bootsstrdex03-intb.bin": {
+"sha256": "05b1b7b912c28eb3633bc9fc22db9c5cb16316bd8d8ac23ebc8cf69ce6379825",
+"size": 158255
+},
+"looks-bootsstrdex03-str.bin": {
+"sha256": "8826dc0810813ae77562d5038a270ee2453f6ca909418a387208988d42b9a296",
+"size": 98530
+},
+"looks-bootsstrdex03-strdex.bin": {
+"sha256": "1fd8e97e6e98e90c70e13a48dc27b6176c5a78c3e395f2fafc0bda5a6b11e3fa",
+"size": 97553
+},
+"looks-bootsstrdex03.bin": {
+"sha256": "43e1b11dedcc78035da72f407521c6065ead2408086137c80c4c09bfeaba1fab",
+"size": 291271
+},
+"looks-bootsstrdex04-dexint.bin": {
+"sha256": "60567d41e87a11ea1336d20e0f45f6b9450b95150353243425f786d2ba0c02a8",
+"size": 82582
+},
+"looks-bootsstrdex04-int.bin": {
+"sha256": "9f555a38ece543013eb3e9ef861166f995872f04837bffbc141ba23d9132adb9",
+"size": 80137
+},
+"looks-bootsstrdex04-intb.bin": {
+"sha256": "ea07543b3912cd6dba20677937b2a8128d16d1ba176fb39be5d72b23a4b7ebf3",
+"size": 140606
+},
+"looks-bootsstrdex04-str.bin": {
+"sha256": "7fea5a6a19098b829a4d5006a9359163154dcd8b7a97b8a5ad8fe117af3ef0c4",
+"size": 81641
+},
+"looks-bootsstrdex04-strdex.bin": {
+"sha256": "5e317b0112168a8b1ed439d2f03b706368a34c85a3ac34102e7fe573c1fa3d8d",
+"size": 85210
+},
+"looks-bootsstrdex04.bin": {
+"sha256": "1ff8829e50479d1cb97f90d9ff49bd89eb6e0bac9a79d66df312f6dcd0c70f14",
+"size": 264975
+},
+"looks-deck-bloodsteel-right.bin": {
+"sha256": "1c310bbef01d8d2ac0bbb03912ffbfe464d0fdc9144c3f44827bc4e503e1582b",
+"size": 7168
+},
+"looks-deck-bloodsteel.bin": {
+"sha256": "883a9266a51956f500cbe4c95663881c3aba98e7805cbbaebfccf40a54347d5f",
+"size": 1174089
+},
+"looks-deck-bone-right.bin": {
+"sha256": "e96d15b272292b3545ccad2db2ad68e7702c711002d53024f836b817a96b3f0c",
+"size": 2232
+},
+"looks-deck-bone.bin": {
+"sha256": "c1303dafec5d13161cfd58f5ba368579e027a0fb29d3ce8135c699e7750d45d3",
+"size": 1183455
+},
+"looks-deck-chitin-right.bin": {
+"sha256": "9fad25a1b13d170f8cbc0b17e30391721b215774f1321903aee0488f446c285d",
+"size": 12986
+},
+"looks-deck-chitin.bin": {
+"sha256": "f0cf0c1d725344659f7e92d7244df3069ac8c63ccb752dd9589192e955e9511d",
+"size": 1185569
+},
+"looks-deck-copper-right.bin": {
+"sha256": "6d89a282e410401e61fcc6d92ac9c68c730f79459be37768b965a8926cfda7d8",
+"size": 1784
+},
+"looks-deck-copper.bin": {
+"sha256": "510db05c830bc806b381f0ac914ea21ef1f8cce150ae26e51b09df3d726a6004",
+"size": 1218177
+},
+"looks-deck-driftwood-right.bin": {
+"sha256": "0abaae413881805b2f758c60fc8d0422748ba1485ba40c0e075ab507e0102cb2",
+"size": 12294
+},
+"looks-deck-driftwood.bin": {
+"sha256": "909c1f4cea42330351cae34a097d93f2056ef3a6c9384f8643a3d89d3f8f3653",
+"size": 1111004
+},
+"looks-deck-drowned-right.bin": {
+"sha256": "e0d142a18d3507d29a5b27b002e64c82d65055249b1daf8d89ee607aa2c7ebf5",
+"size": 3976
+},
+"looks-deck-drowned.bin": {
+"sha256": "c2adfc75f3dd02171270db0ef556bea5f5301f87f79e91a8e16528a4cfd898d4",
+"size": 1312258
+},
+"looks-deck-ember-right.bin": {
+"sha256": "e31d19417f274b8ce5bc01045e23d80c64b38f14bd74d198733afacf3916c6b7",
+"size": 2252
+},
+"looks-deck-ember.bin": {
+"sha256": "77b66ac0be6c4b386d66f8a90d4337f3007cf633095cbed930be1037015b87cb",
+"size": 1323098
+},
+"looks-deck-gilded-right.bin": {
+"sha256": "b56a013026506dd666d3d75bee1a9387cca5caa0f31df5f945fb9b8655bc655a",
+"size": 2484
+},
+"looks-deck-gilded.bin": {
+"sha256": "95bc223b3aafa3a574f0119ce8a43b18dd3cfe335b4e158906815c16d2848a25",
+"size": 1254315
+},
+"looks-deck-glass-right.bin": {
+"sha256": "380c220f5205366077a9bf8342f9e3e450df2e99a61a3fde879a13e2be406c03",
+"size": 1900
+},
+"looks-deck-glass.bin": {
+"sha256": "d07c2a6660f009a1352d38ee327c4ed4b3bfde70e0af6e3f53b2e8e6de2b2b0e",
+"size": 1280584
+},
+"looks-deck-hide-right.bin": {
+"sha256": "4e5e8873b0f6da5a8862b411d61fa04573f687706f59bf191f9a39065e96a7e3",
+"size": 2370
+},
+"looks-deck-hide.bin": {
+"sha256": "db9eada4d9155bd68bf62a432b23654d9a6a1d7bead998740638781c576a38ac",
+"size": 1283711
+},
+"looks-deck-iron-right.bin": {
+"sha256": "eea1ff30b1b2729b85eadca1ba90bcb2bd9c755ab704b8ccc5bd87e4b8e522f1",
+"size": 2243
+},
+"looks-deck-iron.bin": {
+"sha256": "02cfdf847e4e3d345dfdcce350b3c37b698a800f7155af1257e87c46e14f8940",
+"size": 1227043
+},
+"looks-deck-jade-right.bin": {
+"sha256": "cd1602db8ae498825dd5f54f82de7a424d32a20f7a36ffca982f1d754cfb7124",
+"size": 6119
+},
+"looks-deck-jade.bin": {
+"sha256": "ba46df2e9b3c59ec576b51a92cc396d11349bdbcd6b15a938bbb9d4ec2b9e2b6",
+"size": 1024039
+},
+"looks-deck-plague-right.bin": {
+"sha256": "f7da8ace1a4ed74a21416aeb3c42da517f2972a45975d415cefed4b10ce4e24a",
+"size": 5161
+},
+"looks-deck-plague.bin": {
+"sha256": "694991da0fb0d5565de995e3d44494039586be153a2b1fd50a696db5c7e3892b",
+"size": 1211593
+},
+"looks-deck-royal-right.bin": {
+"sha256": "5e57b75b8aa861b3d515eff590d3d7698f2f0f4aed5723f5c3ba75d10fcfdd79",
+"size": 9389
+},
+"looks-deck-royal.bin": {
+"sha256": "8e842e4098b96ab74f27f208205046854764c4c84e01944a5ca445c2d2cf5eb3",
+"size": 1299776
+},
+"looks-deck-saint-right.bin": {
+"sha256": "5d89f0d1d9c38234e9fdb0a4a710cb8df9516c00577a1c1921e2cb58c3bac950",
+"size": 4857
+},
+"looks-deck-saint.bin": {
+"sha256": "0256b8c4a431f0db3f790cb1b9b2afd0a1de86a8764c0fe89ceba63220eb5fe8",
+"size": 856329
+},
+"looks-deck-sealed-right.bin": {
+"sha256": "4072d1e3c2036680cf7435264e44481a64a5213fa8afa88abf93bab5da3a9fcc",
+"size": 13458
+},
+"looks-deck-sealed.bin": {
+"sha256": "3b9f20477f63a0ee5ae52292c3f346643f416b4109a8469031cc9406493c9490",
+"size": 1259513
+},
+"looks-deck-silver-right.bin": {
+"sha256": "0c90cd32834d787c94e6a0a25d1bef8ea724bce30a687c6d457a1caed930a991",
+"size": 2122
+},
+"looks-deck-silver.bin": {
+"sha256": "02790dbc32c12c9734133bef54a8d2d399f46658adc9080f7a46ffd457c2594c",
+"size": 1269960
+},
+"looks-deck-slate-right.bin": {
+"sha256": "b1314917037562cda1522a7e91054361e56fbf3aa93175d83ba403e7710e695e",
+"size": 7354
+},
+"looks-deck-slate.bin": {
+"sha256": "2163a85c0fbda93a42509335e1e743a8d7e2f4517f6e7ca81d0a9513e62c64d7",
+"size": 1194272
+},
+"looks-deck-storm-right.bin": {
+"sha256": "7fd2ad741c28253173dfa56bf73d4f77d465cecca1c496c64f8876bdbf8ac111",
+"size": 4850
+},
+"looks-deck-storm.bin": {
+"sha256": "2429a66b137aa95db4db5e684aae5037b91c21632daec651beed9ae570cff54f",
+"size": 1174686
+},
+"looks-deck-tin-right.bin": {
+"sha256": "bb0f81ccef39e3fd12de5cef927f9edb32202c771862622819c62e7b20e32fed",
+"size": 2126
+},
+"looks-deck-tin.bin": {
+"sha256": "1418fd03b698b68a8352fa155bef38f71bae4220fbc5cb9c67568f56da233aad",
+"size": 1224668
+},
+"looks-deck-void-right.bin": {
+"sha256": "ab1a2c6a7b22d9f5fc506aefae88014115a0d90a98f20bc2da658edd61a0400f",
+"size": 11770
+},
+"looks-deck-void.bin": {
+"sha256": "7e42bf80dd5e365d87ba54544ddb432cf29318d44a909b05492e3ff2ab2cf338",
+"size": 804383
+},
+"looks-deck-winter-right.bin": {
+"sha256": "d654984567c58a3d60c86cc87e2edae71dc8d3c7c399639d7a826158c393f3ce",
+"size": 12884
+},
+"looks-deck-winter.bin": {
+"sha256": "60ad92ded36663015fa76add703c1bc425e45537eaaa769e82005884492b80de",
+"size": 1074525
+},
+"looks-deck-worn-right.bin": {
+"sha256": "a9599f4f81f8a68ea20b597eb118c37fa09109b0eb4f959dc299220fade566f7",
+"size": 2469
+},
+"looks-deck-worn.bin": {
+"sha256": "9009d8e5f076d3e9530183b8a2b4e1828222559ab7cdbefab461aac19071e3cc",
+"size": 948462
+},
+"looks-fan-bloodsteel-left.bin": {
+"sha256": "d2f85a75e8e9f66651ae5ae695ac63a97922af32a0578d50fffff8e6aa7b6b36",
+"size": 24703
+},
+"looks-fan-bone-left.bin": {
+"sha256": "a3cbb70c1ad5f5711959081b7c8d47782297badbe0edc42973660815caa1a924",
+"size": 7275
+},
+"looks-fan-chitin-left.bin": {
+"sha256": "e5d52484891219ce0d94058bd0bdcc8e0238d3847c9bfa42e8ff6433cbcec5b5",
+"size": 45666
+},
+"looks-fan-copper-left.bin": {
+"sha256": "15541bc3c1f2e6ee8a4d39f361d667152f77804a161e350e9bf752a49eb14a3d",
+"size": 5596
+},
+"looks-fan-driftwood-left.bin": {
+"sha256": "8c00ad0d7cc1b457cd6011f1b073bf818c98e51d68603da86cccee87553efdfd",
+"size": 42950
+},
+"looks-fan-drowned-left.bin": {
+"sha256": "e58ea040d25fea40abfba9b915cb92886dc043580c596ebf540ceaa8f075e2d7",
+"size": 13780
+},
+"looks-fan-ember-left.bin": {
+"sha256": "8e5efbced295579002a5c92852d84222228dd710681d2126d9ef1a0e6315a518",
+"size": 7329
+},
+"looks-fan-gilded-left.bin": {
+"sha256": "621b15f861a65827e091efa8417c1c3bf3e090fb3f7d3eec7098a698fbed329b",
+"size": 8184
+},
+"looks-fan-glass-left.bin": {
+"sha256": "a5509917fa04a20fd5b427a5c9b5312112d679c76e2fe546e8499af8b79c26ed",
+"size": 5995
+},
+"looks-fan-hide-left.bin": {
+"sha256": "cbbe80f1858e130d8b4de45e12af275d76006509e8d2ce8ccffc5fb96239881c",
+"size": 7767
+},
+"looks-fan-iron-left.bin": {
+"sha256": "a7d0b39f1169ea08ec2bfecbb0285e2dcabb4d1044285fc59c70f8e04217d85d",
+"size": 7305
+},
+"looks-fan-jade-left.bin": {
+"sha256": "2cd508de42cdffd5102cd8e0929bff7ca1c3f217b7d5d1ad27dab78fe80fb71c",
+"size": 21498
+},
+"looks-fan-plague-left.bin": {
+"sha256": "9c0bfd8514156cf6096b893e4032e50b02473370ff667e0c6e0bea23e528a71d",
+"size": 18124
+},
+"looks-fan-royal-left.bin": {
+"sha256": "53605416a52e9533bc87dfed1a426695ce98c85b87791f46f0b8483d643c75b7",
+"size": 32554
+},
+"looks-fan-saint-left.bin": {
+"sha256": "d4acd5cf8a45b729edadb04f7fda09c099d7f7cde120a93ec12fd6a4bbbdb232",
+"size": 17011
+},
+"looks-fan-sealed-left.bin": {
+"sha256": "064fe8dc922289efde06595ab58eb315dbbdbdc932598e5dd7c58b3960ab945a",
+"size": 47500
+},
+"looks-fan-silver-left.bin": {
+"sha256": "979e6a544af7dcca42300e0f6aa037bf7f336c7d802d4762aa48f530f058083d",
+"size": 6831
+},
+"looks-fan-slate-left.bin": {
+"sha256": "acb6cbb763fcc16af16a1b36f81f1e528800dde0e9db4027d2e31929351d216f",
+"size": 25503
+},
+"looks-fan-storm-left.bin": {
+"sha256": "c6d0a77a11d430382613249243ca050484ca597edd640f60323f3fbbbd24dfe5",
+"size": 17008
+},
+"looks-fan-tin-left.bin": {
+"sha256": "08d0f4c33e4570b3b47492371386d57270890232649834a94f952d322cf45cef",
+"size": 6847
+},
+"looks-fan-void-left.bin": {
+"sha256": "6fa5271dfdfc162818cdbfc43358df8c028593abade7de764bdd9a922b4bcd25",
+"size": 41444
+},
+"looks-fan-winter-left.bin": {
+"sha256": "e2672eb41ca5130f432bd800afba688c6550d10418b7b1e225c9ef0862a383f4",
+"size": 45217
+},
+"looks-fan-worn-left.bin": {
+"sha256": "0e8b28759d56761b91bfc8b56973ac8823bb2bcfea72bb25ef51a8a29768ae32",
+"size": 8154
+},
+"looks-glovesdex02-dexint.bin": {
+"sha256": "5e12a65a027b828d944e967d317bde31a591eb84eafd32ab2ed1dc3b5bee49f2",
+"size": 49092
+},
+"looks-glovesdex02-int.bin": {
+"sha256": "da045c65487ba6cca154ab3caf9fe71a9692fc7f632c500de491c5c0f813755a",
+"size": 49733
+},
+"looks-glovesdex02-str.bin": {
+"sha256": "28eb876886bf7e6d8571a4fcb3664269ffe39721fb72862f7f4487cb9c3d33a5",
+"size": 50980
+},
+"looks-glovesdex02-strdex.bin": {
+"sha256": "0f4156361d5f15875e9e098bab163cef5e90c728fe9607643271f5879c83b868",
+"size": 50979
+},
+"looks-glovesdex02.bin": {
+"sha256": "2be903c550d9fb8b9e23083a7d98c71ec1d693f3638c25ddb107e240bae5ced0",
+"size": 220265
+},
+"looks-glovesdex03-dexint.bin": {
+"sha256": "9f9767b240251e1d4229a3ecdc38e71a40139cbdc78c419f5aee4c76f69f446e",
+"size": 69124
+},
+"looks-glovesdex03-int.bin": {
+"sha256": "fdc0a03adc91ab4888a7d81a903bbc5bdd4290244270920c6e5f8cde90dc40b4",
+"size": 74167
+},
+"looks-glovesdex03-str.bin": {
+"sha256": "90836aaab2f0a4b771ca746d12e3dcedeab495cb5f94ea0f3c69a4b4309aef72",
+"size": 92357
+},
+"looks-glovesdex03-strdex.bin": {
+"sha256": "0f4d30d9fa42ef48387cd76f79b20c17e779feaeee56476601961278c8a0bce6",
+"size": 83098
+},
+"looks-glovesdex03.bin": {
+"sha256": "74f6a94d841b1814243d5277b8045e38fb639b8ce0de426f32d806312b177713",
+"size": 137495
+},
+"looks-glovesdex04-dexint.bin": {
+"sha256": "c3686d9c642ef90c599866dd78232a0526cad4f428c8eabdb483142ba323006b",
+"size": 49806
+},
+"looks-glovesdex04-int.bin": {
+"sha256": "a70a177d17edb26a44c50180bb85d527fa8ee7c9a65e05ce7cb73326aed99e61",
+"size": 47218
+},
+"looks-glovesdex04-str.bin": {
+"sha256": "fdfd2cc9a021491f494facaae19265432b09d7174a33401efa04e2329bea7a75",
+"size": 50316
+},
+"looks-glovesdex04-strdex.bin": {
+"sha256": "d062c58e4e7875592e0d246c90e5aa97fcf9711818dcc85e690eb033263afecd",
+"size": 49298
+},
+"looks-glovesdex04.bin": {
+"sha256": "cc5f3e5c3a96b9cfbc415ff8b16cc177f1f2e71a080f0bb8f02ce6eef7ac8cac",
+"size": 60045
+},
+"looks-glovesdex05-dexint.bin": {
+"sha256": "bec7d685612a821839fa2098a5269b554e6735a0a988fccd6faba7eb2404198f",
+"size": 81190
+},
+"looks-glovesdex05-int.bin": {
+"sha256": "d32c0aee9ed453b017c41f41555bc91974d4ebcc4102eed3ebe8dfe853104e4c",
+"size": 79352
+},
+"looks-glovesdex05-str.bin": {
+"sha256": "2b736e49c622267ce424d3e0246f0f8dca1117f810a9a710b72667bad7e05039",
+"size": 79504
+},
+"looks-glovesdex05-strdex.bin": {
+"sha256": "6013bfd9fa856455a882ecb081b179960d107a20b61e4b9764ef0d5e0609ff7f",
+"size": 78535
+},
+"looks-glovesdex05.bin": {
+"sha256": "297c56ed0fed62e9fe530c671938139fe4ce17d506bfba7fa7723dd4718387d5",
+"size": 62428
+},
+"looks-glovesdex06-dexint.bin": {
+"sha256": "ca073bacf1267c48971714ec24ae8667d1396bda4f679747b5ac8fb7b63a098d",
+"size": 48831
+},
+"looks-glovesdex06-int.bin": {
+"sha256": "95212733892eaf54dbfb22b346973debf7727ea3d6df170c09f68809611407f2",
+"size": 48446
+},
+"looks-glovesdex06-str.bin": {
+"sha256": "cc284a7886833b042977385244c89f0f2605b600b5112a19c35671643cd0cfe0",
+"size": 49411
+},
+"looks-glovesdex06-strdex.bin": {
+"sha256": "5324065c79f5a04ba8fe1938dca8fe333d86678e38b8174eb0ad4f8e1c4436da",
+"size": 50558
+},
+"looks-glovesdex06.bin": {
+"sha256": "3c01422e5b8408aadbcd2f50a680e6a00f37c6b5482ac95e31d3b27d8efdd8e6",
+"size": 55603
+},
+"looks-glovesdexint04-dexint.bin": {
+"sha256": "e340e21b76a324d235fa52947faa03ea38818e2379081157a38ae31f832c21f1",
+"size": 94803
+},
+"looks-glovesdexint04-int.bin": {
+"sha256": "5f2e4c8fed704397cdfa22fc3c43b344a5afb3200acd7caf2f7b25c2096a86cf",
+"size": 94015
+},
+"looks-glovesdexint04-str.bin": {
+"sha256": "e4174f02ca2c8e7389f8f88febd2b3dc2858c78eda217e5db0c83a8b025957aa",
+"size": 89553
+},
+"looks-glovesdexint04-strdex.bin": {
+"sha256": "5999288af8f27f38fb90222b9dfdbaf0df4991823f84959942fb047e016f5388",
+"size": 89971
+},
+"looks-glovesdexint04.bin": {
+"sha256": "9bf1c5370d348d8ba92e4074e974c8c68ac3082e849be736409be72af500ad8b",
+"size": 58360
+},
+"looks-glovesdexint05-dexint.bin": {
+"sha256": "8efcc239054a8634fefc578390035f38c992b82c447b78d1501b6652573dd2b3",
+"size": 39588
+},
+"looks-glovesdexint05-int.bin": {
+"sha256": "04598333b32ab5c31f52694b3195fcc49815098dfef4de83456535ac5e3a6c4b",
+"size": 38641
+},
+"looks-glovesdexint05-str.bin": {
+"sha256": "4a8a0a624b604c95f6c08e1756a0b4350d33a7d12810246fc917c557a327b4a5",
+"size": 39973
+},
+"looks-glovesdexint05-strdex.bin": {
+"sha256": "1e9f5ed48b455b1207eaffdfbb697d62bc1654c580b73c50ba7d79e4fc656b46",
+"size": 39991
+},
+"looks-glovesdexint05.bin": {
+"sha256": "86f44b852784303ad9e3d2c8e454066332004552c4eb14c9fda461f2cb127cf2",
+"size": 65578
+},
+"looks-glovesint04-dexint.bin": {
+"sha256": "fd4820e3eb7b3b9d45d4e0a49a764db6ea3bd1f3cfe6c85a1c277eae583a9559",
+"size": 79725
+},
+"looks-glovesint04-int.bin": {
+"sha256": "ad5b2f031b86dcf88e840db5d39b9e13334b439ec650b04a7dff522acd70671f",
+"size": 80584
+},
+"looks-glovesint04-str.bin": {
+"sha256": "fdde062ddafb3da4a18a636e4662ec674bb71cb7505f65a9ca92165f5d207518",
+"size": 83249
+},
+"looks-glovesint04-strdex.bin": {
+"sha256": "33c0e6c7bdb0df7c4c0a6d08a68cadffd5bdb85e05065968a17e305db50a1417",
+"size": 79642
+},
+"looks-glovesint04.bin": {
+"sha256": "273ca92e932754bbeaff9b964d4c86c44b517d5dfa4f38514fced6b5a627b548",
+"size": 51569
+},
+"looks-glovesint07-dexint.bin": {
+"sha256": "834ad6705aa054d171a3bba1f988e2b7ca5d8f2a03e50ba1d928895df9c00f1f",
+"size": 43729
+},
+"looks-glovesint07-int.bin": {
+"sha256": "449d31216cd8a0de40af51696d009306c435ec499f42105fc10dad4fe992ecf2",
+"size": 43746
+},
+"looks-glovesint07-str.bin": {
+"sha256": "3ffc44f76b0eadbbe400c3aa301cfd07ddef0b54aaad3d1a427317f2bf57d8bc",
+"size": 44993
+},
+"looks-glovesint07-strdex.bin": {
+"sha256": "f529d9f37d6406506b7420a156ca970edb9f382197d8f9b7a60a78f9203e7083",
+"size": 44218
+},
+"looks-glovesint07.bin": {
+"sha256": "7304fe4e5eb9bb97e10e8eb97c23e329d76c84474a37ff33c0cda9c57145b770",
+"size": 57533
+},
+"looks-glovesintstr02-dexint.bin": {
+"sha256": "4750efeb236afe66394e3cef0bbffbdfb34d11550c0e4022f43a745f98775553",
+"size": 85196
+},
+"looks-glovesintstr02-int.bin": {
+"sha256": "8aa7a6d356b62c11ec90e89cf5efa6d3f80675be4f4d1716d2741ee12c8be00e",
+"size": 84408
+},
+"looks-glovesintstr02-str.bin": {
+"sha256": "9137883580189b5e9b948556bb77b5ab8559a5f76445387f66f3f12188514e9e",
+"size": 86201
+},
+"looks-glovesintstr02-strdex.bin": {
+"sha256": "3846ef9caa6483772e55699ac66cff06f6c81adf55f026085e27884490efabb7",
+"size": 85269
+},
+"looks-glovesintstr02.bin": {
+"sha256": "4258243c2492467a07a984782c32ec856216b990d8c991a7b04e944c6bdd33fd",
+"size": 58312
+},
+"looks-glovesintstr05-dexint.bin": {
+"sha256": "79252c70dfd766ba0405db06d87714cb66adbf8473d65b9b4dfe90051f4ee541",
+"size": 61193
+},
+"looks-glovesintstr05-int.bin": {
+"sha256": "edb324d171f367b357be1f6e4a399868d751e2ea0c2254888bc864da7b1048bc",
+"size": 58498
+},
+"looks-glovesintstr05-str.bin": {
+"sha256": "8c525afdab1a7f751d1ff4a0ca1dd30896bec32758e9044e2075c44d75f32d62",
+"size": 59733
+},
+"looks-glovesintstr05-strdex.bin": {
+"sha256": "ae9a40feedb2548ebd1adf72ac125ca0908929562b6af0a2e384bec89dddc0c3",
+"size": 58301
+},
+"looks-glovesintstr05.bin": {
+"sha256": "1b61ef4028cfd6ef8bb1484dab2a13a1dfa020897d13a87e44bb023d85f94122",
+"size": 71380
+},
+"looks-glovesstr03-dexint.bin": {
+"sha256": "91ee1c08ad949e8f58e89cbfab389cd62120d29ecfb6a53dab4b873b009a1037",
+"size": 63573
+},
+"looks-glovesstr03-int.bin": {
+"sha256": "03445426a7d2b2b7d946eede9868294ff2c889d65428269f9d8df3a8e6a7fec2",
+"size": 60663
+},
+"looks-glovesstr03-str.bin": {
+"sha256": "76cc35d21bb03408e40310e6c473ee494e7aa21914667f5c3ba70d9fbfd679d5",
+"size": 62896
+},
+"looks-glovesstr03-strdex.bin": {
+"sha256": "9a0639b0dcfb88e3e962981735a1566baa930916b86f4ed67760be4a7a60a24e",
+"size": 63209
+},
+"looks-glovesstr03.bin": {
+"sha256": "24427607ea729047398823aede2bc5a6de4a9bb1abb5859fa3480c267df9cd36",
+"size": 211751
+},
+"looks-glovesstr04-dexint.bin": {
+"sha256": "e197746c9399ea3adb84724dc98a0684815754b15a7438c46273369949f43507",
+"size": 77696
+},
+"looks-glovesstr04-int.bin": {
+"sha256": "8dbed35b8bcfa2d697edac9c12210385a776f6d9be7b71b2805bb6f2060514a6",
+"size": 81932
+},
+"looks-glovesstr04-str.bin": {
+"sha256": "188d506b98c68d5e70ac82e5ac23571f50809546ec6a4297f88f33602272866e",
+"size": 76261
+},
+"looks-glovesstr04-strdex.bin": {
+"sha256": "16456c9884c4e9e05bd7777df7f63696bcf7e86494b34d8e2798e398d5b39f14",
+"size": 77721
+},
+"looks-glovesstr04.bin": {
+"sha256": "9af704cbcf7c050f420486aeb735bb47dc2cdf3ab1db1395d0a196ea8d2c9abb",
+"size": 166670
+},
+"looks-glovesstr05-dexint.bin": {
+"sha256": "63a4fd633b5549fdc40c6f8a891b18508b094e9d0d08e7c4f5cfaadbfa436f28",
+"size": 169697
+},
+"looks-glovesstr05-int.bin": {
+"sha256": "f2470e8f6d55e4b02ed95e8486f11ddeadd94dbb8aa87ffcab1835456d465463",
+"size": 163500
+},
+"looks-glovesstr05-str.bin": {
+"sha256": "387b553dde74ba164f8c1f85269358ca0d5fbb5cad76632551bceab3f4323e44",
+"size": 171060
+},
+"looks-glovesstr05-strdex.bin": {
+"sha256": "044644a1d808b94caba5b21eade08a3f7db3495a47a65d7290779bca1acb8f43",
+"size": 168412
+},
+"looks-glovesstr05.bin": {
+"sha256": "b229c2df584712a6391ec0a53464464224a4547083228c9cac63861c005dc846",
+"size": 142479
+},
+"looks-glovesstr06-dexint.bin": {
+"sha256": "0bb8921795f9c3577405221947203867c56f2006472d2b91d856347073375e72",
+"size": 54875
+},
+"looks-glovesstr06-int.bin": {
+"sha256": "06e768a5170fbb05cfa8999f8da09befb179a5db013d89428e968b126a77d91a",
+"size": 54581
+},
+"looks-glovesstr06-str.bin": {
+"sha256": "c3e9b3acd7a9053d2b29e17586b59e69aa0703977d1f94d70bbfebf6b730800f",
+"size": 54384
+},
+"looks-glovesstr06-strdex.bin": {
+"sha256": "a4cfd23e9643cdb888648f3e630959a84adf1303fe2278206b70670e5b1d7f12",
+"size": 55005
+},
+"looks-glovesstr06.bin": {
+"sha256": "9b99dda96d9b7131782ada16487b72a9663a1e688c3f658533f45e550578827d",
+"size": 155201
+},
+"looks-glovesstr07-dexint.bin": {
+"sha256": "b7cff49b70cee813283c014e7008e79f623c5337171bd15e0071b7261cc0d33c",
+"size": 51076
+},
+"looks-glovesstr07-int.bin": {
+"sha256": "49b14fa85ad9e6cfb5afdc5b50d7adc85a46b8e77aed309448a33dd0a62fc3f2",
+"size": 50156
+},
+"looks-glovesstr07-str.bin": {
+"sha256": "35901837689bfef8c37f1033a1fb1987c028c5b2352c94bbeb224704687ae5e0",
+"size": 50031
+},
+"looks-glovesstr07-strdex.bin": {
+"sha256": "b92159acf9577e33c400061bca74b38e9f343848fcf538887d3c4aa4b9460e1b",
+"size": 48881
+},
+"looks-glovesstr07.bin": {
+"sha256": "d5d74da3c0f3d4e17b3ec494b015f4c8f88514d3939cec5dfbf84d187e164aed",
+"size": 219845
+},
+"looks-glovesstrdex03-dexint.bin": {
+"sha256": "db26949f0cfe4a8cc32652b33b8845433e255945caaae7fa66ee87f8a10121d0",
+"size": 45680
+},
+"looks-glovesstrdex03-int.bin": {
+"sha256": "0986fc57262bc2e178b785cff73a88d6f752c3d16225b610ee8e6e2ecc7f5571",
+"size": 45981
+},
+"looks-glovesstrdex03-str.bin": {
+"sha256": "0e76046a83fc0c4ffe45503139a52b13281db9da9e26ce2a2ac5c84ef68888ab",
+"size": 58587
+},
+"looks-glovesstrdex03-strdex.bin": {
+"sha256": "b578756b9020ffb7a82bf069151070afd76afb757df989907aadb98abc47f3ca",
+"size": 46086
+},
+"looks-glovesstrdex03.bin": {
+"sha256": "6eb5c214ec3972bba24d64dd1a48a5ecfab287b4a5e0af3486dcd846d46be0da",
+"size": 143692
+},
+"looks-glovesstrdex04-dexint.bin": {
+"sha256": "937637150ef4c8087fdea674f433d36cf962ac39375504792dbcf72d7602159c",
+"size": 16432
+},
+"looks-glovesstrdex04-int.bin": {
+"sha256": "dc94013481b8b29242ecedba2a99f20303a246eecb2614877972ef61a976504a",
+"size": 16501
+},
+"looks-glovesstrdex04-str.bin": {
+"sha256": "d426e2da151848b2b6018f20893d993040b196cf6577c71b60b58263d3db3984",
+"size": 17515
+},
+"looks-glovesstrdex04-strdex.bin": {
+"sha256": "16f076d6e5a7c7a97fdfbdf1f526cc8f0821b6e7ca042e0abaa1296d42a46a17",
+"size": 17554
+},
+"looks-glovesstrdex04.bin": {
+"sha256": "06c7875f7334fb9daf2d8efd9c8e1ca6cdc9ab3851c7115c605c79c305016f59",
+"size": 55854
+},
+"looks-helmetdex03-dexint.bin": {
+"sha256": "181e0218abee4209e3d1a8afb5dbac6fba1fa77a78e27235684674b4feae5592",
+"size": 14640
+},
+"looks-helmetdex03-int.bin": {
+"sha256": "75e510f42ba753e606a58aeba9678b188eea58eb3f6b0f3e6b300ee22e139c1e",
+"size": 14271
+},
+"looks-helmetdex03-str.bin": {
+"sha256": "13b5d9fb868232cc55bdf5f06613c3823d479859e6b5dbb889af4d9f0f1637f7",
+"size": 14428
+},
+"looks-helmetdex03-strdex.bin": {
+"sha256": "6bb27b651bcef68cc99c4357ab0267be6be808b96c95d777a5b59d162ed2a5f0",
+"size": 14802
+},
+"looks-helmetdex03-strdexb.bin": {
+"sha256": "1448c1f954803ee592ee924bfbaebde179d3d8b66c3be27516df46d97ae993a8",
+"size": 14817
+},
+"looks-helmetdex03.bin": {
+"sha256": "ba1348df3ef0fe1fdaf2b5a0ca5fd84a4c07b46a50cbd75fac61d62c091dc7da",
+"size": 172269
+},
+"looks-helmetdex05-dexint.bin": {
+"sha256": "6c7006ba787523df40e8dfd211c478e41b2a1d14b70c671787e84d09ecb09bae",
+"size": 81753
+},
+"looks-helmetdex05-int.bin": {
+"sha256": "1f6aee4d437c9aa95b194304878c506c5428d8e34a8f3bf9ed79cd873d5fa98a",
+"size": 87915
+},
+"looks-helmetdex05-str.bin": {
+"sha256": "16acf6d11143ec1c200a47ec1301e154f9000498d1dafade0e395a19b8e5c86c",
+"size": 88021
+},
+"looks-helmetdex05-strdex.bin": {
+"sha256": "3b44d08769a118fd58a1b0810425bcd6803ed50944c344ffec5575845e98ea80",
+"size": 88649
+},
+"looks-helmetdex05.bin": {
+"sha256": "38f9fe35a50d94ca3f71bc9ece08b77f6c6abb7c598bd949ea6073b59b05deac",
+"size": 180185
+},
+"looks-helmetdex07-dexint.bin": {
+"sha256": "133696bfd3883882b272cc106b203a58d4431ecb0a5865b24a02d6094b7f7ce0",
+"size": 52860
+},
+"looks-helmetdex07-int.bin": {
+"sha256": "2bfb2fa05eea4fdab23e76264684bceb45b39a53b5d2fa2e43accc5be7433b8e",
+"size": 113713
+},
+"looks-helmetdex07-str.bin": {
+"sha256": "2be02dca5f4249c1568e0eea1900506b6e9060c8b18d7846232bc33cf94f7d1d",
+"size": 38777
+},
+"looks-helmetdex07-strdex.bin": {
+"sha256": "81be7f286452c2e5e29c6c4a9acad6b4d2a680bc710f1ef6f051646ae96495c7",
+"size": 38738
+},
+"looks-helmetdex07.bin": {
+"sha256": "c27a20fa070e61635b49db5f731336664309b94007f2475a23eb9c3fe259fa03",
+"size": 245749
+},
+"looks-helmetdex09-dexint.bin": {
+"sha256": "e308139d589a10dc55e3fb5ccac9436c2127ac3c25b7f88e632e22155afed06f",
+"size": 48306
+},
+"looks-helmetdex09-int.bin": {
+"sha256": "9ded6c4e2c67246b0d800626e9ce63f5cec8fa7121171927daddef2586f9836f",
+"size": 47945
+},
+"looks-helmetdex09-str.bin": {
+"sha256": "31094b23a5fc74ff72b8c5c74234006fd099d25c1e0d101dedaaca9133a9d990",
+"size": 48187
+},
+"looks-helmetdex09-strdex.bin": {
+"sha256": "dd6c535dd840d8a29e3467d17a76284b731ca62cd9eb53edd6fba28975f6f82e",
+"size": 48023
+},
+"looks-helmetdex09.bin": {
+"sha256": "faa6445ad481589175cb9943fb434d6faf97b00574b7403b0a6ae0360d31eeec",
+"size": 81649
+},
+"looks-helmetdexint04-dexint.bin": {
+"sha256": "74cafbb9da045490c7df51b3e0e84268336183e97189356d97d4e6dfb0d97534",
+"size": 80049
+},
+"looks-helmetdexint04-int.bin": {
+"sha256": "8628d4fd82d2e072069d203955da7acb15b7cf02510dc7920e50d13a5dcae5ff",
+"size": 86882
+},
+"looks-helmetdexint04-str.bin": {
+"sha256": "87f347437dfa84f99d4a27b4c5e76c1c0406a8a5b767252effb6d1318103c76d",
+"size": 79843
+},
+"looks-helmetdexint04-strdex.bin": {
+"sha256": "d8ac6dff017a9ea918a50f379af1be1c1df62eaa764a699128222bfad8e77086",
+"size": 80031
+},
+"looks-helmetdexint04.bin": {
+"sha256": "a8d6508a13b6d3da24b22e20c63f9f8558f9fd4090b02ff28283eba851e42a28",
+"size": 191656
+},
+"looks-helmetdexint06-dexint.bin": {
+"sha256": "bc71f8b94ac56893591a1452415a1e61d4dd7bddf80c46896adfbae6fa6bc7cd",
+"size": 47019
+},
+"looks-helmetdexint06-int.bin": {
+"sha256": "c0f70ea5af7d5c22a4f919786e2dc4f71a95651278749f8d3000b06c6f349cc8",
+"size": 46291
+},
+"looks-helmetdexint06-str.bin": {
+"sha256": "7f34a803d4a536d63cc16a1db9479a49aaa4874fc15f7943ce2f30a2c1716229",
+"size": 46406
+},
+"looks-helmetdexint06-strdex.bin": {
+"sha256": "3aa196a33cf060c14a6b2e2dede054422c17310d914a75d1e0d5ecfaa563b832",
+"size": 46525
+},
+"looks-helmetdexint06.bin": {
+"sha256": "787ad7cd578a3e393533053e957ece4951452f67cf9b796a7a44eebbd45a8907",
+"size": 65308
+},
+"looks-helmetint03-dexint.bin": {
+"sha256": "29340a29d8ef47dbd9765c22e3e642a3d823a8a41164d1e19099599e4f793abb",
+"size": 61376
+},
+"looks-helmetint03-int.bin": {
+"sha256": "2e780ef8cc31fc25d3e203c559259cc9062cbdf7876d53cdf8687b3cbf3c5853",
+"size": 135239
+},
+"looks-helmetint03-intb.bin": {
+"sha256": "2d3bc6a8a1dd2ceee39c4704f8da7f842e5a82911ece111af89d6a632ce21d94",
+"size": 62365
+},
+"looks-helmetint03-str.bin": {
+"sha256": "8358dd27057d25d266aed4f49bc8c7912ad8eeda77b740a0e2463a0f5d45f140",
+"size": 62640
+},
+"looks-helmetint03-strdex.bin": {
+"sha256": "020c5d8504e57b558d01ed8a8ac6bc337096682d0e42790854cc6aab22bf22a6",
+"size": 63085
+},
+"looks-helmetint03.bin": {
+"sha256": "6b88c5403791db373e5cb33112ef0f4f034e9d193f07a82dc3df170b3a36bbf1",
+"size": 233361
+},
+"looks-helmetint04-dexint.bin": {
+"sha256": "aa8cf9c93bfd145706d3938e138500bdf90d00a4fe81823e497df40601f57385",
+"size": 20392
+},
+"looks-helmetint04-int.bin": {
+"sha256": "8460d4252157d34795ea70ecdede08f902d23b16fa2de098d23cb6784915d172",
+"size": 92927
+},
+"looks-helmetint04-intb.bin": {
+"sha256": "11505a2bfa0a8b801cab2e741047a9f4a76073936e07ffca251ed6ea9d67a84d",
+"size": 98276
+},
+"looks-helmetint04-str.bin": {
+"sha256": "d1104017369a9f53c7aeb346ed1cb54ad6adb54e1a0d5902557b32f2039b026d",
+"size": 20254
+},
+"looks-helmetint04-strdex.bin": {
+"sha256": "db9e0cc4b3091ca165b6305c72fe1a07eb554471e465420f260252b02a5369bb",
+"size": 21086
+},
+"looks-helmetint04-strdexb.bin": {
+"sha256": "9576ac9364972224762d1de20982934d97de171e61192a6eef9193a14ce3a2ec",
+"size": 151001
+},
+"looks-helmetint04.bin": {
+"sha256": "a282bbe6379e747314f0aa6ac458a11e2aa49ca84efb60211549baeb535f77d5",
+"size": 211603
+},
+"looks-helmetint10-dexint.bin": {
+"sha256": "713721c5b58683935e1af7baaa7894c70f459fb23023c75332786440c20cb968",
+"size": 54479
+},
+"looks-helmetint10-int.bin": {
+"sha256": "d352bc240eb76ce3f996ecee7ca99c5a7bcdd8b2f77fb710d908e750d9a334a2",
+"size": 131813
+},
+"looks-helmetint10-intb.bin": {
+"sha256": "b0ee05790ca8de6bd38f056727132544cdab106c7b1a9d2e6d8b99ade1fb5a11",
+"size": 199732
+},
+"looks-helmetint10-str.bin": {
+"sha256": "f768294c8afa63b1fa88530c0952c8b76ee92455a0c83b053443d13972423344",
+"size": 54500
+},
+"looks-helmetint10-strdex.bin": {
+"sha256": "b27de3e14ef2b5dbe86b5a2794ee034d75a9fb1fac05c31307a542b058475cfa",
+"size": 54996
+},
+"looks-helmetint10-strdexb.bin": {
+"sha256": "bcb0bdf5a364f3b434611fa5ef1271d47e7c813af316bf7ad524c8f2879e40c2",
+"size": 183181
+},
+"looks-helmetint10.bin": {
+"sha256": "53e089de84d3760964bbbd657c92686b84e1a1a6e57abb6a5c782c7e15baba70",
+"size": 217634
+},
+"looks-helmetintstr05-dexint.bin": {
+"sha256": "30abc30ac19bf9c9bf67858615a9e8b9006b772ba3a26539a3b5f213a6d043d6",
+"size": 34550
+},
+"looks-helmetintstr05-int.bin": {
+"sha256": "78ef6029b03c239e89a423c1b7fbc7ac8b5d9f827f47e20283dca894efb5c1f9",
+"size": 34029
+},
+"looks-helmetintstr05-str.bin": {
+"sha256": "ce328417c1fe4c2aaac28151ee772d2c698901945d963ab98103bda5f77937e5",
+"size": 34389
+},
+"looks-helmetintstr05-strdex.bin": {
+"sha256": "fe054daebba5bfc8cc9e91f617fc7961c1f05dc7981a9f6e69a0d80a65c96e1e",
+"size": 34635
+},
+"looks-helmetintstr05.bin": {
+"sha256": "ad525eec61fc143e8cdec34ebb3fce63171af4e513cab2613a9f0494e307b3a1",
+"size": 182650
+},
+"looks-helmetintstr07-dexint.bin": {
+"sha256": "23513cfb27a04d2d00bd17263e2098cd021cc7f9fc452762a20f2f93d205c978",
+"size": 67890
+},
+"looks-helmetintstr07-int.bin": {
+"sha256": "0ae3d86588f85f1a7ee3c65c7b4474593907579ad406f8f277e48b20d4c89ab1",
+"size": 65641
+},
+"looks-helmetintstr07-intb.bin": {
+"sha256": "d6ce57ab82494c152192fb6db4eed49f1df3f7651eb1c9596b58800de3ca329a",
+"size": 66438
+},
+"looks-helmetintstr07-str.bin": {
+"sha256": "ed8e8662b2b590d9edebf69eb8f27f529b960a56808a63443b592c12660ea4f2",
+"size": 90151
+},
+"looks-helmetintstr07-strdex.bin": {
+"sha256": "17adc3c235ea3bae90734d034346508f3ec95434d83e562745eaa63853063704",
+"size": 90052
+},
+"looks-helmetintstr07-strdexb.bin": {
+"sha256": "ce71d0032257fb0aaee006d42cee504c1d88d8571eff1d76e37904f9ec6d1099",
+"size": 90008
+},
+"looks-helmetintstr07.bin": {
+"sha256": "97423a2c9eabee947b1664eaf0ef73dd1b05b33519be4172e85852788b48ee29",
+"size": 195624
+},
+"looks-helmetstr02-dexint.bin": {
+"sha256": "bf7301d9d8fa22fca0fe56d1df3cf740a7f57a030fac935900a18a6d20cdc90a",
+"size": 47505
+},
+"looks-helmetstr02-int.bin": {
+"sha256": "72c99241442ef9a970bab5fdff45aabceca947876da894958d3fd1636cc82634",
+"size": 47427
+},
+"looks-helmetstr02-intb.bin": {
+"sha256": "2832473f880a0715f88737e3dc7eed1540e5e508ee0258d6a588220f1b64469a",
+"size": 47442
+},
+"looks-helmetstr02-str.bin": {
+"sha256": "9939f997c1dc10d9587690e0bb35b327f2100c0d2f664370b08ece22f47b6848",
+"size": 49030
+},
+"looks-helmetstr02-strdex.bin": {
+"sha256": "326e880c2c5e47480c843c4bb0c321df75333a840048dd4ec7e09e94894e1b92",
+"size": 29662
+},
+"looks-helmetstr02.bin": {
+"sha256": "0e7b9286a3ea649ffaedc21003a21800d981c0aab76c25f5245c7a8c8aa4df56",
+"size": 197585
+},
+"looks-helmetstr04-dexint.bin": {
+"sha256": "0609a635d825421dc5360cbe46400a6b24605ae0c3bc54c3a718f499f0789440",
+"size": 60808
+},
+"looks-helmetstr04-int.bin": {
+"sha256": "fba42a44dcefb3a07a87077bfabed0b8ae204f15f54be4e27c748674bf2c54e6",
+"size": 60861
+},
+"looks-helmetstr04-str.bin": {
+"sha256": "bd54c0c046a3b65d58d35e5d1eac34b56c69112e367394a099ef87d428f09112",
+"size": 61578
+},
+"looks-helmetstr04-strdex.bin": {
+"sha256": "b677fbec9f4185be94caab7c162b49131d9fa2915a3aeaee3f9d947b2c9e23e5",
+"size": 60279
+},
+"looks-helmetstr04.bin": {
+"sha256": "98139fbaa6bdb320a9f1bf4ea7d13d925855e1253c2a75de3cfee1e7027277f3",
+"size": 241377
+},
+"looks-helmetstr07-dexint.bin": {
+"sha256": "1e7baf1b267df8166d2735f05b9ba543da68da48fdac6cdc76f45bb17fb96c32",
+"size": 45295
+},
+"looks-helmetstr07-int.bin": {
+"sha256": "c8df5c398c0262fd8faf2bb2dfa9beb5b06190f956485c835c4104d5956d3d46",
+"size": 44951
+},
+"looks-helmetstr07-str.bin": {
+"sha256": "3cd1b1490ac863ddf19e14e7c66e84336e9c185f3e86751572abb1ecf8877c8c",
+"size": 46360
+},
+"looks-helmetstr07-strdex.bin": {
+"sha256": "4cd5be6b2418a496c5c5f6e88bc90fac14852da94c01532269781880e0687ca7",
+"size": 47295
+},
+"looks-helmetstr07.bin": {
+"sha256": "6b9202b206ba3728d147c3fa2d4bafe2fec5ad2b669774248ef1128c9bea7fb9",
+"size": 174689
+},
+"looks-helmetstr08-dexint.bin": {
+"sha256": "afe00bd3f2adb412aad48c2571b5a075c84eec3ec7d6fc9432b4027285f62ce3",
+"size": 38178
+},
+"looks-helmetstr08-int.bin": {
+"sha256": "d9a7e25acae09c107bdec6fc4d0202eebc688dc206874c5aea4806c0236b099f",
+"size": 38093
+},
+"looks-helmetstr08-str.bin": {
+"sha256": "86f95857650092d1d334e88e7135222da1d97b9e704ceb06c241553346f90d8f",
+"size": 38158
+},
+"looks-helmetstr08-strdex.bin": {
+"sha256": "5124a1617ac1bc4db97e34830773320683dd14b995b4a02259f514f4c47e41b3",
+"size": 38265
+},
+"looks-helmetstr08.bin": {
+"sha256": "d5cba2498ff5ee810d5eba4f07d233b2b91cdc7988705e9a50d83108c605fba0",
+"size": 188455
+},
+"looks-helmetstr10-dexint.bin": {
+"sha256": "9d35bc3fb65f318956360404222becf365b54e81794bb990bfe5d79d4c7d14ef",
+"size": 32619
+},
+"looks-helmetstr10-int.bin": {
+"sha256": "23fc8d33c24991b72bf57c52c16d5d8b313170a8dacfdf5b9c98eb056bb3f34f",
+"size": 32573
+},
+"looks-helmetstr10-str.bin": {
+"sha256": "06d46d474f64ad436b7979355431cddac27575b22d977553f1ea09523e293e41",
+"size": 32041
+},
+"looks-helmetstr10-strdex.bin": {
+"sha256": "76aebd0582d9bd78593be52a6e6c5409e9b156478bd4ccede78e5ee733cabdf5",
+"size": 32562
+},
+"looks-helmetstr10.bin": {
+"sha256": "0ab920a6ea80338f31ea2f691206ed4cb115a5e7dfaea5caf33b43f41a299c3f",
+"size": 230061
+},
+"looks-helmetstrdex02-dexint.bin": {
+"sha256": "bd42e8af652b1e86fec8973050ad8aad5b223d34a1fb3933c8225f7face791f8",
+"size": 92397
+},
+"looks-helmetstrdex02-int.bin": {
+"sha256": "b3fc2a0c845ee6be1610252efee8eee0c37b1cd7b44f963c1f29ca68cdfcc6b1",
+"size": 77635
+},
+"looks-helmetstrdex02-str.bin": {
+"sha256": "1efec22f9fcb6b15b0730663977c543ca3bfdc8bf111769279404d9dc5a43a97",
+"size": 76727
+},
+"looks-helmetstrdex02-strdex.bin": {
+"sha256": "47df4969f8366f021a57753d36a2817ecc021448a39832044edd5d13a2279703",
+"size": 78221
+},
+"looks-helmetstrdex02-strdexb.bin": {
+"sha256": "05bce6fd5c1629991adde65e19d2f59e13ad7cbeb7ffe4532fc7b3e195e814f5",
+"size": 77554
+},
+"looks-helmetstrdex02.bin": {
+"sha256": "0e27aeec508e913f8628efd7969a9eeda767a7ff191aecfdc0c467acbb7e3e16",
+"size": 101756
+},
+"looks-helmetstrdex04-dexint.bin": {
+"sha256": "b4e0586979f2ee05242daae10f7643f602aa3be15054eeea912b2d481dfcb64e",
+"size": 51513
+},
+"looks-helmetstrdex04-int.bin": {
+"sha256": "ebd202584a60c8c477954bf1c34a354d762611cbacf1a0569f8479914b3abe36",
+"size": 50574
+},
+"looks-helmetstrdex04-str.bin": {
+"sha256": "3448bc9016200067a8e5843823a124f0c0a7c9c290da27e33120150962670bb0",
+"size": 51415
+},
+"looks-helmetstrdex04-strdex.bin": {
+"sha256": "450b25c76e74ed2026bd972457354a4a47d3cf5904bb8e820a8ddccc65488f49",
+"size": 50033
+},
+"looks-helmetstrdex04.bin": {
+"sha256": "7a23e332dedae83f80d8f1b7f736cc275e69891028209c1787d5641f8b8b20dd",
+"size": 180096
+},
+"looks-kaom-str.bin": {
+"sha256": "2f95eee93e9f080d09bf351b5504144a83855703aa1e70740a2c82b1c1707771",
+"size": 380929
+},
+"looks-kaom.bin": {
+"sha256": "6c2b27757ede4abcdca5f1f977442b45e683faa360fcef573c48092dded382f3",
+"size": 1073555
+},
+"looks-kaomfeet-str.bin": {
+"sha256": "b9e035d62082e93a583023f795a864e9193f8e8e3aeb4d667d01722c1870e83b",
+"size": 38408
+},
+"looks-kaomfeet.bin": {
+"sha256": "36146ad26342f1e408766066e6cd9b22e5199dd0d190336ddd80a70d814517a3",
+"size": 582582
+},
+"looks-m-archonofashweaponskin-right.bin": {
+"sha256": "61973fe2b1658d835f18a787b8ca93a5369ad1bb4caebc670d80ff05319442c3",
+"size": 73307
+},
+"looks-m-archonofashweaponskin.bin": {
+"sha256": "f96627e7c82cd2d55ed83d8f80a249f25edacd527f777d657671f8c3753ab480",
+"size": 1700484
+},
+"looks-m-archonofcorruptionbodyarmour-dexint.bin": {
+"sha256": "5166eb9e5cbb3d2390a209f7fa720a0b74e120789e2168c175a70f0adf2f3ba5",
+"size": 425480
+},
+"looks-m-archonofcorruptionbodyarmour-int.bin": {
+"sha256": "4566ffd30fce1d519006dff57f2f8e7e7cbf831e08860713cd7ecd30e553e9a9",
+"size": 428557
+},
+"looks-m-archonofcorruptionbodyarmour-str.bin": {
+"sha256": "4cfa3141cf6d43bd2b802a04d54f8415d096b1c6c5f72f586450fbd8d1d3ee3b",
+"size": 432948
+},
+"looks-m-archonofcorruptionbodyarmour-strdex.bin": {
+"sha256": "cd885a5ee3cbd576474ef436decf8ca87c8f9f3b4ea47e95fc80a7b8f9dc8565",
+"size": 437679
+},
+"looks-m-archonofcorruptionbodyarmour.bin": {
+"sha256": "9bdcc0a40c9d1926c81c15a6c272ba42056818a812cf455793824cc235db9736",
+"size": 642147
+},
+"looks-m-archonofcorruptionboots-dexint.bin": {
+"sha256": "10d331e2800bcca1557949a01aba952fa3f8914bd1603378f481f13ed426508d",
+"size": 61581
+},
+"looks-m-archonofcorruptionboots-int.bin": {
+"sha256": "51eb0ac81afd9808ee61c0ba086500879d8f8ced6b441b8527c826ebc4e4dbf2",
+"size": 63379
+},
+"looks-m-archonofcorruptionboots-str.bin": {
+"sha256": "6c29bad48b052997c1bb2db594418de7c0084f6f3a6b5c7bcbce6c8290c4c840",
+"size": 64595
+},
+"looks-m-archonofcorruptionboots-strdex.bin": {
+"sha256": "123cda1c41ca973b5ae7fb04cc546dd9e0e2b84a1ee9614c433e1db6476190a3",
+"size": 64375
+},
+"looks-m-archonofcorruptionboots.bin": {
+"sha256": "58cb41468ccafb0a1ff059fdb9815cdd56cb0cfa2b6dbb08f9e5c6cd9c0843a5",
+"size": 231216
+},
+"looks-m-archonofcorruptiongloves-dexint.bin": {
+"sha256": "cfe80d6035e71ec17ab193320f0b03efb12d3b7072dd974eb4e88d6fbec5deba",
+"size": 233758
+},
+"looks-m-archonofcorruptiongloves-int.bin": {
+"sha256": "528cecc8969d0e47df595cbcf2f8a2bda093ee100b955546c8d64ac7424d4650",
+"size": 237637
+},
+"looks-m-archonofcorruptiongloves-str.bin": {
+"sha256": "212ae66f6bd10b25edbf9133bd63f20a22e9ee3ed02b7ed900e4af8e212b4d3a",
+"size": 241958
+},
+"looks-m-archonofcorruptiongloves-strdex.bin": {
+"sha256": "6f69c4045fbb8f51116ca789572e02f73509b5e6369e7496daf564827095d227",
+"size": 253042
+},
+"looks-m-archonofcorruptiongloves.bin": {
+"sha256": "67699dd20b30ededdcbd828e42828d19c961a26bba5e88a0811289911818b466",
+"size": 130460
+},
+"looks-m-archonofcorruptionhelmet-dexint.bin": {
+"sha256": "631462fccb6cf50be238ec08baf2ae486d0fd8af4e1964e483c5eb83a200b676",
+"size": 127371
+},
+"looks-m-archonofcorruptionhelmet-int.bin": {
+"sha256": "d45980f1a6888f5b94937418c19220e90816e8ba55ec2b281431dbe6ec74651f",
+"size": 130244
+},
+"looks-m-archonofcorruptionhelmet-str.bin": {
+"sha256": "4854d921958bf04f42eba135cf9254a9c1db57affd517abc6a80f03ba823e8de",
+"size": 128692
+},
+"looks-m-archonofcorruptionhelmet-strdex.bin": {
+"sha256": "479d2375d8734edc29742c6d927c57f0d108b37f36777cbda77a1070b4260d33",
+"size": 129128
+},
+"looks-m-archonofcorruptionhelmet.bin": {
+"sha256": "d32870dac09a3a2bcad3795097a9b634fe5a46fb7d63fb399f9a1ec337aaa18c",
+"size": 170899
+},
+"looks-m-archonofdestructionweaponskin-right.bin": {
+"sha256": "44b40635aca2115726ba2dadc2aebe651e1857480ed347c792dd599dec59367f",
+"size": 72814
+},
+"looks-m-breachlordsknightmaceskin-right.bin": {
+"sha256": "c2280b58cbac256829f1cc5330e845c9b95dbcf9661e145b83319adf1eb0fec1",
+"size": 165239
+},
+"looks-m-breachlordsknightmaceskin.bin": {
+"sha256": "182535011bea282c6d85b7160f49adaa55abf03ab0e4ef91152fde4c669bad2d",
+"size": 1067569
+},
+"looks-m-crocodiledruidstaff-right.bin": {
+"sha256": "a385be30b3ef8730e4bd663b0dcd19ac87b56bcdadefd8bd6a06ca9654b1bb7a",
+"size": 235181
+},
+"looks-m-crocodiledruidstaff.bin": {
+"sha256": "c473de54b4c481a149b62ebb3c29fec7b5ff206d027859bab3b1fb7c98699ea3",
+"size": 1020315
+},
+"looks-m-demonkingbody-dexint.bin": {
+"sha256": "91dc22a9ff21a6ebab73d27e3c30e229d5676a750e7042466c53f331d5b828ad",
+"size": 27278
+},
+"looks-m-demonkingbody-int.bin": {
+"sha256": "a9e565c70a624a982c50cd6d28e6851314e12549e653e1848391de5d56021bb8",
+"size": 36376
+},
+"looks-m-demonkingbody-str.bin": {
+"sha256": "e5a8042e7099614fd6e20375bed27aa9387b7a1d0c300290a230174eaabc8962",
+"size": 27564
+},
+"looks-m-demonkingbody-strdex.bin": {
+"sha256": "ec1c6db41cfc44d2c35c4f56638ce560a913851a176b91113319939f148b3409",
+"size": 27821
+},
+"looks-m-demonkingbody.bin": {
+"sha256": "36a7b82b3f1cf408ed0b77857cd19995e93424853372edcaf1f8faebbe2e76d8",
+"size": 964585
+},
+"looks-m-demonkingboots-dexint.bin": {
+"sha256": "c2834b1673b3881ed6aa81a1ff46381eee2f4a2c49e9115cbd1f7b8294d06e69",
+"size": 25253
+},
+"looks-m-demonkingboots-int.bin": {
+"sha256": "1270ff2d0a865832ed1ac23bbfa8fcccfe38f644d4c4494f5323592c2c33903c",
+"size": 25588
+},
+"looks-m-demonkingboots-str.bin": {
+"sha256": "aca5c0a637bafc7f96889fec11ef8fbe1a0f58db9fbd318f847d16c685f61386",
+"size": 24717
+},
+"looks-m-demonkingboots-strdex.bin": {
+"sha256": "9bebea544aa826c12ae17c54f3e8a4d1f08131b1f6cf41a12b8b3f735d88eff3",
+"size": 25376
+},
+"looks-m-demonkingboots.bin": {
+"sha256": "d02df857521f1bb37587866281c70683cebca46e89cfee1f1b92d04f350e7f53",
+"size": 157964
+},
+"looks-m-demonkinggloves-dexint.bin": {
+"sha256": "db6bfd280048a11c3ee0404b043c08b641854938611a2c728bc4848c013bf661",
+"size": 16217
+},
+"looks-m-demonkinggloves-int.bin": {
+"sha256": "14411c4d11d5fd70b422a31f4972182aa97f181f454107582344d77c721508f3",
+"size": 15884
+},
+"looks-m-demonkinggloves-str.bin": {
+"sha256": "4a33b86807d4b5b3a6ac363f3a066de193c82f090f1fbe1444b40b9bb45268a7",
+"size": 16277
+},
+"looks-m-demonkinggloves-strdex.bin": {
+"sha256": "7bf711e6b3c6b0b4a301f23e11da040e270957889e86bcc606c556178e1424ab",
+"size": 16241
+},
+"looks-m-demonkinggloves.bin": {
+"sha256": "2e8c9afc33222cfe0f25a125041dfb723b61904c0020da4da7292566c171242e",
+"size": 163693
+},
+"looks-m-demonkinghelmet-dexint.bin": {
+"sha256": "aae36576df3d99111ddc4c044d368d4a6b3fa93f93d16638197b44962f0f5032",
+"size": 11390
+},
+"looks-m-demonkinghelmet-int.bin": {
+"sha256": "608116d64b34bfc66be477fb5214901c456053811a2a7e2d4a680340406a6c0e",
+"size": 11973
+},
+"looks-m-demonkinghelmet-str.bin": {
+"sha256": "2e8014e1bad83a7f0ff79da76785aff37674e6ba5623cdb2047c0c0f7609a188",
+"size": 11510
+},
+"looks-m-demonkinghelmet-strdex.bin": {
+"sha256": "d6dab9cfd7318764d7993be56c370ed847b1322132101332e06d93d41921c573",
+"size": 11255
+},
+"looks-m-demonkinghelmet.bin": {
+"sha256": "75fd96e9974bee837106dcb8edd9678c7e8cb661bd5e471e988cae247e11a8b9",
+"size": 140085
+},
+"looks-m-demonkingwings-all.bin": {
+"sha256": "db1e681d89eb7f10a2c13a0f458e4923d9663bdbe6cbd6c1e127a62fe4507f4b",
+"size": 30087
+},
+"looks-m-demonkingwings.bin": {
+"sha256": "14234aa8369a709beb12a28d893b8035d6aa98c8f10768c9db438120922111fc",
+"size": 111149
+},
+"looks-m-fractureddreamerweaponskin-off-left.bin": {
+"sha256": "4bb8ee85bc4ea4f49935c5f8e15f7220311b216728ad328627831acd22102841",
+"size": 123101
+},
+"looks-m-fractureddreamerweaponskin-off.bin": {
+"sha256": "61a795101c22fc89869ad6b1edef610444eb9aac33dc965ae5d43b31b5585466",
+"size": 1073960
+},
+"looks-m-fractureddreamerweaponskin-right.bin": {
+"sha256": "28ee48193bcd8448401fcdbabd74e109ce14e495fbc987c6e13590601f55188e",
+"size": 67625
+},
+"looks-m-fractureddreamerweaponskin.bin": {
+"sha256": "86e3eb8734b9de1d24f01fa1447d6497e743f0296537f86fb8c450c7cf56b966",
+"size": 1085378
+},
+"looks-m-greenmedusabackattachment-all.bin": {
+"sha256": "80527d0f3d3507555eb543b2d2a5bd4b4cec93830068a920c64ca9167773c309",
+"size": 77923
+},
+"looks-m-greenmedusabackattachment.bin": {
+"sha256": "66730914d10e512dba23d6779eb3ce164c68d5c03658e411d4e0589e291c1636",
+"size": 347359
+},
+"looks-m-greenmedusabodyarmour-dexint.bin": {
+"sha256": "912607a6a6de8aae735caaf1d119a9092baa10d0cdd67fc6627928b964893537",
+"size": 451997
+},
+"looks-m-greenmedusabodyarmour-int.bin": {
+"sha256": "248dbe39814b360844bb2576ce6257379ce2a9f5be266bd01838917484d87157",
+"size": 389680
+},
+"looks-m-greenmedusabodyarmour-str.bin": {
+"sha256": "dca598d4c024a62cde0de2ccecd540b35721481d3d4088c90142429e20f4d5e0",
+"size": 453962
+},
+"looks-m-greenmedusabodyarmour-strdex.bin": {
+"sha256": "9010a54040203b38800e552395de40cf18bdbd57fdf2917e42d4f5a4fa264ce1",
+"size": 426067
+},
+"looks-m-greenmedusabodyarmour.bin": {
+"sha256": "19b53b6da63954ee02ff5a991db982a770718fe4c1012b77c86e729c4523cf43",
+"size": 714080
+},
+"looks-m-greenmedusaboots-dexint.bin": {
+"sha256": "f07e86c3fcb747addc63802f90051cbee62a16b129fe5eaf81b8bd57e2b5e81b",
+"size": 87962
+},
+"looks-m-greenmedusaboots-int.bin": {
+"sha256": "aaecfe815515c3b3e4f86b011382dc7edd42b43a7979f0456a23b5dfe2b7d3a4",
+"size": 83978
+},
+"looks-m-greenmedusaboots-str.bin": {
+"sha256": "a264f6102c0a33f7818fc19cb9d3df424152a732518369c0106c8eacf22ddeaf",
+"size": 88575
+},
+"looks-m-greenmedusaboots-strdex.bin": {
+"sha256": "3497aefc22c74450b08ba4f057809e15e45f488cde6ec108966c215236d632bc",
+"size": 88625
+},
+"looks-m-greenmedusaboots.bin": {
+"sha256": "06294c117fd1a5c3e023752d2f6d6be63112ecf08b4ace4ef2a325e1d182a1ea",
+"size": 226622
+},
+"looks-m-greenmedusagloves-dexint.bin": {
+"sha256": "d7f08e14bfa8899f5b19e73e02b7cb223c4f85d6f5710eab766e2c48a5214009",
+"size": 54175
+},
+"looks-m-greenmedusagloves-int.bin": {
+"sha256": "c72e19c42f902f898cb11255cbf420369ba2b16802fd044dbe1317b523be7875",
+"size": 52620
+},
+"looks-m-greenmedusagloves-str.bin": {
+"sha256": "4290be594db1dd5757f1331af01d56d3a7bcf21d065aba2006922c2678de48fd",
+"size": 53395
+},
+"looks-m-greenmedusagloves-strdex.bin": {
+"sha256": "47d56d54245cdce4f4c04a57f04ccfb5982dfe84bb980b14ebb13ccefe8d3bba",
+"size": 54760
+},
+"looks-m-greenmedusagloves.bin": {
+"sha256": "785b73a91639f086d4ab50c7e8a8c2dfca971a69b873fe818a8f0c27c520d9ae",
+"size": 151498
+},
+"looks-m-greenmedusahelmet-dexint.bin": {
+"sha256": "0d0bb65fc2ac4111cf5635317e2240a094776e8dcc56970049f355e0086aaa9f",
+"size": 190167
+},
+"looks-m-greenmedusahelmet-int.bin": {
+"sha256": "cca157e14b70b02563d1b01c8dc75b6c662943cb99ed5f003882e1a26f6475db",
+"size": 239113
+},
+"looks-m-greenmedusahelmet-str.bin": {
+"sha256": "47d719b17ab4b85e756f37fef35cfde97ea22a2ef61ce007928bac2adb2cd52e",
+"size": 193499
+},
+"looks-m-greenmedusahelmet-strdex.bin": {
+"sha256": "5dc3d657a9515cacb8d7187becd95cb039e81a8ff1718002e12c3f0061ddf57f",
+"size": 191396
+},
+"looks-m-greenmedusahelmet.bin": {
+"sha256": "871febbff7d27f23f080b2d80cc3a6a59ef562cd7e489f2c222075f131c60b9e",
+"size": 170135
+},
+"looks-m-medusaweaponskin-off-left.bin": {
+"sha256": "53618acde7aa1c8f4b82e969674a90e54c31f595acc6817b1e0bc15f157fca5b",
+"size": 90348
+},
+"looks-m-medusaweaponskin-off.bin": {
+"sha256": "33413ace716c044617a6d0860cb78890d676881e43425181a8f75c976e3a7349",
+"size": 926411
+},
+"looks-m-medusaweaponskin-right.bin": {
+"sha256": "2eb46b3afe2ccb8e59fb92466fc84ac623f65f48eed08b3148286184a4496159",
+"size": 39892
+},
+"looks-m-medusaweaponskin.bin": {
+"sha256": "30171ef75a573dcd86bd28f9ecec154a0b42b368c0e4a583cb37ca9d27fd311f",
+"size": 809201
+},
+"looks-m-minotaurweaponskin-right.bin": {
+"sha256": "abaebe4018b6d3c7192b9f1a165840aae112b8031982d1cfa61b1a2da48c7e4b",
+"size": 61283
+},
+"looks-m-minotaurweaponskin.bin": {
+"sha256": "c1d9c7c8a9058c168f75037ab2b0c5e12ee055617a54d8f0cec24a4b75c27f22",
+"size": 827967
+},
+"looks-m-monkeykingbackattachment-all.bin": {
+"sha256": "4107becf315795bbdb573285049adf92513da3af8921f753974c824f985ce9cc",
+"size": 283925
+},
+"looks-m-monkeykingbackattachment.bin": {
+"sha256": "ca5ab9e4b4705eeac1e03af5607f6467e0eab30ff4aa869b19052761657edf7b",
+"size": 417748
+},
+"looks-m-monkeykingbodyarmour-dexint.bin": {
+"sha256": "332643bffd212e64f18eb29657fe521c2cf06e614fb028057a3ad9f7e6cb3c3c",
+"size": 354313
+},
+"looks-m-monkeykingbodyarmour-int.bin": {
+"sha256": "c9cefa5f05d8e6522bd5ce8a600388582db579bc1de349f8e7352ec76c953e31",
+"size": 316622
+},
+"looks-m-monkeykingbodyarmour-str.bin": {
+"sha256": "ba20f3fb00edabd081b4826b70a45643449dce85a00dcdc3b23dcfeb53976147",
+"size": 309357
+},
+"looks-m-monkeykingbodyarmour-strdex.bin": {
+"sha256": "b6b56e6bbd6e4d1c0de69c681a943c9249c73cf8d34a1b177ff9ebd682989eb7",
+"size": 319952
+},
+"looks-m-monkeykingbodyarmour.bin": {
+"sha256": "b6cdd073d076aed0cdfe03dfd173bbc2fae906e31b78b693a13376cf5638032e",
+"size": 1123262
+},
+"looks-m-monkeykingboots-dexint.bin": {
+"sha256": "5c6901e2778135757cc540f3e304ac1b266e2546550adb5124d12adb51dc1463",
+"size": 78207
+},
+"looks-m-monkeykingboots-int.bin": {
+"sha256": "32f9343d3510281a93667eb7c78a152851432c990fe522a63866466253a25f63",
+"size": 77354
+},
+"looks-m-monkeykingboots-intb.bin": {
+"sha256": "de05c5072580afa68fc0fc87632c399e62e8937026c6101f2783a8afa3b2c76b",
+"size": 137275
+},
+"looks-m-monkeykingboots-str.bin": {
+"sha256": "62d96e1c180bb78e5389bf14925340c43bfd48432b19a470a645fc3ccada2b8c",
+"size": 76803
+},
+"looks-m-monkeykingboots-strdex.bin": {
+"sha256": "19329a8c3145db534a957b495a2e09e6fe5ee320bedba3385ce69e8d1da40da1",
+"size": 78667
+},
+"looks-m-monkeykingboots.bin": {
+"sha256": "293b5097c83fb6f6f20d766f9b1a7ecc64f3e1cf1556d418d93900892468dad9",
+"size": 228623
+},
+"looks-m-monkeykinggloves-dexint.bin": {
+"sha256": "47044d096a16ca36767a2e78eb443842a09c039a96f73f9a280d033c9ba7d4ce",
+"size": 125617
+},
+"looks-m-monkeykinggloves-int.bin": {
+"sha256": "d33319d21dc1265a0b07f9af146171dc3dda7445f24152499fb1d358f9a59d00",
+"size": 124265
+},
+"looks-m-monkeykinggloves-str.bin": {
+"sha256": "3f09b26b41ff1d762cf91388dd7c3e26bd793c1a9674dc7edeca3393be8548fa",
+"size": 128309
+},
+"looks-m-monkeykinggloves-strdex.bin": {
+"sha256": "4b84ba6578d06a5c31a914c33f2d92a77d98d992f62765fd4f48ce41ddc0e7f8",
+"size": 127314
+},
+"looks-m-monkeykinggloves.bin": {
+"sha256": "1188328595079a2d2b43cd51975f310e544563d34bb5f6ccdec9fce6cc7f9c29",
+"size": 128975
+},
+"looks-m-monkeykinghelmet-dexint.bin": {
+"sha256": "7e3dc0e4509ad55d826ff5f803f163d1fa62cdeee5feb79c8a0656fc2592131c",
+"size": 217120
+},
+"looks-m-monkeykinghelmet-int.bin": {
+"sha256": "0459d3a1b76cc76d4df5ebf6de4c23fc6c080f8757a8673110176891a676f2d1",
+"size": 216818
+},
+"looks-m-monkeykinghelmet-str.bin": {
+"sha256": "52b622b6fe991658660abd310c833e095ae325755ff3c57a384bbec66d17ae3d",
+"size": 222104
+},
+"looks-m-monkeykinghelmet-strdex.bin": {
+"sha256": "0bcf5bfad4461f5c8852dc149f29eb88fecaf48772ef481ec0427bf608696228",
+"size": 222829
+},
+"looks-m-monkeykinghelmet.bin": {
+"sha256": "597fa643586349acb3fec17815f7d9595fb311cdd579f1fe78a04998a566a9e7",
+"size": 137263
+},
+"looks-m-monkeykingweaponskin-right.bin": {
+"sha256": "5e59a11ee5d75e7123e9cca75045e53256c3656246d0bd3e593333b9ca62f34a",
+"size": 154281
+},
+"looks-m-monkeykingweaponskin.bin": {
+"sha256": "c677802a87597ed178814ddec11ec6ecec8c0f46bccf044adeea857d9225b933",
+"size": 1366326
+},
+"looks-m-nocturnewatchmenbackattachment-all.bin": {
+"sha256": "6760a13c69d441a4f4fc6995cfaf7516f5f71b4cc4d23f7845fa16a49ee4ecda",
+"size": 203248
+},
+"looks-m-nocturnewatchmenbackattachment.bin": {
+"sha256": "678efd4e1ab1282a2de49880af3ca73f0babc01ce56fb701022a3179fa5fafb1",
+"size": 403436
+},
+"looks-m-nocturnewatchmenbodyarmour-dexint.bin": {
+"sha256": "7c55c782a66f0e52aa2ed6cc6ed9a452035dc2674bd9f59935212d7bda10fd4f",
+"size": 169407
+},
+"looks-m-nocturnewatchmenbodyarmour-int.bin": {
+"sha256": "0c98acfd9939f153e71704b1d62b94674b8e8c9a7ecac8c9af52da2df0c38d6e",
+"size": 181393
+},
+"looks-m-nocturnewatchmenbodyarmour-str.bin": {
+"sha256": "4c3fa91d89d26128a8dcd73a760818bad8addd348e4659014d534f6aa1ce5e3f",
+"size": 172786
+},
+"looks-m-nocturnewatchmenbodyarmour-strdex.bin": {
+"sha256": "cc81b52e27a6f236e4cafda9feaa0056fee876378e25ab44297319298848040e",
+"size": 169577
+},
+"looks-m-nocturnewatchmenbodyarmour.bin": {
+"sha256": "107de18a5e9a39fb40ee5a919926ace4325752c871affe55717511ee0c47b69a",
+"size": 478428
+},
+"looks-m-nocturnewatchmenboots-dexint.bin": {
+"sha256": "bd8a8905ee5938c25cc34ee6a1db3648ee22c402b53e247b41e0606adead9143",
+"size": 70039
+},
+"looks-m-nocturnewatchmenboots-int.bin": {
+"sha256": "f43b6c222166d727d0791565e6000930c4673b30c5c13363d96bb0803de9e848",
+"size": 128617
+},
+"looks-m-nocturnewatchmenboots-str.bin": {
+"sha256": "6c23891d7d1f3c197981a51590905ad7d2b8481e076645c432bbb68ba4d0071a",
+"size": 70127
+},
+"looks-m-nocturnewatchmenboots-strdex.bin": {
+"sha256": "d79a53acc6560c5ce7a574696775b306ee6468fd90324ba1203597c022d4c602",
+"size": 70166
+},
+"looks-m-nocturnewatchmengloves-dexint.bin": {
+"sha256": "5715d66c8617c2577aa05ddf6f0962bc596f81916cad4007ee99f918fbc58403",
+"size": 30090
+},
+"looks-m-nocturnewatchmengloves-int.bin": {
+"sha256": "6810e5017f01788bbab2e9a751e00276f60342a8a798b5b0687ab959ff127a14",
+"size": 30640
+},
+"looks-m-nocturnewatchmengloves-str.bin": {
+"sha256": "1942dbabb460d6dde0f06751dca8a00ac6481159db3b1401b7afe799b9ec2680",
+"size": 30421
+},
+"looks-m-nocturnewatchmengloves-strdex.bin": {
+"sha256": "fce5d28c7c8147db36412fb9265e972f6701dfba9fdf3562eb63c8bb55799c6d",
+"size": 30114
+},
+"looks-m-nocturnewatchmengloves.bin": {
+"sha256": "9dbf25048998d7920d4b61baaac9d0f539b2a3dcef935756d9958318b87d3056",
+"size": 136019
+},
+"looks-m-nocturnewatchmenhelmet-dexint.bin": {
+"sha256": "300b798da3bc8c2b20e4db72953a245e34ec33419b0422d357a3e72a645c6e5c",
+"size": 28522
+},
+"looks-m-nocturnewatchmenhelmet-int.bin": {
+"sha256": "7ef2f471f236902aadc6a0a564b9f7c71a7831aedfd50fc7709fb8854dd5255c",
+"size": 28369
+},
+"looks-m-nocturnewatchmenhelmet-intb.bin": {
+"sha256": "f8d42b5955da1f4dbb71bb69c4ecc3c5c3379eb190121415c5f2fa14d84ca9f2",
+"size": 28370
+},
+"looks-m-nocturnewatchmenhelmet-str.bin": {
+"sha256": "c601faecb21c68691b360976f912845a24d1dfeead22710ba0db48a3d4dc2d63",
+"size": 28676
+},
+"looks-m-nocturnewatchmenhelmet-strdex.bin": {
+"sha256": "6587be503dae8aee3c6b5ec47d914b8a9f64a3a522cd0c89bee8da1697535d18",
+"size": 28465
+},
+"looks-m-nocturnewatchmenhelmet-strdexb.bin": {
+"sha256": "eddc8d65cb89d5f15fb72748a6a6245f46e1ba0d374bdaa74dbee37af6b497d2",
+"size": 28466
+},
+"looks-m-nocturnewatchmenhelmet.bin": {
+"sha256": "52b5bc55874cda9c58e22d1dc7d0952077e82f7fbe63db6a0caf169da8f2fd71",
+"size": 177474
+},
+"looks-m-seraphbody-dexint.bin": {
+"sha256": "14f4ba095fbda8a665771fd4cc096b071bb3bdaaacbe3192e69ac8e373ac82d3",
+"size": 38019
+},
+"looks-m-seraphbody-int.bin": {
+"sha256": "8421ebd5ee589b981925a52be17bac20fd095549a259fa0ece5c46149a63e1fc",
+"size": 37563
+},
+"looks-m-seraphbody-str.bin": {
+"sha256": "5bb6a86dfd127af9d22c8ada07dce92c8921d3cf9d86a6278d7edf2e5267b711",
+"size": 37956
+},
+"looks-m-seraphbody-strdex.bin": {
+"sha256": "36eb9704317c8ebacf825f3b7f91353cf54bebc8a3e5e20d9b199dff46f1840a",
+"size": 40739
+},
+"looks-m-seraphbody.bin": {
+"sha256": "a3b5d7c081b259a8a7c8db28a47aa808d5a74c81c2400ce22cead4237b1b33d3",
+"size": 719123
+},
+"looks-m-seraphboots-dexint.bin": {
+"sha256": "6513d54f43501cc22dcfb7d8d7c411d05732f70ca549f33fb6e160bcf025cff6",
+"size": 18151
+},
+"looks-m-seraphboots-int.bin": {
+"sha256": "3be1473bba8969f82991545e8268896bff97a52bffa8cd7801fe6be27064a098",
+"size": 17832
+},
+"looks-m-seraphboots-str.bin": {
+"sha256": "e021a41852db6e5e4e0adf16b5869e7389d71b78ffe88c877fa5a092eb211f72",
+"size": 17949
+},
+"looks-m-seraphboots-strdex.bin": {
+"sha256": "225c1eaa43e3ef340dc5aebcd553a6e5fec6eb4dbf27ca2993dabb2d4eeee457",
+"size": 21147
+},
+"looks-m-seraphboots.bin": {
+"sha256": "d5b9766ae226ab8f49df6bc48c2a3843f22338ccebb07a6375f4e85704042fa4",
+"size": 235649
+},
+"looks-m-seraphgloves-dexint.bin": {
+"sha256": "c3052d38572549874388d0e2c6f6cbd784ca57230eea99714868962c2afd60f2",
+"size": 24343
+},
+"looks-m-seraphgloves-int.bin": {
+"sha256": "0eb1549ec092e0eb31a45fd16f163f8a758a525848b56b9c829c29e6e7c94c2c",
+"size": 25875
+},
+"looks-m-seraphgloves-str.bin": {
+"sha256": "4243c1ee2f19a074d10e6dbb41363a5143aaa12f739240b3774b07a572f09682",
+"size": 26875
+},
+"looks-m-seraphgloves-strdex.bin": {
+"sha256": "035cc468fbd35b0f1b02bb928dda94b31432a9a38e6d3b2ac6475c12c59bdd52",
+"size": 26230
+},
+"looks-m-seraphgloves.bin": {
+"sha256": "4c7e809df5308e48912f8277550ac7b4977f52f3aed39c36f469b4ef9a4672cb",
+"size": 37686
+},
+"looks-m-seraphhelmet-dexint.bin": {
+"sha256": "66cc95cf033455869d9e13f1e774271bc4975d2052a898d269de19ce80d45dc4",
+"size": 7389
+},
+"looks-m-seraphhelmet-int.bin": {
+"sha256": "aa57da58876eb8899a84003c6d62ebf1278cf80cb5d0f5e9625dc73bfd41cf29",
+"size": 10311
+},
+"looks-m-seraphhelmet-str.bin": {
+"sha256": "1378dd0d962489a8c68191c5a93b1ec1585145e694e106a711b3dffd1b07987b",
+"size": 7172
+},
+"looks-m-seraphhelmet-strdex.bin": {
+"sha256": "9eba6cd7917a6162edf212e9991a4b24f56865ef91ae9d3f429445c424e05518",
+"size": 9007
+},
+"looks-m-seraphhelmet.bin": {
+"sha256": "d8f7630cc56e5b4e0172bd66d21e10a501c1757a072711ad009fcc8ba22bd3a0",
+"size": 257822
+},
+"looks-m-seraphwings-dexint.bin": {
+"sha256": "1bc9beffcf8980509aa48651cd134f74e7bf7145f50bb338455487a4e8048adb",
+"size": 29996
+},
+"looks-m-seraphwings-int.bin": {
+"sha256": "4169187f0588ee76a66b6465cbc113333a637c3506fdfae3188302842e7c470f",
+"size": 29989
+},
+"looks-m-seraphwings-str.bin": {
+"sha256": "071b3db92c8f45d75793ccaf6e2e5aa1ea09798cb74a69bb247957397d35914a",
+"size": 29991
+},
+"looks-m-seraphwings-strdex.bin": {
+"sha256": "46a0328ebe0b8ad0f05d7c06f5c1c5f16c73ce0decf0079d62ff1269e7cf0ae9",
+"size": 29934
+},
+"looks-m-seraphwings.bin": {
+"sha256": "e433c739c225ffc319afe56cf13434b4027028409e22fa25c6b7b71eb21264dd",
+"size": 134821
+},
+"looks-m-silveravianknightbackattachment-all.bin": {
+"sha256": "0f247e989fe2aba336d9c6f74a2c1f55a5249747d94dfa13f2878f52e339f813",
+"size": 139792
+},
+"looks-m-silveravianknightbackattachment.bin": {
+"sha256": "9b09b68e4d9c257b0cc74abf85e29915d0db579bc4ed46aadfeb2bd15bce221b",
+"size": 389199
+},
+"looks-m-silveravianknightbodyarmour-dexint.bin": {
+"sha256": "48d81883e89a92eaddaf5e61a90cc82694a84aa1eb962156282b42dc4c68a617",
+"size": 240035
+},
+"looks-m-silveravianknightbodyarmour-int.bin": {
+"sha256": "6b404c4a6572b1dd147177c1c93d3f7f2192989ded9d80a29b427cbb125ce7aa",
+"size": 247583
+},
+"looks-m-silveravianknightbodyarmour-str.bin": {
+"sha256": "ff8259345f1136731e6333e52018625747dd4c6d39ce63f634aa9d1f156d1a35",
+"size": 247241
+},
+"looks-m-silveravianknightbodyarmour-strdex.bin": {
+"sha256": "5b8fbbab992c4a59c92b768f682f4737485ab18e8ca838517a512a44d18031a6",
+"size": 239808
+},
+"looks-m-silveravianknightbodyarmour.bin": {
+"sha256": "d2fc371ff5cd88453cfea67dd2532c68287032c09e087ed16f63acb17e36d0f6",
+"size": 658606
+},
+"looks-m-silveravianknightboots-dexint.bin": {
+"sha256": "5ba97161b56f0fbb481cb252c7024a6cbf3cc5a7fd76d30b2adfd2c38f8cb40f",
+"size": 95230
+},
+"looks-m-silveravianknightboots-int.bin": {
+"sha256": "cd836bfd9b02e6c4620c81ecf9f5bea4bf76b09dafa3e4ba952338f2da4da260",
+"size": 94305
+},
+"looks-m-silveravianknightboots-intb.bin": {
+"sha256": "9deb16f7508076a0607355bb20b04bd9ab5ac3cd7bd509089d4f098c1de6e90b",
+"size": 153476
+},
+"looks-m-silveravianknightboots-str.bin": {
+"sha256": "952359833710f3819352db1b42211fc52a663ece5474b5c770615603979d5437",
+"size": 93183
+},
+"looks-m-silveravianknightboots-strdex.bin": {
+"sha256": "d97d1ba9cb2ac51483719abf33cefe0107a8604572de3fd0770bd5c01253a9d3",
+"size": 92598
+},
+"looks-m-silveravianknightboots.bin": {
+"sha256": "8f3e01cec48e674689a2dd53170e9d10d94b3583a58ce7385153e493fe5b558c",
+"size": 252186
+},
+"looks-m-silveravianknightgloves-dexint.bin": {
+"sha256": "35207122c0770954cf1becf8cc9410695d467e682af80f5c3206898525b1bc26",
+"size": 48066
+},
+"looks-m-silveravianknightgloves-int.bin": {
+"sha256": "59ccd157edc4f56b6cd5ec8eb8859e4f8d4b3629bae6785b73761a2dfac43085",
+"size": 49597
+},
+"looks-m-silveravianknightgloves-str.bin": {
+"sha256": "d815219d2723f7bf8bea0d6a9116673ad17b1e90abf7dba61d708177e3ff4661",
+"size": 52693
+},
+"looks-m-silveravianknightgloves-strdex.bin": {
+"sha256": "3693f2fd8c6ad7c3ee76df12de87bf0d32854ba020a135f3388738390981f3ab",
+"size": 49690
+},
+"looks-m-silveravianknightgloves.bin": {
+"sha256": "b7199eab24ac17baa082d6ca30e050ed856ffb0ce666ee160f4d9b29da531890",
+"size": 127782
+},
+"looks-m-silveravianknighthelmet-dexint.bin": {
+"sha256": "94bc29d24b3eb03fce20a72c72ae7679f71b3408c0bd1594f88a0e657bc06159",
+"size": 65295
+},
+"looks-m-silveravianknighthelmet-int.bin": {
+"sha256": "d4918b2cb3ab39f63b6777a5aefe2e8c658585a461a60828303c9cebfc99e8dc",
+"size": 65091
+},
+"looks-m-silveravianknighthelmet-str.bin": {
+"sha256": "df354891d18a0061329b217c9565e2c4ddbaa473d0766688ebe4d7eda77ec63c",
+"size": 64853
+},
+"looks-m-silveravianknighthelmet-strdex.bin": {
+"sha256": "e177f2d566f5cd6a3803099cc8459b8d4d8714aaecb89c93b97c5a32f13bdd7c",
+"size": 64498
+},
+"looks-m-silveravianknighthelmet.bin": {
+"sha256": "a5280ecc0bf69dcdc9db3ba4694eb13185ce044ec2e935fe94caa6e58a3504a7",
+"size": 186751
+},
+"looks-m-winterdragonbodyarmour-dexint.bin": {
+"sha256": "baf426e7b653fc2cf013752d70ab10e4ff1ea6d64a81fa6e2210daea60b517e6",
+"size": 83762
+},
+"looks-m-winterdragonbodyarmour-int.bin": {
+"sha256": "f72587806112fcbbe85dfd549b1f170958ae692faf9c459f6b7a5f3bf04c3389",
+"size": 83376
+},
+"looks-m-winterdragonbodyarmour-str.bin": {
+"sha256": "d7bc18d6cd5e41f20e1c19613118e057bffe1987918d36ce9a2bfbaf2c983b27",
+"size": 84421
+},
+"looks-m-winterdragonbodyarmour-strdex.bin": {
+"sha256": "e8a32cb463f0725474c85d801b692ff3f6b05a6fbbdcc5a407992ac8487d833f",
+"size": 83765
+},
+"looks-m-winterdragonbodyarmour.bin": {
+"sha256": "868ffbd11e2118d11117eb02e449063339cf64c530cc107e6d7f6a09de22ed23",
+"size": 979889
+},
+"looks-m-winterdragonboots-dexint.bin": {
+"sha256": "350bb7ec593a51e872d9387b3b6fbcc671b23142b9fa4c6fa601e88e10494608",
+"size": 21173
+},
+"looks-m-winterdragonboots-int.bin": {
+"sha256": "27a4074f6b064006352f024ffaa4de04f767de6c0ccd7e56343af83178145d34",
+"size": 21142
+},
+"looks-m-winterdragonboots-str.bin": {
+"sha256": "2698f64382452869746a1af0a0739e249ed2b74fbe8ce82ae727574f7634103b",
+"size": 21715
+},
+"looks-m-winterdragonboots-strdex.bin": {
+"sha256": "1e5d3320b0629e004ab3e2d4e32dfa85333fc6fdc69f9da2eae4511ac4d8a6d1",
+"size": 21956
+},
+"looks-m-winterdragonboots.bin": {
+"sha256": "15c09a1680e7cff7ffa78cf583dc7e0cf36c672d38585c1680559c19f112607c",
+"size": 260182
+},
+"looks-m-winterdragongloves-dexint.bin": {
+"sha256": "35e08dfb75f015f6c294014f5a708c87c7e300e4250706cd1816c5c7e3b1649b",
+"size": 14531
+},
+"looks-m-winterdragongloves-int.bin": {
+"sha256": "f32edf835ccf62f341cc2fa2089de9430201e152075273c336b15e85437587b3",
+"size": 14558
+},
+"looks-m-winterdragongloves-str.bin": {
+"sha256": "bf24dc42c3904a493a2211f01af019643d82df19d7b6191922e8a17fe46d6e73",
+"size": 14702
+},
+"looks-m-winterdragongloves-strdex.bin": {
+"sha256": "3974b6d3e55dff7b766b16edc6a2368d4a66b7b1dee3bf206315ea67c4d39db7",
+"size": 14622
+},
+"looks-m-winterdragongloves.bin": {
+"sha256": "f49e168672bca732b6c7c5844fba65f38808cf9e2c3daf6fcfcc45fe04e903c7",
+"size": 234949
+},
+"looks-m-winterdragonhelmet-dexint.bin": {
+"sha256": "cf00cdd8afeb3619645c06d4743919be4e50ee9e0e7e444b75c9c5e36053fd53",
+"size": 23119
+},
+"looks-m-winterdragonhelmet-int.bin": {
+"sha256": "26788b24d35c67cc0d5747cc9f77b0c673c2e28ab4bd124f529dfd84178d38b5",
+"size": 23016
+},
+"looks-m-winterdragonhelmet-str.bin": {
+"sha256": "ef3dedf2f74bcf74d22153902fed0433dc9a55cadaf5770eda0c1f20e553be81",
+"size": 23272
+},
+"looks-m-winterdragonhelmet-strdex.bin": {
+"sha256": "5aab34ce3ff753fc6855e1ee0a60da34294f339dd3d2f56f1ecd5b0a088ef1ad",
+"size": 23064
+},
+"looks-m-winterdragonhelmet.bin": {
+"sha256": "4f6c24a566906a21398167c5b6e35917665d3cab04bf632aa07d1f49619197aa",
+"size": 282491
+},
+"looks-m-winterdragonsword-off-left.bin": {
+"sha256": "7267037a4f74efbaa0c1dddfda798d4d79491c5effeabd48c5642e0fe1c972c4",
+"size": 19864
+},
+"looks-m-winterdragonsword-right.bin": {
+"sha256": "1b10762745ed969164a47dd855384e13e79dec5a3c2bfde3ef7aca7e630097ba",
+"size": 19913
+},
+"looks-m-winterdragonsword.bin": {
+"sha256": "e03d8d6f5aff84def42f4108440daa50148bf0b5808ddf9c6246b51b8e61420f",
+"size": 203873
+},
+"looks-m-winterdragonwings-dexint.bin": {
+"sha256": "c31ec4a192c1d77d28106f9d2d6f6907b90ea2f322aa0cae926a8dc2a821a64a",
+"size": 39996
+},
+"looks-m-winterdragonwings-int.bin": {
+"sha256": "4fd86ffd5d6d4bc0fbb314ec17c9e17aa7a2f379caa0b5fd8252d4305a999922",
+"size": 39990
+},
+"looks-m-winterdragonwings-str.bin": {
+"sha256": "601697aadec796de21afe2f691f07feba75a44eae0fa5d239ada9c4da2c40a0d",
+"size": 39986
+},
+"looks-m-winterdragonwings-strdex.bin": {
+"sha256": "b47a8592f39976fd095f55892a5cb29121023238216f86176234b273bc2eaee1",
+"size": 39995
+},
+"looks-m-winterdragonwings.bin": {
+"sha256": "c3bd36253bb23be4960fd1c59e00986fc5354485bb1eb03b1e731dbcc525469a",
+"size": 505438
+},
+"looks-m-zodiacdragonweaponskin-off-left.bin": {
+"sha256": "0e5178b6af19fbdd1ecadb956ae1db2da61bf3c0bee08ed3570fce738b6fb18d",
+"size": 58369
+},
+"looks-m-zodiacdragonweaponskin-right.bin": {
+"sha256": "e5db84b3d5f435e75bd5fe0486cdd20818b19fc430107814fc15430bbcfb9bd1",
+"size": 58767
+},
+"looks-m-zodiacdragonweaponskin.bin": {
+"sha256": "cf00c37a5420ec84e044594e59d8c4b58d8399686bd8c000c9bc7776506cab60",
+"size": 540767
+},
+"looks-own-acridwand-left-left.bin": {
+"sha256": "5fc69774ec881f1bcd4d6bd1bc1303629af37f431eb3ac133cdbf5941dadd7f6",
+"size": 105004
+},
+"looks-own-acridwand-left.bin": {
+"sha256": "83c7ea561b144d4a373822eae70d4a36631b99ef67bd4cfa77dee0c10f2015db",
+"size": 73119
+},
+"looks-own-broadsword-left-left.bin": {
+"sha256": "b0c4c211b30157e0a810c4a885f393133a10799fcffe5b5212a64365022b32ae",
+"size": 19996
+},
+"looks-own-broadsword-left.bin": {
+"sha256": "ce4a821d2644e53f88f8f7413a675c5fe7c3f0e83845c50f2bef43cbd2c9bade",
+"size": 192669
+},
+"looks-own-commandersword-left.bin": {
+"sha256": "84d8ec901361b2925b9f910830d63560010f0cf619ce5173b6df1e48259389cd",
+"size": 29620
+},
+"looks-own-commandersword-right-right.bin": {
+"sha256": "c534d3f214c1dc83d12a1a6388e6e3675074feb42463d31265e33e7e2a20f2d6",
+"size": 29819
+},
+"looks-own-commandersword.bin": {
+"sha256": "72bdfe1088e56beb431b5f00a767eedd5792219e30930477eb650ee7c962e008",
+"size": 210274
+},
+"looks-own-darkblade-left.bin": {
+"sha256": "c6576fbfa8bea35f65db47e4c721cae5ef98ca1e76ced558a28452d43082ef94",
+"size": 19472
+},
+"looks-own-darkblade-right-right.bin": {
+"sha256": "75c59de5d677a997356866d78e104b09f2bb21a55bf638a7b598585d51a98e0d",
+"size": 19600
+},
+"looks-own-darkblade.bin": {
+"sha256": "7692d6edc735e7b10a31a21c14f9879d1ef67483962c93d497cf04d67536104c",
+"size": 211996
+},
+"looks-own-fontofpower-left.bin": {
+"sha256": "315d1754cd04600be21cef7302609cab880d8912428de9c91eec518416a35fab",
+"size": 41476
+},
+"looks-own-fontofpower.bin": {
+"sha256": "93f3464f3c0cb757d483db2bbf48b105657d456d86b036592e537a737b2d94e3",
+"size": 315684
+},
+"looks-own-hallowedsceptre-left.bin": {
+"sha256": "59a638f4b6ed7a1bdc1425218c84820ad4a5b8972b96317498b336d194897f37",
+"size": 140961
+},
+"looks-own-hallowedsceptre.bin": {
+"sha256": "29ca6ccaa293da287dd0fb7862ec76415a748d03c7018bd582c0365c3dbe8208",
+"size": 971318
+},
+"looks-own-machete-left-left.bin": {
+"sha256": "3ae05f0220cac27935694859ceedeada557b274a4b68e1eac0acd21fb55d3139",
+"size": 21362
+},
+"looks-own-machete-left.bin": {
+"sha256": "71ba97fec9c6934ff9fc5297f4dab4e13a21c78d7845c7cda998ef8a885fef64",
+"size": 244388
+},
+"looks-own-offeringwand-left-left.bin": {
+"sha256": "12ac354c4045fa0f8892e46c17c1afc4d4fe84c33d185f723854482b4a99a4aa",
+"size": 30245
+},
+"looks-own-offeringwand-left.bin": {
+"sha256": "b2066784528940cc38b63d5fe0ab61be0074f1756b010a5bb77dba7edceafd05",
+"size": 61095
+},
+"looks-own-omensceptre-left.bin": {
+"sha256": "421d23fb9050c48aa11c21710dcb960be90e61080525340d9bd15289a6152945",
+"size": 27014
+},
+"looks-own-omensceptre.bin": {
+"sha256": "6eac629ebf165789eb2f6efc5b0ee017f45772b32140e97e725ccd19b8c9ee43",
+"size": 61553
+},
+"looks-own-p1ritualwand-left-left.bin": {
+"sha256": "26145634b5fbef9b422915f131483ce17a37d1deb88c90d5f2cbcb0d17bc6061",
+"size": 18764
+},
+"looks-own-p1ritualwand-right.bin": {
+"sha256": "11f1d1b1ffd7d1ccf7ca805ae3ae99d8afa0f6ea0d4c75cc4b06aa0778dc00e0",
+"size": 18793
+},
+"looks-own-p1ritualwand.bin": {
+"sha256": "bd28f65b2ff00fa81a2a8141263accac99e984db26e28efc04288d2ddb5e2a5a",
+"size": 79104
+},
+"looks-own-p1wand1-left-left.bin": {
+"sha256": "7a4689580960da6c7eace1cac2a8270eb3fec9f6005f163333e04f49378f165d",
+"size": 3064
+},
+"looks-own-p1wand1-right.bin": {
+"sha256": "3784a520c5c5985ca2f4f95c875667f5f4a2f6fac1544920168abee8179691d3",
+"size": 3076
+},
+"looks-own-p1wand1.bin": {
+"sha256": "138ca3a1bb1ade68595d14360791f958f302692d74e81de1e8994a4e0af13b72",
+"size": 80767
+},
+"looks-own-p1wand3-left-left.bin": {
+"sha256": "5eb2f85be0d5252dd443a57837c4441ae6e527f20ad4f65e493282bf70c1867c",
+"size": 1083
+},
+"looks-own-p1wand3-right.bin": {
+"sha256": "26b763f31b229f66dfb08745655479fb6203f8528a1a2aaa61b278d7853da656",
+"size": 1084
+},
+"looks-own-p1wand3.bin": {
+"sha256": "50962228d81e42e856833958ff2b7d79b30ecefb0456bd51fa74adc08cd5b798",
+"size": 15430
+},
+"looks-own-p1wand4-left-left.bin": {
+"sha256": "783dfcf8b8d25fc327a0205bd79c32eb75dc381f96e2cd263069d8aad6f07e1e",
+"size": 1201
+},
+"looks-own-p1wand4-right.bin": {
+"sha256": "d6c59eb07319890b816c4cad8745e8baf2fc7e63d707fbe001780c270addf05f",
+"size": 1195
+},
+"looks-own-p1wand4.bin": {
+"sha256": "94bc5e2c5d9207cddbf7d2d1444f8d6aa2a0b223024fefe2fffb328b5e0fc374",
+"size": 12276
+},
+"looks-own-p1wand5-left-left.bin": {
+"sha256": "f7c7e34ff150a323d5c36e456ff7c54cbd253ba6639db9fc4532501e15c0891c",
+"size": 1831
+},
+"looks-own-p1wand5-right.bin": {
+"sha256": "8bddaefde06462a7498cbc1b20f5d34a60155ee5233f88d72a248e8a80788d65",
+"size": 1833
+},
+"looks-own-p1wand5.bin": {
+"sha256": "9e07f86567bdd16023b7687dfc6d260ca0f71f97a8856a27855a10fbd1955eba",
+"size": 6826
+},
+"looks-own-p1wand6-left-left.bin": {
+"sha256": "82c3e7c7cc45b9fdd67f0c616b39e77491e871f644da1f091563ad276338dea7",
+"size": 3128
+},
+"looks-own-p1wand6-right.bin": {
+"sha256": "103b902ff7c4966251449c3a2325a4c3717fc21e2a3c1c44448c8ad03efd03fa",
+"size": 3141
+},
+"looks-own-p1wand6.bin": {
+"sha256": "be3268bbb9a2c9ad26b3cefd0a45f3ef0fe5fa5d815af2ef9ef0bd60a6ba7670",
+"size": 7132
+},
+"looks-own-p1wand8-left-left.bin": {
+"sha256": "df4d0c269ceb1eb1f292d0012d748d657cf6c369cbe3940375417f05a6828081",
+"size": 5083
+},
+"looks-own-p1wand8-right.bin": {
+"sha256": "f5e4291dbb039333d7da769892ed2ef505cb0535d3c46d1d4c082804441f9cee",
+"size": 5115
+},
+"looks-own-p1wand8.bin": {
+"sha256": "1127ca7554f8a4ff5eee959ca1b081c6ef0f54c7e920b20d219c374edf0c077d",
+"size": 23033
+},
+"looks-own-quecholli-right.bin": {
+"sha256": "894aa92a54b05db6adabd439cd17d5a4e1b34b8db10d76c414ee7a9e37cc213d",
+"size": 342554
+},
+"looks-own-quecholli.bin": {
+"sha256": "77aa16ad1cde92f005588199fdc35f5fb8be05eb0c608d759bdae01e5ae0a858",
+"size": 1174983
+},
+"looks-own-rattlingsceptre-left.bin": {
+"sha256": "15253b3d5bdd07412505fd2b9591ca435c57ed256c7103f6370a403b7390f8e8",
+"size": 29522
+},
+"looks-own-rattlingsceptre.bin": {
+"sha256": "6ba0acb2ae457785c51a106d4449cf0ef4f4982781f172879ab7793211278b15",
+"size": 73529
+},
+"looks-own-redbeak-left-left.bin": {
+"sha256": "81d676ae02eb5ffba95155c5948f8eacc38fcc50ab179972f1943a349bfddfb6",
+"size": 66402
+},
+"looks-own-redbeak-right.bin": {
+"sha256": "f1f6a263a99dda85c7637eefc113c5e96192d5837c0d4e8b18c4d0a1a8eac3ed",
+"size": 66788
+},
+"looks-own-redbeak.bin": {
+"sha256": "a8f67685d18d94e1206407e820edce07eaaed86c8444a1cde34d9b580b93eb53",
+"size": 253178
+},
+"looks-own-sanguinediviner-left-left.bin": {
+"sha256": "1522b549cc94bab73dcc67750b729948baf4a25420dc58074c01b1b6e9eb57b4",
+"size": 38408
+},
+"looks-own-sanguinediviner-right.bin": {
+"sha256": "0ea6e0ff5ac1c4246665275f3cba3200f0872294701e349c507887110852e947",
+"size": 38664
+},
+"looks-own-sanguinediviner.bin": {
+"sha256": "2e2c1781212abc30198dbd9758b920e02ca73e951c26d9e7bf6383603f6ef7f1",
+"size": 60149
+},
+"looks-own-shortsword-left.bin": {
+"sha256": "a9f569523c943c6feb6f066280599f48cd09a0f8a0e19609853b231115c95f63",
+"size": 11341
+},
+"looks-own-shortsword-right-right.bin": {
+"sha256": "2b224d2f3d40ed1a871f6878258036feabd302e453b08932ee119c3046411dc1",
+"size": 11424
+},
+"looks-own-shortsword.bin": {
+"sha256": "492ff91e0c252b63b94a89f5a39bb9ba2001d791c7a3b32b7844b2edc8e32ca7",
+"size": 44452
+},
+"looks-own-sicklesword-left.bin": {
+"sha256": "1cbbc56b37320d8ed25b7ba68a77a1cab9d61e0d75a21afc8c8bc0f1f3f4d7eb",
+"size": 16925
+},
+"looks-own-sicklesword-right-right.bin": {
+"sha256": "ed1d9305f4c386895f98c6481827435979a961d0ac389b5dffc1710e1246401c",
+"size": 16997
+},
+"looks-own-sicklesword.bin": {
+"sha256": "f513659bb4a24b8599f74287c1bef49cd3037c014b3bc43f3ecdc7bdd5c18255",
+"size": 217233
+},
+"looks-own-siphoningwand-left-left.bin": {
+"sha256": "7da2dc44355cfcc156246715a4bd8df6af01437ceb5cc4b54045dc4baad199db",
+"size": 26817
+},
+"looks-own-siphoningwand-left.bin": {
+"sha256": "9f883c49e0ddacdda093b86b6e56c405bdff75d04ac783a4c723b720ae51bff0",
+"size": 21765
+},
+"looks-own-thebloodthorn-right.bin": {
+"sha256": "a7622cf64a1b0c604d96152e93075d2573084fa0eaa8bfecff69e533604bf496",
+"size": 184861
+},
+"looks-own-thebloodthorn.bin": {
+"sha256": "98fcb2d5cbed57263eed7e4af9e1ce7bf0955c91b6903952d1b214f460101ba9",
+"size": 1135835
+},
+"looks-own-vampiricsword-left-left.bin": {
+"sha256": "bc775057d0993ef6034b54943dbeb5931d9e89a532bcb178c1e48d50af6a1dc5",
+"size": 37899
+},
+"looks-own-vampiricsword-left.bin": {
+"sha256": "1cd5a260b0aa950488f0d5d9b2617e8ea458b7cef990594ec23283aac2e15bc6",
+"size": 102348
+},
+"looks-own-whisperingice-right.bin": {
+"sha256": "db3404d547b4f5b3eab59245820afd56b08c11abbb4ae96701c21f20321623b4",
+"size": 84448
+},
+"looks-own-whisperingice.bin": {
+"sha256": "642916204171dc588284d2317b8edffd18945f1ad1e8e61c2650ddc3a6c8775d",
+"size": 479950
+},
+"looks-page.js": {
+"sha256": "14a5c5df046308171502135eebf46ff38d513e5011ccf08a1739ad7aa8ef36ec",
+"size": 8650
+},
+"looks-u-aurseize-dexint.bin": {
+"sha256": "617dacc93ad38814aefffa211cf2c4b858fc322512bb0fbbdf8a8180f1e515f4",
+"size": 267742
+},
+"looks-u-aurseize-int.bin": {
+"sha256": "44cdccfc6856f47ba537aff5b9afe4732158583a1b2a2534cd0b491cbe254d46",
+"size": 269799
+},
+"looks-u-aurseize-str.bin": {
+"sha256": "eb2ca737b52544478fa59d8aef2f5179107f651af120136bacb371ef25de423a",
+"size": 269162
+},
+"looks-u-aurseize-strdex.bin": {
+"sha256": "ef77d845820362b109f8498964e6528d0f39d2c61916e0a400402e495eeffc55",
+"size": 267598
+},
+"looks-u-aurseize.bin": {
+"sha256": "dadda96e4df24c894aebeb61deb4c7224a7280ec8b37bd195c77b4e925003952",
+"size": 67522
+},
+"looks-u-bramblejack-dexint.bin": {
+"sha256": "5d47f16f4aed5e2d37b3e41b155a8ffe3c1a377e7750c7f353ef1302feb42082",
+"size": 110374
+},
+"looks-u-bramblejack-int.bin": {
+"sha256": "37932f92f9bc3f98ef4b139e303e011bc3ad2c9eaaccbeab766de89771be508f",
+"size": 116475
+},
+"looks-u-bramblejack-str.bin": {
+"sha256": "e4db740a455e1da6968396a9aa82c8d98dc8773d8475b71bebca7c18912528ab",
+"size": 111938
+},
+"looks-u-bramblejack-strdex.bin": {
+"sha256": "c76d564cca3fd4735bde43b56dcd06e0a11766b95e8e2e08d27647a115188ff3",
+"size": 110174
+},
+"looks-u-bramblejack.bin": {
+"sha256": "41be4c37d824469c8a79ca28961d3b70ee612c906f5a5967f888352443697dec",
+"size": 820539
+},
+"looks-u-cloakofflame-dexint.bin": {
+"sha256": "1c45d2aabc1b7d927fd7cd0938f40d2c0ab72c48705edc492c05d0f28b69c683",
+"size": 106173
+},
+"looks-u-cloakofflame-int.bin": {
+"sha256": "0253e120a352a3ec04e9857296d37dc108646376a407132f3b8b7d1740ea728a",
+"size": 105940
+},
+"looks-u-cloakofflame-str.bin": {
+"sha256": "15ed51f515f669e1d9f904b8a2313cf37868a623e85e6ef42da81184c3f8f56c",
+"size": 99403
+},
+"looks-u-cloakofflame-strdex.bin": {
+"sha256": "6323b5d5198ce2521415397013d66bcaa2c368074c595c2cf2bc48b3255a3b2c",
+"size": 106248
+},
+"looks-u-cloakofflame.bin": {
+"sha256": "f22d0695a21d0ddf709d356e48ce1b232d11590ddaa12400f8538ca35258db52",
+"size": 877163
+},
+"looks-u-crownofthorns-dexint.bin": {
+"sha256": "d53b7e82b015cbba345ce9b06727993a31c142e08dbd91695844f6d3832cc8f6",
+"size": 72402
+},
+"looks-u-crownofthorns-int.bin": {
+"sha256": "a535716b66a8f7185c36c4ef1b14beadc95c82e0a98808794f6503d95f985735",
+"size": 143626
+},
+"looks-u-crownofthorns-intb.bin": {
+"sha256": "fff5702889991040e6e80be4664075b7bb01d4ae6d4130cb54ddada8bcb70c79",
+"size": 71786
+},
+"looks-u-crownofthorns-str.bin": {
+"sha256": "538855e6276021e7c21b953e3db22b7bf98b0d440cae982d9e29baf785f0c149",
+"size": 71268
+},
+"looks-u-crownofthorns-strdex.bin": {
+"sha256": "1f9417a3c3248ed5712d6eb35ccf948e8ee838f25cf731138000431e0a29bc67",
+"size": 71911
+},
+"looks-u-crownofthorns-strdexb.bin": {
+"sha256": "5025e905f20722ca810da282f5eb03d31449c5248863276c41f95ccdd48944f8",
+"size": 199744
+},
+"looks-u-crownofthorns.bin": {
+"sha256": "307eb01c281915b2bf93d517f4c06daf1539784d6d5a1d4744a2bbb6dc0e396c",
+"size": 206615
+},
+"looks-u-doedrestenure-int.bin": {
+"sha256": "15a9bcc856c7e0600d5eaa4206ee24a5c47f592281493af74f72f60bb503e7a3",
+"size": 141791
+},
+"looks-u-doedrestenure.bin": {
+"sha256": "2e6a7dbce9a95709f696ec65ef363dff9ca66422281274dcf0c9788504afa8e4",
+"size": 72627
+},
+"looks-u-gamblesprint-dexint.bin": {
+"sha256": "959b45c0781508c3f7d8d809d18ae656786788f88046ce5240d4a05471ad7c6a",
+"size": 115022
+},
+"looks-u-gamblesprint-int.bin": {
+"sha256": "0f9077271cf7c8ae3d796ece0328ca7d3cbceba6645edd8b550105b25810d0b6",
+"size": 116200
+},
+"looks-u-gamblesprint-intb.bin": {
+"sha256": "95567e7cb3e153c77d1b44a842fc9ddbff7ca3e1628eb23d39ad10f801eb2084",
+"size": 176505
+},
+"looks-u-gamblesprint-str.bin": {
+"sha256": "6b4c779597ac2dc0453b0cf0724cf17a5cd9ee4796e34c5c211ed62d6508a9c8",
+"size": 115335
+},
+"looks-u-gamblesprint-strdex.bin": {
+"sha256": "2b3b510e720f36177e4171ddbeee6aee0b282efaacf0aceec314bf7c2d38ad58",
+"size": 114889
+},
+"looks-u-gamblesprint.bin": {
+"sha256": "b1fe1f816b829eecec743ed3a5f3c311dfb16c648558ad72287c5bf4d2bc3e3c",
+"size": 405488
+},
+"looks-u-goldrim-dexint.bin": {
+"sha256": "f5599c4697dc7b50eb5b3c29605e2ee0af1b3f633fc86847448c8136e5c3426a",
+"size": 37117
+},
+"looks-u-goldrim-int.bin": {
+"sha256": "fb268bd957b7ff6d6fbb2dd549c6ed0e74392019d9d33f248f84d5981717de39",
+"size": 108904
+},
+"looks-u-goldrim-intb.bin": {
+"sha256": "84dc83cae08d9023305a5f2e9a5bb44a4fab3d7287e4d547b8d6dff88f60e7b3",
+"size": 177574
+},
+"looks-u-goldrim-str.bin": {
+"sha256": "9c2de4ae71fa9436a094aa9177cb6da4668f1d8bffc6de3c4fcde5f541abc67a",
+"size": 37196
+},
+"looks-u-goldrim-strdex.bin": {
+"sha256": "851ffcdaebbcf948cbac92dfa4c81ad71578678bbfa4b068d6eda00a2fe18779",
+"size": 37272
+},
+"looks-u-goldrim-strdexb.bin": {
+"sha256": "24f14bc319c155bb3b3d65f17d81777577825a300a73506adb509f9a69dbac2d",
+"size": 164657
+},
+"looks-u-goldrim.bin": {
+"sha256": "3bd4a97d163d82e1ef96cf707128d203d00eb5c3988369ea20a8dbda3e15b22b",
+"size": 214556
+},
+"looks-u-indigon-int.bin": {
+"sha256": "64732c3b3f2fc24161dbbe03c5a6051bcb35f907944367765526943507c150cc",
+"size": 147960
+},
+"looks-u-indigon.bin": {
+"sha256": "34d8b50672ecb3af5e252ca16df05ed8aa940f7f6762809216816dcb9cba3da0",
+"size": 237840
+},
+"looks-u-kaomsheart-dexint.bin": {
+"sha256": "a733d7af493dd0d2ae180ad1f7f3c8a8c735c1ce7c8c7a0bcc8fea3a23688e39",
+"size": 138845
+},
+"looks-u-kaomsheart-int.bin": {
+"sha256": "dff565679d1704565a5519bd464c65df50ef4e0b1da48e272996a9418f192487",
+"size": 137029
+},
+"looks-u-kaomsheart-str.bin": {
+"sha256": "57a4b8165bfbf5ca3cab16fa0fb3e90622894d353f49009ea10075b4cefbc95c",
+"size": 138961
+},
+"looks-u-kaomsheart-strdex.bin": {
+"sha256": "5b7fe2c1393b0efd17030f1c9be3d486d9891b15b80ea3d05e235d7d7d034e19",
+"size": 138867
+},
+"looks-u-kaomsheart.bin": {
+"sha256": "e9ff3a047ca10a2f967ff72112bb280abf3559b8508106f1e69813c9cbf7194c",
+"size": 990241
+},
+"looks-u-maligarosvirtuosity-dexint.bin": {
+"sha256": "6c4faf6d4e8182ab26caba5074a3e482ef428188e15c4290dd959b77b814fae0",
+"size": 57521
+},
+"looks-u-maligarosvirtuosity-str.bin": {
+"sha256": "635e91247430ee18e5293d1c29e4b42e5a6a0d5a9d77cc18a3145d11b0afb281",
+"size": 57352
+},
+"looks-u-maligarosvirtuosity-strdex.bin": {
+"sha256": "76cb94fc8f5d9b4b9d6e9b9f82f7d31be8c7326ee4ba5252539e8c0929d95942",
+"size": 57878
+},
+"looks-u-maligarosvirtuosity.bin": {
+"sha256": "5ee4eb35f7e8dcc4fc4497883605825974b8c1c6e161e9899593f72b5384f4dd",
+"size": 216489
+},
+"looks-u-thebarrowdweller-dexint.bin": {
+"sha256": "e176a4cda634b8ec3c82f0431a90e8c00bce98e1ce874d8e59cdfe16d5c5d32a",
+"size": 286763
+},
+"looks-u-thebarrowdweller-int.bin": {
+"sha256": "7e4734eae8147a14ade71889ee90d00c1346b5873f7eec62a1bf639bea1a33ee",
+"size": 255793
+},
+"looks-u-thebarrowdweller-intb.bin": {
+"sha256": "04b62e8e0daf60e52a407b580b02f10997818828892c6f67f69696ef8b33225e",
+"size": 316584
+},
+"looks-u-thebarrowdweller-str.bin": {
+"sha256": "5df4963b63d5ae5bdbd65813921d7ee4a5aef9d5ceff35c09e5241367b42ea11",
+"size": 249508
+},
+"looks-u-thebarrowdweller-strdex.bin": {
+"sha256": "337f1e34d85b11045a3b30a54030c7b391da9319fde9a77b2178e82bcac90238",
+"size": 249859
+},
+"looks-u-thebarrowdweller.bin": {
+"sha256": "41b6aa427b3fe41b8e2a1b4fe835602c096f9e0849dda6e832a3aa911bff6827",
+"size": 889841
+},
+"looks-u-thebringerofrain-dexint.bin": {
+"sha256": "1cbd04499802b50b65645f77a50e56456d7dada50367c34198ebe4efe85f80cb",
+"size": 157209
+},
+"looks-u-thebringerofrain-int.bin": {
+"sha256": "c295d4a9bcdedba7318182f0556f7432db22aedd3796be8f9ad88f699cccbbef",
+"size": 162893
+},
+"looks-u-thebringerofrain-str.bin": {
+"sha256": "80773f5db5340aaf80b449f089cdc98890b3054459eb325b6038709bd3cf072e",
+"size": 154666
+},
+"looks-u-thebringerofrain-strdex.bin": {
+"sha256": "619813c503379c83af166c47f1c60a5272ecde4be93cf7488520eb7bd62a5927",
+"size": 154394
+},
+"looks-u-thebringerofrain.bin": {
+"sha256": "1824d4af82caf5648d7c2fc71e11095ff657caa8c9c75c0dc75447722befe147",
+"size": 254578
+},
+"looks-u-thecovenant-int.bin": {
+"sha256": "5e7ead0efe718c9b6894a7b06103de45fba6a3a2126236dc7bbc8b4eee583abf",
+"size": 201604
+},
+"looks-u-thecovenant.bin": {
+"sha256": "d70276096ecfc56e88341daad0eb897798b3e4a77b22ea73dc8ee63c97110d12",
+"size": 824728
+},
+"looks-u-thrillsteel-dexint.bin": {
+"sha256": "e1bbff2f3be206030847422f65e503b88761650551fd7ecff517b22a9a34e69a",
+"size": 61860
+},
+"looks-u-thrillsteel-int.bin": {
+"sha256": "085d3125bd2ed12c8fdd4a9cb7837d1296aab057923a12d85863608aa68a5f62",
+"size": 61766
+},
+"looks-u-thrillsteel-str.bin": {
+"sha256": "c35184d482318837a357ed7034ed4db47720bcb2b45275c863f88ed303002675",
+"size": 61072
+},
+"looks-u-thrillsteel-strdex.bin": {
+"sha256": "a582ec9239bb3f16791dca1b9d85a01b868a17feff40abcc18dbc9e73e3fb794",
+"size": 61145
+},
+"looks-u-thrillsteel.bin": {
+"sha256": "43964b00b1947026c652f415c353cbfc85f27d013a0a9977acfa9a26c170f00c",
+"size": 282890
+},
+"looks-u-trampletoe-dexint.bin": {
+"sha256": "18be08484a4d3286312b1792f3e8cf3558e781785037b024f75e7938c64af7de",
+"size": 138340
+},
+"looks-u-trampletoe-int.bin": {
+"sha256": "2b2ec9e9a19228569a208e973679c5296665f3a1af6a01a888f57de6a810e972",
+"size": 137058
+},
+"looks-u-trampletoe-intb.bin": {
+"sha256": "2b1049ccb11aa5a9c6c0d6c5b05cc9bc23cc9ede466a900b9e8e4b3448ca40b3",
+"size": 137059
+},
+"looks-u-trampletoe-str.bin": {
+"sha256": "25a3c9c1d4d3c7553c7669ec06c1e60ca7238ec0539917161df5d9d1ce90c04f",
+"size": 133492
+},
+"looks-u-trampletoe-strdex.bin": {
+"sha256": "0208920f718c61a8b57f21f9e98fb9b3ba8b71bc091bec39c3fc5d4cba759fea",
+"size": 136227
+},
+"looks-u-trampletoe.bin": {
+"sha256": "133e791f7655ad13bb9f2008b65c0e37781a4a67c174bc6369cdd8a7c7d4727a",
+"size": 406367
+},
+"looks-u-wanderlust-dexint.bin": {
+"sha256": "2d54ec7800b961eea7b0c3f4b7552f97f191f3aec50afc4089e4b1e3d3f411b3",
+"size": 78919
+},
+"looks-u-wanderlust-int.bin": {
+"sha256": "4561d3b65a9a5995e06f8fe6278e9969a0b53f10b6b8f806b9646f7f4bc962a7",
+"size": 88522
+},
+"looks-u-wanderlust-intb.bin": {
+"sha256": "749511a92cf11f6d0b1a7eb3b07213af8f29d056432f7b5982715f784cec8682",
+"size": 149322
+},
+"looks-u-wanderlust-str.bin": {
+"sha256": "a8c52cf7ed79308fd51001a7a6a366bee913cb8c3253fa9fcd58d1bfe4b2c478",
+"size": 79134
+},
+"looks-u-wanderlust-strdex.bin": {
+"sha256": "6122c0fe5fbbfefa1ad47098339288a0cd4bd7407c999b89a0655b152e547bd3",
+"size": 87952
+},
+"looks-u-wanderlust-strdexb.bin": {
+"sha256": "5ec5bc3ba0af85a7f1bba99549bdd5708ec9972d3ab334772dffd8f58f57efb0",
+"size": 79407
+},
+"looks-u-wanderlust.bin": {
+"sha256": "01457c26fd6333b1782833a7a503b0898046352a69217729098e6f837fa1ccfd",
+"size": 385900
+},
+"looks-weapons.js": {
+"sha256": "275aade83b9e8f8120b82d501f6eb03f0a0018c2e83a737184a20e33d95815ac",
+"size": 1970
+},
+"looks-wp-acridwand-l-left.bin": {
+"sha256": "0171a1d94656ff53f1e78b3294331455d839771839c18e8dcd656e04899c8c1d",
+"size": 106730
+},
+"looks-wp-acridwand-right.bin": {
+"sha256": "d809429c2cfc6c256d41a0ebdd0429b6e416950295af81daa9b50caca717c222",
+"size": 107436
+},
+"looks-wp-acridwand.bin": {
+"sha256": "b956f5a7b1c515ca2d9b54c24c8b4928948f417be7430522aa819cb59a193fc1",
+"size": 81069
+},
+"looks-wp-aeonicwarstaff-right.bin": {
+"sha256": "3d87837e8570637a11c06bb9e993454be0557255615bc488f7f7622a01e4caee",
+"size": 69101
+},
+"looks-wp-aeonicwarstaff.bin": {
+"sha256": "cf09a62cfc54cb03414db0d86d234d05254bea5d66d992c6effc88acb06b7e78",
+"size": 1005077
+},
+"looks-wp-animawarstaff-right.bin": {
+"sha256": "918a0664c7b89291aa7a287999a451999c1e3c056224b5ac73e476ba9d2f94d4",
+"size": 35147
+},
+"looks-wp-animawarstaff.bin": {
+"sha256": "df6b1feaf077a95bbfede8b03adc7bc1f79a2e82cdf8db08063297f73dc5e5b6",
+"size": 416669
+},
+"looks-wp-aromaticsceptre-left.bin": {
+"sha256": "548ff69753b6bb26f7eb6ac41351c8249d3b268a0fc2b3408b799e41acb72f43",
+"size": 121238
+},
+"looks-wp-aromaticsceptre.bin": {
+"sha256": "b90bc630897a633043f34d8160e0284308e4e8dd277ce7af4c5c666450119572",
+"size": 380339
+},
+"looks-wp-ashenstaff-right.bin": {
+"sha256": "9d5f68ede95338243b66539ea99351cdb1ac992185351a6929d1809004a07c3d",
+"size": 31470
+},
+"looks-wp-ashenstaff.bin": {
+"sha256": "9071c70e5dfcbff1e4aee73be761315e045f520f3c0ce8b519d2e399a1141523",
+"size": 760189
+},
+"looks-wp-attunedwand-l-left.bin": {
+"sha256": "cfdb0c1cb2771fba28dd59c63aa4ab5f2d997f6f236685afc99cc6096d299deb",
+"size": 22523
+},
+"looks-wp-attunedwand-right.bin": {
+"sha256": "2d77fb21b3bf0d83a6c8d4dcd56ce502d4fb96a3f9b233b7ad2202098a3c23cc",
+"size": 22651
+},
+"looks-wp-attunedwand.bin": {
+"sha256": "9a61a5d2e6475275bd8a6a25309912e9784d609eba36604e9ef2d627545a8608",
+"size": 34246
+},
+"looks-wp-barrierwarstaff-right.bin": {
+"sha256": "a8df53b89debc9e266dd10227af67df4836d5738db52dd8df8cee6e50536eb62",
+"size": 67592
+},
+"looks-wp-barrierwarstaff.bin": {
+"sha256": "1407965b17f5d3b62c56eda48e61025144559736ccc9d797b7e89c6b362b1b57",
+"size": 89703
+},
+"looks-wp-bluetongue-l-left.bin": {
+"sha256": "a694b6896073d4eb381cea3cf88704ce98df70977a49e0d228a843ec1465a3d2",
+"size": 31717
+},
+"looks-wp-bluetongue-right.bin": {
+"sha256": "6b991a8c25dad7c15a174b079b60def0caf81e49a1427fb89432e56dbbd40f7a",
+"size": 31950
+},
+"looks-wp-bluetongue.bin": {
+"sha256": "de5645e045374afe31bb6d9bf75adf6d1ef2c50e905f360bb778b53c005d65c4",
+"size": 265092
+},
+"looks-wp-bonewand-l-left.bin": {
+"sha256": "ed57970762ea102cfcda10f9cc270352ce979db8cf843e5281e8a7c889641be4",
+"size": 20294
+},
+"looks-wp-bonewand-right.bin": {
+"sha256": "bd0ae3e7bfaa918f57d4fcfcf178880e1ae078a3d78d7563d8683b69cb7946da",
+"size": 20455
+},
+"looks-wp-bonewand.bin": {
+"sha256": "8326297c0c6a9b8d3bccc4f92f054fbdc39754a1de513c7823eb266f4b1fba23",
+"size": 47375
+},
+"looks-wp-broadsword-right.bin": {
+"sha256": "035b220719ca0a66395911b52226f16cb68fe98d8ab58d562505d4ae93d99681",
+"size": 20040
+},
+"looks-wp-chaoswand-l-left.bin": {
+"sha256": "59c2fc95383c6cff67ecdc528d47e5b33b820de1718714b854a5c1a3ac1f32bf",
+"size": 46823
+},
+"looks-wp-chaoswand-right.bin": {
+"sha256": "83e7d0eb7073a409d0327ccac399f14051c11e016ad552c2f5d1cf2a390c3791",
+"size": 47088
+},
+"looks-wp-chaoswand.bin": {
+"sha256": "d54458a62cba7e20d670d30957e2bdc7aa4efd87ef676244e779eb03c8202654",
+"size": 101721
+},
+"looks-wp-chargedsceptre-left.bin": {
+"sha256": "b1e16a0bcc99a93d32b585d902158e4edab6818419f72484fa5ef93d5f06f812",
+"size": 53324
+},
+"looks-wp-chargedsceptre.bin": {
+"sha256": "878389ab515ae8c98fd7063826cd4955e1abf89d636c32591174fb2acde68e2a",
+"size": 92356
+},
+"looks-wp-charredshortsword-l-left.bin": {
+"sha256": "0fb371bde752fd0cd4e803e5c7fd23f5cd378975e1dd329056ffb4228f917d7a",
+"size": 21531
+},
+"looks-wp-charredshortsword-right.bin": {
+"sha256": "83186e2f93b5eb622e340fbe229c2ae9aaf66e00f2e728c8e31c13a9650a896d",
+"size": 21621
+},
+"looks-wp-charredshortsword.bin": {
+"sha256": "985210e92c26ae5f9f7ae1e6d7308c5ee2121cea5c73ae8e4c94c986a132d68e",
+"size": 357117
+},
+"looks-wp-chimingstaff-right.bin": {
+"sha256": "aa5612fdc27d1353430be44365a7ee10b1995d45cc386fd567c916f8d4b058a5",
+"size": 52467
+},
+"looks-wp-chimingstaff.bin": {
+"sha256": "2c60d954e3e7a4d4ec22cecb1d03805df76191c4b133f7b5398f0e70fd920da6",
+"size": 240696
+},
+"looks-wp-chronalsceptre-left.bin": {
+"sha256": "f31c322ce52c63ef0ddc2fa6efb70e92948a4a431c89744e85ab7eefaf628135",
+"size": 60717
+},
+"looks-wp-chronalsceptre.bin": {
+"sha256": "e17e879ff45dd8f9b305da74fc8defcc9a1742342da027c85ac3027ce0d07836",
+"size": 1023840
+},
+"looks-wp-claspedsceptre-left.bin": {
+"sha256": "767e6cc8631fb1ad0f7484bcdee5a2873a1ca6b7364339db9bfe943248a651e3",
+"size": 77146
+},
+"looks-wp-claspedsceptre.bin": {
+"sha256": "0cd9f9ff179174268e873ca63ed79237ff0ad3a4e657c8aaca575395263b4e61",
+"size": 436406
+},
+"looks-wp-clergystaff-right.bin": {
+"sha256": "ffc07c12665e5fd87255f6ab1d3bd6c24ab73c6015a5b9164996f7f910099bd1",
+"size": 146442
+},
+"looks-wp-clergystaff.bin": {
+"sha256": "8e18c823bda26e59a1bd939871315aafe706ed6afca0592d00025124d63cc504",
+"size": 335467
+},
+"looks-wp-cogentwand-l-left.bin": {
+"sha256": "3435dd46ca5fd1eb0f45380342952d60b0d4323a736db3b862204114356b066d",
+"size": 72691
+},
+"looks-wp-cogentwand-right.bin": {
+"sha256": "2efbc7a87c81016cd27a845feddd53840f2d3d692fdde85623d6f5dc6aff3236",
+"size": 73164
+},
+"looks-wp-cogentwand.bin": {
+"sha256": "89fed4a20b2fd809dcac2e1d9bb41afe83b8ca9d8a620bbb9df73a5444ccc4f9",
+"size": 100340
+},
+"looks-wp-convergentstaff-right.bin": {
+"sha256": "a1621b15d9841f20d961bcb2095c9173561d3e2a544bc70a196cc48bd22093d5",
+"size": 60329
+},
+"looks-wp-convergentstaff.bin": {
+"sha256": "0ded509d76606ab7ab2074774097ab00421f8d3d2ca408b5644af6dbdafef869",
+"size": 90323
+},
+"looks-wp-covenantstaff-right.bin": {
+"sha256": "e237a576a34358a73a6b577ff71394ff863ca9c2320f670076aacbdeb1af4271",
+"size": 107020
+},
+"looks-wp-covenantstaff.bin": {
+"sha256": "7ab7c9b5fb2b323447b51022b04dbf4d059195c07c52800054ddba124bc48b1e",
+"size": 329877
+},
+"looks-wp-cracklingwarstaff-right.bin": {
+"sha256": "8d1411698901e3221f01eb277804fc8db4a9f88a74a46d0249908de436830f16",
+"size": 53733
+},
+"looks-wp-cracklingwarstaff.bin": {
+"sha256": "0eebee8ab7612fad6cf1c2f0e59e1cebc6dd017ab2ee1d658bc6796c9cc033ea",
+"size": 418459
+},
+"looks-wp-crescentwarstaff-right.bin": {
+"sha256": "a969cd25ff477815a8bb391025b22a3457a7ad0bf3611de2887da3a1526faa5e",
+"size": 20454
+},
+"looks-wp-crescentwarstaff.bin": {
+"sha256": "a23c4f6fabb85432a676a1c06612d3754a7056957c5e59ee0bbccdaf7d1f2fbf",
+"size": 52473
+},
+"looks-wp-cruelwand-l-left.bin": {
+"sha256": "f8f2197c890aa1d25bf6805e6f876d103270a93d0e3828a6e7129e55df2b06ac",
+"size": 63265
+},
+"looks-wp-cruelwand-right.bin": {
+"sha256": "bdefa1d476219561f3950089b146c6eddb62bcb73258f601f13bca01c8d94e39",
+"size": 63607
+},
+"looks-wp-cruelwand.bin": {
+"sha256": "5f1865f586b8ce5a28a87cb734e8159f31a09e471eabf3e2b43ca585625c9bb7",
+"size": 82909
+},
+"looks-wp-crumblingmaul-right.bin": {
+"sha256": "4c84e16c95d8ff8051011c551c66a8dcbbf43010a2c1421e214f3d140319a088",
+"size": 91392
+},
+"looks-wp-crumblingmaul.bin": {
+"sha256": "cd1eb4de47a6251a053575562eb61935b9a26459c944393281d49e4a3d92f4a8",
+"size": 403761
+},
+"looks-wp-cultistgreathammer-right.bin": {
+"sha256": "2a81e1ad81ba31159b913018308f06251729ee149deac3bbd9de303af300f0e1",
+"size": 88307
+},
+"looks-wp-cultistgreathammer.bin": {
+"sha256": "127e84af28539a0e62e401360dba87d9a3fe0d337cc4c51badeec05ba9110a7f",
+"size": 350308
+},
+"looks-wp-cutlass-l-left.bin": {
+"sha256": "7a3f23782eca61028836da1f8d2effcb811fd1d130ffd12f9be9dc3cd473c5fd",
+"size": 21435
+},
+"looks-wp-cutlass-right.bin": {
+"sha256": "14cbbb79fd0d3223141ba64360f4b0c941c6341db609152e0a9a435e573165fc",
+"size": 21549
+},
+"looks-wp-cutlass.bin": {
+"sha256": "b0dcd4d7e5f341c41a51f3a08543edb1962817eec06ad2312955aba3c10190ef",
+"size": 265801
+},
+"looks-wp-devouringsceptre-left.bin": {
+"sha256": "118fa117d0ef876c7e02c353ed84bb8ab0f50ac4d39728a65ab0ab8e5edc7605",
+"size": 49947
+},
+"looks-wp-devouringsceptre.bin": {
+"sha256": "3fdb13b8877bcc65c6c278ee62655da80b2dfb16156bd5fe9a380d49c0d357a2",
+"size": 93844
+},
+"looks-wp-duelingwand-l-left.bin": {
+"sha256": "a4455f1f1c978f4f99a88d7accd55652caa17f57bd52794226f22927742ffedd",
+"size": 83194
+},
+"looks-wp-duelingwand-right.bin": {
+"sha256": "60d4fe6fc92b9a5e26e5cbc209ad79270bc81081645ba8f0ed9aa2df31677849",
+"size": 83691
+},
+"looks-wp-duelingwand.bin": {
+"sha256": "84e303058a961201ce98f1432925ecaa93578a97b8aed8ecdcaff38482a0c5a5",
+"size": 91579
+},
+"looks-wp-falchion-l-left.bin": {
+"sha256": "67e75d2ddcd284230ac9c6570e80cc9be603bab1decaa7d8b3a6fb7e95c558ea",
+"size": 14588
+},
+"looks-wp-falchion-right.bin": {
+"sha256": "b4c8f0d84bd6735ade3210c59c00d23a1785559e8bf48fa766f9c7d7321b4095",
+"size": 14642
+},
+"looks-wp-falchion.bin": {
+"sha256": "b19ff99aab1d557ba9597cb510f3b81c5d0ddb21ca917f6d0b3d3c2ce694a6af",
+"size": 222054
+},
+"looks-wp-felledgreatclub-right.bin": {
+"sha256": "a6d991492c25f84a1bad68255ae74adaad24bdc147045a7a77314b3d928ccae1",
+"size": 55195
+},
+"looks-wp-felledgreatclub.bin": {
+"sha256": "bea8e955abc5bb9cf08b01b8aae26949ddb3fecd9c36381755b28b48738847eb",
+"size": 350477
+},
+"looks-wp-forgemaul-right.bin": {
+"sha256": "946d65815435db080b101e84375d6e498418ba9c518f06b130a2315a6718bbda",
+"size": 13876
+},
+"looks-wp-forgemaul.bin": {
+"sha256": "0942c31b0618bd952d9591eff1ba2cecb2a20682ed2bad241550152f7b786abd",
+"size": 250879
+},
+"looks-wp-frigidwand-l-left.bin": {
+"sha256": "fef25fa4602ec6a6ec289271636850a020bef0f04b7f849f0eaee7333d387457",
+"size": 55232
+},
+"looks-wp-frigidwand-right.bin": {
+"sha256": "9a85028d09d65a9e9976869c9ddcc009f974dce05909ccbd578361ea1307fa66",
+"size": 55483
+},
+"looks-wp-frigidwand.bin": {
+"sha256": "6b977329ef5844ce91aa77f3771c46357f78367de5ea0ba76a1c1651c51dbbb3",
+"size": 52848
+},
+"looks-wp-galvanicwand-l-left.bin": {
+"sha256": "c20c1b47ed113c530745fce6cd5edf6ef3ca222a07ac0cc5b6b92d16d4e2fc78",
+"size": 33065
+},
+"looks-wp-galvanicwand-right.bin": {
+"sha256": "2cbb02d70dbfc13721e7ccabaa2186eccb753c9560e87102257ac0ac9ef3a427",
+"size": 33241
+},
+"looks-wp-galvanicwand.bin": {
+"sha256": "42ac4d337e639b8e47240c2b4684d5602870b09ec69b96bae685a30a701217fd",
+"size": 71067
+},
+"looks-wp-gelidstaff-right.bin": {
+"sha256": "2ee18d732b1b739dac04463f0b8d561e6fc8a7a4a5dfb3379e597524e930ffdc",
+"size": 70485
+},
+"looks-wp-gelidstaff.bin": {
+"sha256": "72d30bf47f9b3ff10ee4123d4afeecf6fde2fa92e08c5770fa11b7e544ada759",
+"size": 377651
+},
+"looks-wp-giantmaul-right.bin": {
+"sha256": "86767687f8e3300cc2198c7a189f15cda662fcfbe6be5d10d57fa78656c57f77",
+"size": 83608
+},
+"looks-wp-giantmaul.bin": {
+"sha256": "9ec9cd951b324b7009d3957808a63be3364303fc38278ed51df67fd6052af9ae",
+"size": 375579
+},
+"looks-wp-gothicwarstaff-right.bin": {
+"sha256": "18f6680f35386ee885891d6db9206faad814c5830a1967d44e426c1edc31046e",
+"size": 48070
+},
+"looks-wp-gothicwarstaff.bin": {
+"sha256": "c11de851807554cb33f51946d9aae711a322c5afb21595bce28dc32e48dc5959",
+"size": 76986
+},
+"looks-wp-gracefulwarstaff-right.bin": {
+"sha256": "5198cb8651feb5836ff44066ca98f2451503f640b8f6f57e999f9e1d092d5a98",
+"size": 84949
+},
+"looks-wp-gracefulwarstaff.bin": {
+"sha256": "d1b8b8fdf4eff8939dcd97fdb67d50af0202e13b13b952c839cfae5f4f81018f",
+"size": 134165
+},
+"looks-wp-greatmace-right.bin": {
+"sha256": "300f0aa27f3322a902f0f15266961d726ea5a140d6b55cc88a2e34a09cd62b0b",
+"size": 53707
+},
+"looks-wp-greatmace.bin": {
+"sha256": "9a2da6aebc9a3091b7780267a4f5a7c74b21edbb5cdb99973ab6259e267cecb4",
+"size": 166650
+},
+"looks-wp-greentusk-l-left.bin": {
+"sha256": "1e93edcfc9a6583da7af27ac776db99cb78d22bea1fefd8e2dc84ad1cb59b62f",
+"size": 42289
+},
+"looks-wp-greentusk-right.bin": {
+"sha256": "98c0bcade0f170a833d3b6e3358a285d6d2e89488a6d2eb957ee7d6b2bc55b59",
+"size": 42610
+},
+"looks-wp-greentusk.bin": {
+"sha256": "f80fb9444c55c74c66e336a9fc2d42bcfc3a4ff1ebccc5113b9bed12bb1d7389",
+"size": 314081
+},
+"looks-wp-hallowedsceptre-left.bin": {
+"sha256": "02c3b4bab1ad763124bc5de52b1ed68978f36b3af9e2e44a8b32790d04e90b1f",
+"size": 140959
+},
+"looks-wp-hallowedsceptre.bin": {
+"sha256": "3ef3005f669da3ced9c3efa23f2238e3d49a12ce67ba2b521d5f491e679dc8d3",
+"size": 1159393
+},
+"looks-wp-heftywarstaff-right.bin": {
+"sha256": "a00d1af510148f5c4a42052f541f1cf3865580224c8a8ae6466820074d5d6cac",
+"size": 34955
+},
+"looks-wp-heftywarstaff.bin": {
+"sha256": "adf9e60aca27797f67e7d37bba1817ea0a89bba5db1bbdaa97c3e73d96e70553",
+"size": 286979
+},
+"looks-wp-hrimnorshymn-right.bin": {
+"sha256": "71ea8fc9861d636f3250cb4d867712ac330a71c88ccd8ba8840e096176519068",
+"size": 39092
+},
+"looks-wp-hrimnorshymn.bin": {
+"sha256": "5da1cd3566a07efd648afbc725108edf1085d50c3f2628d95aec78ad49f31dfa",
+"size": 307306
+},
+"looks-wp-icestormstaff-right.bin": {
+"sha256": "c0a8c45d8f17981c1db990e42413302127809be41ff6f1d75c0ee8e332a58c49",
+"size": 91992
+},
+"looks-wp-icestormstaff.bin": {
+"sha256": "3c036f9574a2a6295ac9c27cc260d6454e499099075242c4fb350652412bb8a1",
+"size": 384329
+},
+"looks-wp-kopis-l-left.bin": {
+"sha256": "95db43e79272b0f688afa0a96ec380842d1525c782149431fd673c24c21d2939",
+"size": 25050
+},
+"looks-wp-kopis-right.bin": {
+"sha256": "5c5f81541755611c0961a901ec6ff0d6bc94700f1963db7db73a741873ff74b3",
+"size": 25177
+},
+"looks-wp-kopis.bin": {
+"sha256": "f69e764233279d143fc3a3e43af37daf62e60aa9061a2d084bc3baf84a99f664",
+"size": 196637
+},
+"looks-wp-leadengreathammer-right.bin": {
+"sha256": "db850891dc46c54c87a5207d0a303b070d992b0f686565fce1c206553aa078a9",
+"size": 18988
+},
+"looks-wp-leadengreathammer.bin": {
+"sha256": "9aabe956405e7ff44dff66ab6fd08f297fcae4f159af7fd9db3e230a7d857d4b",
+"size": 129170
+},
+"looks-wp-longwarstaff-right.bin": {
+"sha256": "1452893afe9f5b08957c6a9ee2163c556e445448cc3ac6383baa7676e14b0a2b",
+"size": 30118
+},
+"looks-wp-longwarstaff.bin": {
+"sha256": "ac5b08a47636b875fed2b8384099e77a8f9ca5855305a4f2f84c113c5d5db95a",
+"size": 67846
+},
+"looks-wp-lycansceptre-left.bin": {
+"sha256": "9e265ffebebe03ecf89a0263f93e4c12c6ad98b2a207b54be6af590fc63ad90c",
+"size": 90255
+},
+"looks-wp-lycansceptre.bin": {
+"sha256": "7f2f4f641a22f8d0a44a8e9513bfa4c5aba97beda9f7635a59f2e56fb2e16a22",
+"size": 358600
+},
+"looks-wp-machete-right.bin": {
+"sha256": "d605635d9f26f381bbe97b447620f4bbf2200254cec208d4a26acd977f956238",
+"size": 21444
+},
+"looks-wp-nazirsjudgement-right.bin": {
+"sha256": "11a6a6a91f7aa8b56fb3d545973eddc40f6b8168b825cdf309dbd797acfaf2ba",
+"size": 47849
+},
+"looks-wp-nazirsjudgement.bin": {
+"sha256": "883aab882fe665534c59e88dde795754f76500f04d53f7ae48d2a449d94ae037",
+"size": 355955
+},
+"looks-wp-oakgreathammer-right.bin": {
+"sha256": "351d256b39c41990ccb5418e2f3571f34c84cc8fc3c061b267c08c3e3a882c48",
+"size": 37912
+},
+"looks-wp-oakgreathammer.bin": {
+"sha256": "667e572512ba73716d787acfdb301765b1e6b0067f236bba1f55b088086f4e0a",
+"size": 323554
+},
+"looks-wp-ochresceptre-left.bin": {
+"sha256": "6582fdcf1c3b85f045182fbf1a64e5c57034ad3efd5d22b74ec37dc10ef69ad1",
+"size": 65778
+},
+"looks-wp-ochresceptre.bin": {
+"sha256": "accda7e0e4abdf248624fc88f4b15f2f192829f1597ea433a032f671ac9d7aae",
+"size": 97138
+},
+"looks-wp-offeringwand-l-left.bin": {
+"sha256": "2833bb3d2adbe44ed3da9527034d2d8e6d9e5935e6f0227a8e427c7cb0f21308",
+"size": 30237
+},
+"looks-wp-offeringwand-right.bin": {
+"sha256": "11223b7022da8c593e5f858574f66ee82da5eda3f7fc4b361eb067b6d31bfbe5",
+"size": 30413
+},
+"looks-wp-offeringwand.bin": {
+"sha256": "b99b91794b08e393e56aa63e6db8b937af46d5010081d621cb3b31da3bf5ef9f",
+"size": 75910
+},
+"looks-wp-pointedmaul-right.bin": {
+"sha256": "3af70a5de0d3fdc7694fa12d67f5d16709d870470029347055511229f5cdcc02",
+"size": 38546
+},
+"looks-wp-pointedmaul.bin": {
+"sha256": "a7c864156c5ecef8da1ae824e1a853c998b7120864c4ab08fb9a6123baeafffe",
+"size": 73814
+},
+"looks-wp-precisegreathammer-right.bin": {
+"sha256": "f8f8ebb2169190c4bc8af39c7d5b534354c99e362b404ef18d68a892b7d81964",
+"size": 39804
+},
+"looks-wp-precisegreathammer.bin": {
+"sha256": "663f62627d767418a03955ed0921cae7a6c74528ba39659015d6590d34662148",
+"size": 369002
+},
+"looks-wp-prophytestaff-right.bin": {
+"sha256": "cfdee9daf073b4efea47bf499362e54b95b248d4a68a41cc3adec68aecd688b3",
+"size": 249109
+},
+"looks-wp-prophytestaff.bin": {
+"sha256": "65c5f54f9d62b13b4d968323cd6f930964f7ccf320a035037daaa20a53c71b2f",
+"size": 391227
+},
+"looks-wp-reapingstaff-right.bin": {
+"sha256": "3f2f75177d9b14a290cc25d33cd649ac9f926b345927257c726ef4f6406ae35c",
+"size": 168851
+},
+"looks-wp-reapingstaff.bin": {
+"sha256": "b7efa8200af850b5092556219e3b3465c70e2041b0ad43e68f3f205bdf90252b",
+"size": 377124
+},
+"looks-wp-rendingstaff-right.bin": {
+"sha256": "e5fb58f6763113dbb57abbab33188e6de94b9e2ef0e888e0a2b6e29164b72541",
+"size": 73976
+},
+"looks-wp-rendingstaff.bin": {
+"sha256": "bb8a9729bfc30666612ab69fd08c329cd9ada3107d9e4814123d0f6da2bcecb6",
+"size": 398250
+},
+"looks-wp-runicshortsword-l-left.bin": {
+"sha256": "b0d0b6a9288505b7a84108426f475e3070db514fb467be3180a70ad4102c09d5",
+"size": 31884
+},
+"looks-wp-runicshortsword-right.bin": {
+"sha256": "40d65f928da1684106a06ec82b7bd97f841334ff623d036872ae1aea31d9ebf4",
+"size": 32054
+},
+"looks-wp-runicshortsword.bin": {
+"sha256": "8dda6e65879a718ca3d96acd465573284864a093b01796af472efa3295deb2c1",
+"size": 312455
+},
+"looks-wp-sacredflame-left.bin": {
+"sha256": "df19db4b9d3e0d663d271220984a4d428ab8c5aa253b2f6448cc04cd053a21f9",
+"size": 28887
+},
+"looks-wp-sacredflame.bin": {
+"sha256": "eca5f63a482fd153c4bd1297789d72fd589bb1fcf729e70a64697ddb18a86a5d",
+"size": 1848200
+},
+"looks-wp-sanctuaryblade-l-left.bin": {
+"sha256": "20384f738714e9fbd78a7004ad917bfc6ada7181b656dad0330d023227af8b94",
+"size": 64811
+},
+"looks-wp-sanctuaryblade-right.bin": {
+"sha256": "f76c38b021c05fd6e6aceede15ab66f4db56f61a996141766b23601c66aa7e5d",
+"size": 65176
+},
+"looks-wp-sanctuaryblade.bin": {
+"sha256": "0ce07e2aac0c0333a27552962831e2ba87697425a36ef6521828978f28c7912e",
+"size": 236892
+},
+"looks-wp-sanguinediviner-l-left.bin": {
+"sha256": "c27d0ffdc285643a588f1cc6873a45eee0dee3a57070c5d2faeb40ecc892da6d",
+"size": 40231
+},
+"looks-wp-sanguinediviner-right.bin": {
+"sha256": "e66dc58f8de7a48dc1d48e2b66deaa73401d56c6f0965106a21281a6771268ac",
+"size": 40523
+},
+"looks-wp-sanguinediviner.bin": {
+"sha256": "fd83cbf2e97c8d31b086445d7ab36a4a460b46abd81d1490497e99ab5ed77f1d",
+"size": 72856
+},
+"looks-wp-scimitar-l-left.bin": {
+"sha256": "6f1b3d47b3f3f32464a540fc6a43276ba407ad38c1b37dd29b5ff7feedef6aed",
+"size": 16627
+},
+"looks-wp-scimitar-right.bin": {
+"sha256": "16ca0f4108eb9fd849001117911652f08dca4d5095c107198b0432a58b71e84c",
+"size": 16709
+},
+"looks-wp-scimitar.bin": {
+"sha256": "63b416627481ce60bec1d59f0cdbefa1b4fc0de4708f8c9370ff080b48ed1d48",
+"size": 136293
+},
+"looks-wp-searingtouch-right.bin": {
+"sha256": "83e3953ed360404b7c36a12b333493bd52a91e4e6f633747f20f653e3eb2d389",
+"size": 91211
+},
+"looks-wp-searingtouch.bin": {
+"sha256": "965687e9bbf83b159f31643ed890f12c3c34d8a6aa0de62142431ef457e44c4e",
+"size": 407282
+},
+"looks-wp-searingwand-l-left.bin": {
+"sha256": "ce9f3e2fdd3c66db0c9158a60a2f3d9206af1436c80554888ff752ef6efd3b20",
+"size": 60740
+},
+"looks-wp-searingwand-right.bin": {
+"sha256": "93ef10ce32286f3fb35a9055eb7b3a7090d1b7834f5ec79a8142246fc8215a1d",
+"size": 61123
+},
+"looks-wp-searingwand.bin": {
+"sha256": "dbc8cf700cd7df197535bc4f928c0b5eae16440738f490b3ca465d5bbbd3de06",
+"size": 213931
+},
+"looks-wp-shrinesceptrecold-left.bin": {
+"sha256": "94e5c337bb8d695a31a2c5c79eac6f990b3170e9d53891cd7ded18f2df8d0236",
+"size": 109970
+},
+"looks-wp-shrinesceptrecold.bin": {
+"sha256": "2eca4d90306aad18b79bbce4061365909406449f415e439c2fb337700016b9a8",
+"size": 103121
+},
+"looks-wp-shrinesceptrefire-left.bin": {
+"sha256": "f6c1222b64f76c36d6f59221fddb8128191e28ae01277796e7b0b49a14374156",
+"size": 109970
+},
+"looks-wp-shrinesceptrefire.bin": {
+"sha256": "43cba9a57082558197048200df42ce04ff7f5571b981280ea839ed68e53052a7",
+"size": 99075
+},
+"looks-wp-shrinesceptrelightning-left.bin": {
+"sha256": "ed8dd1ff3c6067b17af025370fb2e98d915ee7e3de4ff8d39e6b1acb4f871858",
+"size": 109980
+},
+"looks-wp-shrinesceptrelightning.bin": {
+"sha256": "022e9c3f0ebc59d81ce36483c30d28444c79678a4d7be77e9ffc2ca90a4846e5",
+"size": 91506
+},
+"looks-wp-siphoningwand-right.bin": {
+"sha256": "c41f7a1a939042857dcceca62c1efa1a59add693040133da54ed00788297fbb0",
+"size": 26995
+},
+"looks-wp-slicingwarstaff-right.bin": {
+"sha256": "3b397420764a5a9f8e4a4fbdf749ff945232f05b43e47af3579c123b8830931c",
+"size": 56261
+},
+"looks-wp-slicingwarstaff.bin": {
+"sha256": "e282d47e5ec1ec8c22cd710d302bc0ec353fa32d8821673efef692607212d5a8",
+"size": 72534
+},
+"looks-wp-sprigganstaff-right.bin": {
+"sha256": "a91eecc4a55cfd710710d26fc34bd954094b5f54b8ebdc6655a22813c243a37b",
+"size": 164695
+},
+"looks-wp-sprigganstaff.bin": {
+"sha256": "6d765850acd9b8a8ca8eeb6552e9e4881fc225bb12659475cd7caaaeecfeeade",
+"size": 278140
+},
+"looks-wp-steelpointwarstaff-right.bin": {
+"sha256": "5de2c1b7a19cc9170a657e9d573474a0c69777b9e7f37c2335d69392b3c0bf12",
+"size": 25584
+},
+"looks-wp-steelpointwarstaff.bin": {
+"sha256": "79e0ca991cad09976ed363508aa379b1e76528d93e03c558ffe4a6cb88c4c795",
+"size": 77636
+},
+"looks-wp-stjorvar-right.bin": {
+"sha256": "bbd55f2d435f68878b4099b05d707d8e2adc9121d211167fed5945e6f34c61e3",
+"size": 57210
+},
+"looks-wp-stjorvar.bin": {
+"sha256": "a4d87e94dacf174eaf565baa4ababf3b149404765d65ce65ce49c8117c1d430b",
+"size": 321568
+},
+"looks-wp-stoicsceptre-left.bin": {
+"sha256": "bcf473688c55e5e9054b8b9ad011e7a27469fef860f00861e5b3dc60a0b021de",
+"size": 38251
+},
+"looks-wp-stoicsceptre.bin": {
+"sha256": "63d24c4ce8470fa23777cd8a6b6cdf3396d92c602a0b4710495340a350b1b072",
+"size": 174746
+},
+"looks-wp-studdedgreatclub-right.bin": {
+"sha256": "6b852b3337a6ab010a43b3d431db6e29165066a0072c56d7feb3ef5aba86d3df",
+"size": 21626
+},
+"looks-wp-studdedgreatclub.bin": {
+"sha256": "d87c98ed611a7b70096f13a85eb31cffb7f1bb90ba5adefc7b9a7506efbda770",
+"size": 207632
+},
+"looks-wp-succorsceptre-left.bin": {
+"sha256": "e488a85417a85ac57b2a260acd7f667a7ca0a9232e3c1cba019f3de61df25fcd",
+"size": 91094
+},
+"looks-wp-succorsceptre.bin": {
+"sha256": "4d9894f863eb716e992162ccc71135ce2a2d53d2a4a7d9809e6bd05a4684cab2",
+"size": 311301
+},
+"looks-wp-surgingstaff-right.bin": {
+"sha256": "a9b950a7542ea3bb358b9bb7e98d783d060ab61ef5a03eef9598dc028246d84c",
+"size": 130425
+},
+"looks-wp-surgingstaff.bin": {
+"sha256": "471ee6b709ee416769dca0c687c2d1d60d11489434d446bf4477e0cb328b68f4",
+"size": 384324
+},
+"looks-wp-tarynsshiver-right.bin": {
+"sha256": "08dc939433df20dbf354348267dac7fbdb98a9da2a4b911316f78f31c9426a1d",
+"size": 153906
+},
+"looks-wp-tarynsshiver.bin": {
+"sha256": "38c510d3deb6c5280943f2df3c6d6d296791f056f9c69da9327f09d2be0b78c4",
+"size": 427188
+},
+"looks-wp-templemaul-right.bin": {
+"sha256": "b4e7c09188ef5cc8bccc391624d66ae9fc704098c3e980ee7a4da0590ab6625a",
+"size": 33438
+},
+"looks-wp-templemaul.bin": {
+"sha256": "8161c8a658ae65964e0998bf0e67b6bc13b2170db26a7136dc40da5bfd6b9d77",
+"size": 482372
+},
+"looks-wp-theemptyroar-right.bin": {
+"sha256": "96fee61128f397684bebd7c253292ff49a81e702a35565b2dfdea2f01ec4aa21",
+"size": 85545
+},
+"looks-wp-theemptyroar.bin": {
+"sha256": "32f9aeb66bf5ae1a6065577ed4e0f50cb5d5ae62266898caabf2415fcdca1b92",
+"size": 337458
+},
+"looks-wp-thesandsoftime-left.bin": {
+"sha256": "85fa0ef491c49fe6cac9df6a748ee48613013a5e7b4642ca59af23442598a340",
+"size": 66678
+},
+"looks-wp-thesandsoftime.bin": {
+"sha256": "2db78aafe57c1db100624761c94f4c1e9304b2831ecf32093cc0f3ed083aa4d8",
+"size": 515495
+},
+"looks-wp-totemicgreatclub-right.bin": {
+"sha256": "865bb8ec3064486a4999de74d53a86703c37d2047aeafcc2daba65ac89e8a2e0",
+"size": 81460
+},
+"looks-wp-totemicgreatclub.bin": {
+"sha256": "62e9060a0fa0487e26c8615105285ad08eabd657f875b6a8289b0832e65c9338",
+"size": 334558
+},
+"looks-wp-treasuredblade-l-left.bin": {
+"sha256": "2a8888027ff7b52f1f59870a2e90a5742c1a07da2fb9d02667f5af23ca59891e",
+"size": 18817
+},
+"looks-wp-treasuredblade-right.bin": {
+"sha256": "8637094203c0b32b27a9cb6e974426af9e976045df209ee6c31eb82e3b078f52",
+"size": 18898
+},
+"looks-wp-treasuredblade.bin": {
+"sha256": "7440ed5b89304c7f8b3cc491f07a3a1f4db6b71090d0f33051ce1c6e002f43c5",
+"size": 78368
+},
+"looks-wp-vampiricsword-l-left.bin": {
+"sha256": "097261bb2aee6ffee1246f49f88366f712fc81be84efcebad298011c4cd071d1",
+"size": 37891
+},
+"looks-wp-vampiricsword-right.bin": {
+"sha256": "0e57de178ab19590bdf59049338731149346af34dd75bbc4863117e63fee7ffd",
+"size": 38117
+},
+"looks-wp-vampiricsword.bin": {
+"sha256": "874e56aaed79ae9cf2f8d8233683e272b9f1bb1fdb0464a1a9efb0f6feb5b87f",
+"size": 127006
+},
+"looks-wp-volatilewand-l-left.bin": {
+"sha256": "3f98e6b221e782906be67e60d89b1bf89f258eabaaf6a12930bb8428608f2678",
+"size": 52730
+},
+"looks-wp-volatilewand-right.bin": {
+"sha256": "3d989136e2db32d36e723ccdc1108c7903950d1e78d96408916b0c09aa279b8b",
+"size": 53011
+},
+"looks-wp-volatilewand.bin": {
+"sha256": "ff719338cbb9c9d10e3916b03ae8d1fc4a1295d32c90bdd3b6d3db90c567615c",
+"size": 92602
+},
+"looks-wp-voltaicstaff-right.bin": {
+"sha256": "1ebc8ab4c902096e4416632ec76b71835356a61b84a4463c852dffb62b1f73c2",
+"size": 55508
+},
+"looks-wp-voltaicstaff.bin": {
+"sha256": "08b43bd6817852f13b20f3966846bf528f871016ce21aa1ec8485c706a4c96db",
+"size": 368858
+},
+"looks-wp-whisperingice-right.bin": {
+"sha256": "8cc4c6400e75026844d534bbc6f4a4d2fb392651a440fdc59789873b6c86286a",
+"size": 85763
+},
+"looks-wp-whisperingice.bin": {
+"sha256": "817e4f251f09e333c9d1f0769d0b8dc6c4f4d99aa1385f3664ea4c3a7f0d8b2f",
+"size": 639226
+},
+"looks-wp-witheredwand-l-left.bin": {
+"sha256": "622ccb51dc5d370ccf0985ef2230a72b6da384a1e221586dbbd734a17581afc2",
+"size": 16641
+},
+"looks-wp-witheredwand-right.bin": {
+"sha256": "0ea56970083b516701680159966e2010d067707be08fa7a7f8fc01094a7c5185",
+"size": 16744
+},
+"looks-wp-witheredwand.bin": {
+"sha256": "c6bda2ff694793883d8aa20c1fcaa15894411e3da198c92a95f66dcfeb3b7c0f",
+"size": 178361
+},
+"looks-wp-wrappedwarstaff-right.bin": {
+"sha256": "9f4fe55717e45f9c25506adcf7f075fb168403dc511633ed00fec55dc1ba9a22",
+"size": 10027
+},
+"looks-wp-wrappedwarstaff.bin": {
+"sha256": "6255abcacbbe45a95d2c96e62dd9fa004cb0f7b30d1d0e3666d31253a4f1c1fb",
+"size": 147323
+},
+"looks.js": {
+"sha256": "438c2deda13e85d98a1f96889cf747c1e57a6edf62438da83f9fb328beda69a0",
+"size": 19750
+},
+"mobmods.js": {
+"sha256": "7a52442c47a650b676cc3bb3ea4d8788fa8d26d7434fda59a6c2fe543f6e7b49",
+"size": 8343
+},
+"mobview.js": {
+"sha256": "8c676fe02100045fe3aa23b3671b1d9ec7d733cd9ee44282471982ba84aa119b",
+"size": 26059
+},
+"moves-gambler.js": {
+"sha256": "4f7cec7d243e0cac1e80b2f3d6118ffc446902a3be57e4fc2385d815f41d2c32",
+"size": 375927
+},
+"orbs-art.js": {
+"sha256": "596858ab45b0d342646a96051bf0f1993ae15d932546d9df15434a46580be0d9",
+"size": 84176
+},
+"own-weapons.js": {
+"sha256": "da262f13fd5e05ca0219db5d6099ee9eb678b895192721192e7c432af17a134d",
+"size": 1568
+},
+"party.js": {
+"sha256": "df108c97c1995f0232cbc450ced0590aef094e1b77251fa3da49820315593153",
+"size": 4417
+},
+"passives-art.js": {
+"sha256": "e63db9058903121fd1a5692231180e07386bdf8d94c0b4ee3ec8da6174f3bbdc",
+"size": 1088438
+},
+"passives.js": {
+"sha256": "47b497c4572d4093cef8cef66cec49cfda522f479a1d7f23e64f6bf68bb83aab",
+"size": 109669
+},
+"queen-art.js": {
+"sha256": "c91d813c3aaa39dde1f50f4601d977ae854eb9e2e3fe4c1193e7dd1711372482",
+"size": 66508
+},
+"reach.js": {
+"sha256": "b0a90b3fc1adb86ecebf68792c787345535f6ce6defd1869c87c67f39f1cfef4",
+"size": 25090
+},
+"room-things.js": {
+"sha256": "85cdd43ebbd3e35e2a86f5285579dfd26bdc6228f7618419796d601a5257ad9b",
+"size": 2473606
+},
+"rooms.js": {
+"sha256": "7f4d31e043a1511178fe0d9d572e07a6045461c8b5071f8f641babcd3554468c",
+"size": 4538211
+},
+"rules.js": {
+"sha256": "dd4c22259337bb239e200bd78e0fd215c19e00b1a1d2db599e6f216572188380",
+"size": 89207
+},
+"settings-art.js": {
+"sha256": "af517b2906fb94759f141a2bd5e11ec276c573bdea19bca773c6de8a2b92adb7",
+"size": 247779
+},
+"settings.js": {
+"sha256": "a5c7f97a22178ed87e9ab003d903fcc7b8a5ac9f14b695d83e735b17a3db888c",
+"size": 13123
+},
+"sheet.js": {
+"sha256": "d7e5f44ab85736204f3e177e194d68e2351404be2b1398b839d191bffc5a7ac6",
+"size": 12369
+},
+"skillcard-art.js": {
+"sha256": "fa366bfa0c5bcbec3c01b360daf175bf47dac245c374d129789f76dcedffced2",
+"size": 1821674
+},
+"skillcard.js": {
+"sha256": "d4e0a3a6a6bdb8c679a3b1d94ffa1bf83bf18256e82bd3e4f52b6e6bbc67a523",
+"size": 11806
+},
+"skills-fx-arc.js": {
+"sha256": "bebe7cabf142d2573bd2a34e7e485c53aee2088e1f193fab8495abb1baa6a31e",
+"size": 1288285
+},
+"skills-fx-ascend.js": {
+"sha256": "fa5b6304a84cc0c80a65371de5b9934000839bd91e4f0c9d0d0417375b0ac1b5",
+"size": 9865354
+},
+"skills-fx-bats.js": {
+"sha256": "0a776815555956c5b85fdb495bfcc0b94de2fd4f029081df0dc899f4397e5098",
+"size": 5136934
+},
+"skills-fx-bloodlord.js": {
+"sha256": "d4d90175e6b20514ff604604f68e0fa1d2030c3f6d581aa2493c013ab8b0439b",
+"size": 5691987
+},
+"skills-fx-diviner.js": {
+"sha256": "5109d00861d538d592c730b63781a86959fc42b28be8fe9ad68ebe3fdcdd6e3c",
+"size": 14147751
+},
+"skills-fx-dravenwall.js": {
+"sha256": "318558b3197ad7102c3e3248f72fec3a5ae02f07732a30d7efa79116061e20ff",
+"size": 4918018
+},
+"skills-fx-duelist.js": {
+"sha256": "c06985b4122954fe4d66d2a35c6076dc4058994f158fa67f3d0aa5e13bd05b8f",
+"size": 4501431
+},
+"skills-fx-executioner.js": {
+"sha256": "1235237879ee5391a6e9733d4b6578211b9062f3b1508cd09809ece2c9974ab7",
+"size": 1592472
+},
+"skills-fx-gamble.js": {
+"sha256": "7663c6c644c473f100a11747f36abcc10e928e118c5aecce5f9e5516e9239d73",
+"size": 10933576
+},
+"skills-fx-gemsa.js": {
+"sha256": "fe0fe642dad6f954c86d3d0375d595376f3b251c55792e7e136d1e80b0b8de0d",
+"size": 7219274
+},
+"skills-fx-gemsb.js": {
+"sha256": "0521a95113ee168bfe2e3bb4e548344985cab6dddc196f3ff461a15d09a076c6",
+"size": 2524857
+},
+"skills-fx-hag.js": {
+"sha256": "dcd0dc0da568bb700f529ad0eac8c0ec55fce11218ff7cc7db601168d8d1f61e",
+"size": 1732008
+},
+"skills-fx-heldduality.js": {
+"sha256": "377d5d27e8982c9908610dfe11faea7c3f8b26bae9762a5ecdcd6fc29b207dbd",
+"size": 220353
+},
+"skills-fx-heldice.js": {
+"sha256": "ae4bda37d838e4133c0637c9c623bc002420853c58a59438f3a9d8a935be172f",
+"size": 411048
+},
+"skills-fx-hunt.js": {
+"sha256": "b0eca27f3760d05a76c73d2038468e4878224def2e521b4a3f30fb84b9c96214",
+"size": 1939331
+},
+"skills-fx-illusionist.js": {
+"sha256": "5267dc77d13fa27bc47e562fb68059424f48ed8b3dc46eda787b60c2199b418d",
+"size": 6703543
+},
+"skills-fx-imp.js": {
+"sha256": "9840259292942027ab44086b54652d4f925e4d21446bc2742ccdac37244e72d6",
+"size": 712141
+},
+"skills-fx-infusion.js": {
+"sha256": "0b3421ab4747c019caef7da62196e7caa976d05641e00c434f66bb8f54b1923e",
+"size": 2177974
+},
+"skills-fx-kaom.js": {
+"sha256": "a092160f76dcd6a28b41c17192d3ac5185ffa814d6dda5db98ec308e561b106b",
+"size": 4254491
+},
+"skills-fx-knight.js": {
+"sha256": "6525059b77ce3945ad31babab7992d45dc71a8c4d2068e02c77704c795d3264d",
+"size": 1578199
+},
+"skills-fx-lich.js": {
+"sha256": "de72b7b82daf466fac833c691b6c634d203d158706e895310d97935c46e29f45",
+"size": 1709207
+},
+"skills-fx-miller.js": {
+"sha256": "4b89326925e7166a5e85f096c7d0da98119c2ca5bb9c42951e9a1986abbebb14",
+"size": 8000428
+},
+"skills-fx-plants.js": {
+"sha256": "fe910ed08a38573ede84a83b4249c31988ef192fb364ab979bf93acca8ff7441",
+"size": 4004183
+},
+"skills-fx-player.js": {
+"sha256": "c75217018fd49d6a971c5da5dde357abf077835b9614017782dc766566e96501",
+"size": 50133
+},
+"skills-fx-queen4.js": {
+"sha256": "bf8d979b518c80b3729d20040a0e58de5e878b8716421c83016fcedcd6ebbaf4",
+"size": 7055587
+},
+"skills-fx-quillcrab.js": {
+"sha256": "dcd2e6effd505b239c456d59ec90b6a07651fddd5495f73e9ff30b0564da10b3",
+"size": 2416302
+},
+"skills-fx-slinger.js": {
+"sha256": "3a7d258c24ca51c9cf3afa5592b501d1ee9539184ad275ef7294fb30e0133300",
+"size": 1664360
+},
+"skills-fx-warlord.js": {
+"sha256": "8f7a615169d2dd3a8b2e79b654c46be721ab30eb6b0d5ee7e5c01536250bc665",
+"size": 10461169
+},
+"snap-art.js": {
+"sha256": "d0c247f1216b997c5180619b750a52e4bd8ac1f717a5e2485915ceb96703ef85",
+"size": 20456
+},
+"sound-air1.bin": {
+"sha256": "24c1124f73ab02ecb4856d8e238001fa7ff81297733dbda8108d121261661303",
+"size": 117648
+},
+"sound-air2.bin": {
+"sha256": "02508588759004c70f4011e252ff6bfc78de75ffa19b6230a028aeab314f6251",
+"size": 115743
+},
+"sound-air3.bin": {
+"sha256": "e5291c284a4d398b431cd492690d94a357af0360a447ccb63402fefed8ad594d",
+"size": 115801
+},
+"sound-air4.bin": {
+"sha256": "c21a106b1dde8b6b2432c55c4fcfb82f3f707f2dafe0af9fa4c8d3367b0dfcd1",
+"size": 111704
+},
+"sound-air5.bin": {
+"sha256": "1d7a697f274e5a22e4b412ae9b0d70005496213c08901176ba3a1eeacf32af8e",
+"size": 125200
+},
+"sound-air6.bin": {
+"sha256": "f1fb5682848a23581bf65efbefcdd44c39aa90b4496ae348c2de0cf0431fb36a",
+"size": 113062
+},
+"sound-air7.bin": {
+"sha256": "e302bf6e72b41b22bdc0aff05653516e97dd91251b2c0c9aa2fedf8b10040721",
+"size": 120945
+},
+"sound-asinia.bin": {
+"sha256": "28519cb878906f6d4de8c0ee651a53b65cce935f1439b3e6364a15f837c053e5",
+"size": 419921
+},
+"sound-banshee.bin": {
+"sha256": "76b3371b20514b3b37a4d79ec0ac8ce4a0a79f45c05138380caa6c645db94f81",
+"size": 226645
+},
+"sound-bat.bin": {
+"sha256": "db45700ebc08bc6b5ba98e9dd49d0f0e6c28724f2390fc4b8ad1c4ae4e0e8326",
+"size": 126226
+},
+"sound-bloodlord.bin": {
+"sha256": "fc10415ee53df87c24bcfd2425b6ab9bb2380139286e95b8c2cc532e94143ad3",
+"size": 373047
+},
+"sound-common.bin": {
+"sha256": "89d40cced0a3cf48f9f556c2dfa1ec4e6a3dad93a50faf6b144801bd7a3a1c4a",
+"size": 344476
+},
+"sound-cultist.bin": {
+"sha256": "b7890a3337cd02b957913b23a7bc7d1286567877ef6fe2b393992bcea67b85ae",
+"size": 105926
+},
+"sound-diviner.bin": {
+"sha256": "53ebdadb862f5fc94bdf15fbfc14353823c663cc6e25aaa1c156cff7301941b2",
+"size": 500550
+},
+"sound-draven.bin": {
+"sha256": "c744a27cdc27ad2ca49790a6d19304cec2e66566d970070a8a486cf72c684fe9",
+"size": 839442
+},
+"sound-drowned.bin": {
+"sha256": "8f663b029aa78ad0f8246636c84070b97cd3480a6b72a5f5c2e31a5c17de7efe",
+"size": 155308
+},
+"sound-duelist.bin": {
+"sha256": "7c287a8ef72adca58bbaea86dc07abff72ba3519c32efb197c2a864fb53e3c99",
+"size": 211506
+},
+"sound-executioner.bin": {
+"sha256": "3552a44d47dbdb3ec71cb0ef04308a1203c3c4af80ea32fd81f73280a8c0bf5c",
+"size": 413816
+},
+"sound-fire.bin": {
+"sha256": "bd46584d35d60bdcc0b96e90ca9b76e0c020c803f2a19a923765b5fb9f111f5b",
+"size": 45915
+},
+"sound-gambler.bin": {
+"sha256": "2e90f3ce7a6c0c4e26770a479b4da0915ca74fd41e9f8184ed5ea851deccdfda",
+"size": 295298
+},
+"sound-gemsa.bin": {
+"sha256": "82b4afcdfd52bec89099cde5e92a341f5ddefbabca691412b1f17378b037abd2",
+"size": 19919
+},
+"sound-gemsb.bin": {
+"sha256": "d78700cb44c590cbb71bbda55cd32a0a803f32ea62b7cc9223d72e4f2288bbce",
+"size": 155204
+},
+"sound-ghosts.bin": {
+"sha256": "f6e2263e016e2c9f49db6c371605dcda8650dfc782f84315513d2218a2b01508",
+"size": 42203
+},
+"sound-ghoul.bin": {
+"sha256": "f3f54c6206dcbaf8fd06fcf0be364812fd296645e7d68250d7c4e5217324acce",
+"size": 78766
+},
+"sound-hag.bin": {
+"sha256": "56c1607f30db8b17690ea61e10f5df23bb9381b8649bc26d10f4502c4bc44a5d",
+"size": 367126
+},
+"sound-hound.bin": {
+"sha256": "c42828b7deb2b4e506b157d88b2dcd08d2e2a980f0e50c24324477811519a49b",
+"size": 158140
+},
+"sound-illusionist.bin": {
+"sha256": "a823c716d871aed9caec8a6b3ddf5119e75718f15af160ef63ac5e079b318777",
+"size": 612996
+},
+"sound-imp.bin": {
+"sha256": "e863312eafe68404cc8efdeb5609387a976cc5ed9d244a233b5da579722cd249",
+"size": 226797
+},
+"sound-kaom.bin": {
+"sha256": "a1439cdc02421aee880d093f439bdd8ef5db22df6456addec766c4cac6cc8ad8",
+"size": 97101
+},
+"sound-knight.bin": {
+"sha256": "4764f6389285cb49bfa355b989e1ca3e13fa6dd19a3b99c5da8939346cc70c57",
+"size": 199567
+},
+"sound-lich.bin": {
+"sha256": "76810029a51c39792cb907b60ca4e15ba539ee65298d8cece996d4f93b47b524",
+"size": 349478
+},
+"sound-miller.bin": {
+"sha256": "631a8c0e0843c0b9882f1fd8dc884b37d0bf3349129cb86f54ce115d66403b2c",
+"size": 402926
+},
+"sound-music.bin": {
+"sha256": "973b680c350c9476552bc8d3613a07cb859ecbfd1890fe51ab48c7cc24659024",
+"size": 404557
+},
+"sound-music_boss.bin": {
+"sha256": "c3b4a29a474946c0f669f22d4155f87e7efef24e7448a696328930191fb07664",
+"size": 313018
+},
+"sound-music_deep.bin": {
+"sha256": "c25a912e753a45a882f2342aace85657607f7290229e71a1fda7492f57c683ca",
+"size": 377076
+},
+"sound-music_draven.bin": {
+"sha256": "aa1ca4680d7752c6ade1b7416ede7500d384d4710a9be25bd47b2772f9cb5360",
+"size": 840482
+},
+"sound-music_draven_rage.bin": {
+"sha256": "7fb12a10679447726a7b00faab2643d9e60ef289e483fd25e6bd48622b838a3a",
+"size": 1016906
+},
+"sound-plants.bin": {
+"sha256": "83fa0ccfea2b774345d4e67a44fd54cab0e30143927c16a5fe00a853c2d281d1",
+"size": 68290
+},
+"sound-quillcrab.bin": {
+"sha256": "af114042ea334f329c575f363318ed605ae0cb089e7fccc6c8debac3453e2318",
+"size": 183898
+},
+"sound-reaper.bin": {
+"sha256": "4aecd59934dfe5bea1eed1a323f02eee8daf6a12663525009a40f474d0403d8e",
+"size": 214067
+},
+"sound-sevira.bin": {
+"sha256": "a59877130a0cfde8d7750a7e38543ee4207a86927d294cb8e16eb9b8501beb46",
+"size": 556925
+},
+"sound-slinger.bin": {
+"sha256": "35f767477c97025c8d3f186975e4d743d986e33d5a5f0f81debaf8ada4b5a8dc",
+"size": 259618
+},
+"sound-stalker.bin": {
+"sha256": "87606c66de092fa767bcbb3e40cbcc0c9bb6ec286ef6dffe97b197a5840072f4",
+"size": 154351
+},
+"sound-warlord.bin": {
+"sha256": "20256d10d122ce0a13477a59d6f18a0653e43e6a4d3e73d555b68f2be037ec99",
+"size": 370942
+},
+"sound-wolf.bin": {
+"sha256": "c304db67794b70c8e2b063ff1cddee6328f78f50479988117b60eb5626e384e8",
+"size": 157264
+},
+"spirit-art.js": {
+"sha256": "2bbeb9c01acf63da3cb8632b14666c6a034b2c77dd3bef43ebd50e992b29db09",
+"size": 543127
+},
+"spirit-rules.js": {
+"sha256": "d258f82d2bd300931c6c6ecfad9642cf4642364b937d0c85e1137cb86a133343",
+"size": 21580
+},
+"spirit.js": {
+"sha256": "29c0f4de3d9778fbd8dda9ee56cebfd99fb14b38a5fab4f7b5fdbc5ac04180fc",
+"size": 11854
+},
+"stash-art.js": {
+"sha256": "aa3891989c823d4e931acaf62da8f51db21f5538c0b919de45b553d56732373e",
+"size": 169260
+},
+"stone.js": {
+"sha256": "e58c3105fb37f8c3a91228505d71af8625116ddc0f8260540911d9fc60c01ca4",
+"size": 13149023
+},
+"three.js": {
+"sha256": "bea0839fc9087fa8f628a94d0274b640371f5c5f7616f94de2482726ac039580",
+"size": 554231
+},
+"timing.js": {
+"sha256": "778cce4aea18eb48ddef7ebbf3442f286cc04e8316db90d5b0b4110abc9613f0",
+"size": 7117
+},
+"title.webp": {
+"sha256": "296fd6478bfac2eb9630011758fa735acaa6b27834494657ade51dcfa172b48a",
+"size": 204050
+},
+"tree-art.js": {
+"sha256": "85a3d8e93d5eff36005eac24caa0e07408adebd4173c6724273a27891b30f8e6",
+"size": 1365160
+},
+"tree.js": {
+"sha256": "c9eab8b39a2c3ee4da77b76738b4afdc07862502cc9760c7cbf58704270e0f26",
+"size": 18181
+},
+"turn-sounds.js": {
+"sha256": "4815eca8687ef70693c982ba1beddf8cd78c7b1a82e9bf1fb61eb6b73c43db4f",
+"size": 15459
+},
+"ui-art.js": {
+"sha256": "20dfae13b2e42eca21cefa93ca512209a7ce9ece6717d0c9b7b3011107a4c024",
+"size": 2082488
+},
+"ui-sounds.js": {
+"sha256": "70f787168877dbce1088f91b375b7b19c3111fd76db0ddf126c7f64c5d6e6b80",
+"size": 1660986
+},
+"ui.js": {
+"sha256": "1cb06985e9c190ada8c3ad062a648d4f15196cb17a4ad6c8adc62f81b57fadd0",
+"size": 36392
+},
+"unique-rules.js": {
+"sha256": "813ab31db4b48d5274281782d9db1d94974ea679cdedcb897ff86eb113ca1c99",
+"size": 23356
+},
+"uniques-art.js": {
+"sha256": "3fba50c4fa6f1e376f11fbbbf18b77a9028a4698fcad3b3694ec1086130c71c6",
+"size": 690126
+},
+"uniques.js": {
+"sha256": "8a34408baf295f9d2405f288094908b35382c0818b78a46aa82890ec9afe1ff3",
+"size": 16090
+},
+"update.js": {
+"sha256": "ec419ee3c09c278f1b347284230d4daf25d0854807e407784054613d8d0b01d3",
+"size": 1163
+},
+"wands-p1.js": {
+"sha256": "71f6baa08b876e7f24cd0d3c77eb5f46e757d35344462fa799874d714466ba09",
+"size": 119682
+},
+"wardrobe.js": {
+"sha256": "6e6ebdf98b15aad6722a1b55c94f501065651b515e57f39e4bbfcd6c7a83b2e8",
+"size": 5724
+}
+}
+}
